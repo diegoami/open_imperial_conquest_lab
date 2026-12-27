@@ -1,0 +1,30 @@
+{
+  "engine": "5d153a74391c5d6099d90db4b591c0542db7ad42",
+  "scenario": "classical-mediterranean",
+  "information": "player",
+  "general": "focus-v3",
+  "computer": "formula",
+  "repeat": "on",
+  "control": "current",
+  "arms": [
+    "current",
+    "town-only"
+  ],
+  "prediction": "Pilot plumbing check on a known Media opening. Direct payment restrictions should change the log. No adoption decision.",
+  "seeds": {
+    "media": [
+      848677596
+    ]
+  },
+  "candidate": "town-only",
+  "profiles": {
+    "current": {},
+    "town-only": {
+      "localPayments": true
+    }
+  },
+  "openic2": [
+    "baseline",
+    "purse"
+  ]
+}
