@@ -1,6 +1,6 @@
 # Issue #4 · Guard versus local over 240 pairs
 
-The registered comparison hit a reproducible lab adapter crash. No campaign verdict can be drawn from the incomplete grid. [Issue #4](https://github.com/diegoami/open_imperial_conquest_lab/issues/4) · [Paired campaigns run](https://github.com/diegoami/open_imperial_conquest_lab/actions/runs/52139681740)
+The registered Actions run finished with a failure. Nine campaign shards succeeded and seven failed. Each failed job named a `guard` campaign, and Actions skipped collection and publication. The incomplete grid cannot support a campaign verdict. [Issue #4](https://github.com/diegoami/open_imperial_conquest_lab/issues/4) · [Paired campaigns run](https://github.com/diegoami/open_imperial_conquest_lab/actions/runs/52139681740)
 
 ## Registered comparison
 
@@ -21,4 +21,4 @@ The repair scores retention against visible hostiles near the exit. Four `guard`
 
 ## Recommendation
 
-Keep `guard` out of live play pending a complete comparison. The repair can change guard decisions, so the proposed plan reserves 240 fresh paired seeds with no overlap with prior remake plans. The comparison can run on Actions once the original run has ended and the repair and plan are reviewed and on `main`. Require the complete grid and replay every victory. [Proposed plan](https://github.com/diegoami/open_imperial_conquest_lab/blob/0f3b947dcbf9d68f789fdffa002415f828c19b45/experiments/issue-4.json) · [Decision rule](../../RULES.md)
+Keep `guard` out of live play pending a complete comparison. The repair can change guard decisions, so the proposed plan reserves 240 fresh paired seeds with no overlap with prior remake plans. The new comparison can run on Actions once the repair and plan are reviewed and on `main`. Require the complete grid and replay every victory. [Proposed plan](https://github.com/diegoami/open_imperial_conquest_lab/blob/0f3b947dcbf9d68f789fdffa002415f828c19b45/experiments/issue-4.json) · [Decision rule](../../RULES.md)
