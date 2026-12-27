@@ -1,0 +1,15 @@
+{
+  "policy": "non-regression",
+  "review": [],
+  "behaviourReviewRequired": true,
+  "pairs": 240,
+  "wonBoth": 18,
+  "gained": 28,
+  "lost": 23,
+  "neither": 171,
+  "cityDelta": 3.591666666666667,
+  "lower": -6.488590014558525,
+  "passed": true,
+  "control": "local",
+  "candidate": "guard"
+}
