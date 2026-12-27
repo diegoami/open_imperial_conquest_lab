@@ -1,0 +1,159 @@
+import json, tempfile, unittest
+from pathlib import Path
+import lab, report, openic2
+
+
+class LabTests(unittest.TestCase):
+    def setUp(self):
+        self.spec = lab.load(Path("experiments/frontier.json"))
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+
+    def test_frozen_split(self):
+        pilot = list(lab.plan(self.spec, "pilot"))
+        hold = list(lab.plan(self.spec, "confirm"))
+        self.assertEqual((len(pilot), len(hold)), (18, 36))
+        self.assertFalse({x[1] for x in pilot} & {x[1] for x in hold})
+
+    def test_repeated_seed(self):
+        path = self.root / "spec"
+        self.spec["seeds"]["rome"] = self.spec["seeds"]["media"]
+        path.write_text(json.dumps(self.spec))
+        with self.assertRaises(ValueError):
+            lab.load(path)
+
+    def test_attack_chain_and_prior(self):
+        log = self.root / "test.log"
+        log.write_text(
+            "end,2,a,12,False,shop,b:21:9:war:0.72|c:20:8:peace:0.88\nfield,2,a,b,False,110,False\nfield,3,a,c,False,22,True\ndesert,3,d,55\n"
+        )
+        m, b = lab.collect(log)
+        self.assertEqual([x[3] for x in b], [1, 2])
+        self.assertEqual(b[1][-4:], ["20", "8", "peace", "0.88"])
+        self.assertEqual((m["caught"], m["deserters"], m["fieldMen"]), (1, 55, 132))
+
+    def test_no_partial_grid(self):
+        with self.assertRaises(ValueError):
+            report.report(self.root, [("media", 31, "stock")], {})
+
+    def test_gate(self):
+        rows = [
+            dict(
+                nation="rome",
+                seed=i,
+                arm=a,
+                winner="rome" if a == "guard" else None,
+                cities=334 if a == "guard" else 150,
+                victoryStatus="Expired",
+                ending="time",
+                metrics={},
+            )
+            for i in range(18)
+            for a in ("local", "guard")
+        ]
+        self.assertTrue(report.pair(rows, "local", "guard", True)["passed"])
+        rows[-1].update(winner=None, ending="The Strategist lost control of Rome")
+        self.assertFalse(report.pair(rows, "local", "guard", True)["passed"])
+        with self.assertRaises(ValueError):
+            report.pair(rows[:-1], "local", "guard")
+
+    def test_openic2_requires_replay(self):
+        text = "media 123 focus3 WON turn 311 cities 334 peak 334 every 60 turns [] battles 9/10 faults 0"
+        with self.assertRaises(ValueError):
+            openic2.parse(text, "media", 123, "baseline")
+        r = openic2.parse(
+            text
+            + "\n    given 540, played again from the record: the same in all 311 turns",
+            "media",
+            123,
+            "baseline",
+        )
+        self.assertEqual(r["verifiedTurns"], 311)
+
+    def test_crash_is_not_loss(self):
+        with self.assertRaises(ValueError):
+            openic2.parse(
+                "media 123 focus3 stuck turn 3 cities 8", "media", 123, "baseline"
+            )
+
+    def test_real_format_gate_and_unverified_result(self):
+        import contextlib, io
+
+        stamp = dict(phase="pilot", engine=self.spec["engine"])
+        cells = [("media", 123, a) for a in self.spec["arms"]]
+        for n, s, a in cells:
+            folder = self.root / f"{n}-{s}-{a}"
+            folder.mkdir()
+            r = dict(
+                nation=n,
+                seed=s,
+                arm=a,
+                stamp=stamp,
+                source="abc",
+                verifiedSteps=0,
+                winner=None,
+                cities=11,
+                ending="time",
+                victoryStatus="Expired",
+                metrics={},
+            )
+            (folder / "result.json").write_text(json.dumps(r))
+            (folder / "defences.json").write_text("[]")
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertFalse(report.report(self.root, cells, stamp)["passed"])
+        r.update(winner="media", cities=334)
+        (folder / "result.json").write_text(json.dumps(r))
+        with self.assertRaisesRegex(ValueError, "Unverified"):
+            report.report(self.root, cells, stamp)
+
+    def test_compare_rejects_mixed_inputs(self):
+        import compare
+
+        spec = Path("experiments/frontier.json")
+        a = self.root / "oic.jsonl"
+        b = self.root / "other.jsonl"
+        stamp = {"engine": self.spec["engine"], "plan": lab.digest(spec)}
+
+        def rows(arms):
+            for n, seeds in self.spec["seeds"].items():
+                for arm in arms:
+                    yield dict(nation=n, seed=seeds[0], arm=arm, round=480, cities=300)
+
+        a.write_text(
+            "".join(
+                json.dumps(
+                    dict(
+                        r,
+                        stamp=stamp,
+                        verifiedSteps=0,
+                        winner=None,
+                        ending="time",
+                        victoryStatus="Expired",
+                    )
+                )
+                + "\n"
+                for r in rows(self.spec["arms"])
+            )
+        )
+        b.write_text(
+            "".join(
+                json.dumps(
+                    dict(
+                        r,
+                        engine=openic2.REV,
+                        plan=stamp["plan"],
+                        verifiedTurns=0,
+                        outcome="time",
+                    )
+                )
+                + "\n"
+                for r in rows(openic2.ARMS)
+            )
+        )
+        result = compare.export(spec, a, b, self.root)
+        self.assertEqual(len(result), 30)
+        self.assertTrue(all(r["near"] for r in result))
+        b.write_text(b.read_text().replace(stamp["plan"], "other"))
+        with self.assertRaisesRegex(ValueError, "Mismatched"):
+            compare.export(spec, a, b, self.root)

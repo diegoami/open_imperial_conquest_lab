@@ -1,0 +1,159 @@
+"""Validate the exact grid before reporting any paired outcomes."""
+
+import csv, json, math, statistics as st
+from collections import Counter
+from pathlib import Path
+
+
+def stats(rows):
+    return (
+        sum(r["winner"] == r["nation"] for r in rows),
+        sum(
+            r["victoryStatus"] == "Expired" and 300 <= r["cities"] <= 333 for r in rows
+        ),
+        sum(r["ending"].startswith("The Strategist lost control") for r in rows),
+        st.mean(r["cities"] for r in rows),
+        *(
+            sum(r["metrics"].get(k, 0) for r in rows)
+            for k in ["caught", "lostAttacking", "deserters", "fieldMen"]
+        ),
+    )
+
+
+def pair(rows, control, variant, confirm=False):
+    left = {(r["nation"], r["seed"]): r for r in rows if r["arm"] == control}
+    right = {(r["nation"], r["seed"]): r for r in rows if r["arm"] == variant}
+    if left.keys() != right.keys() or not left:
+        raise ValueError("Unpaired observations")
+    diffs = [right[k]["cities"] - x["cities"] for k, x in left.items()]
+    a, b = stats(list(left.values())), stats(list(right.values()))
+    flips = Counter(
+        (x["winner"] == x["nation"], right[k]["winner"] == x["nation"])
+        for k, x in left.items()
+    )
+    delta = st.mean(diffs)
+    lower = (
+        delta - 2.11 * st.stdev(diffs) / math.sqrt(len(diffs))
+        if len(diffs) > 1
+        else None
+    )
+    passed = (
+        (b[0] > a[0] and b[2] <= a[2] and lower is not None and lower > 0)
+        if confirm
+        else (b[0] >= a[0] and b[2] <= a[2] and delta > 0)
+    )
+    return dict(
+        pairs=len(diffs),
+        wonBoth=flips[True, True],
+        gained=flips[False, True],
+        lost=flips[True, False],
+        neither=flips[False, False],
+        cityDelta=delta,
+        lower=lower if confirm else None,
+        passed=passed,
+    )
+
+
+def report(root, cells, stamp):
+    rows = []
+    battles = []
+    expected = {f"{n}-{s}-{a}" for n, s, a in cells}
+    if {p.parent.name for p in root.glob("*/result.json")} != expected:
+        raise ValueError("Incomplete or extra cells")
+    for n, s, a in cells:
+        p = root / f"{n}-{s}-{a}"
+        r = json.loads((p / "result.json").read_text())
+        if (r["nation"], r["seed"], r["arm"], r["stamp"]) != (n, s, a, stamp):
+            raise ValueError(p)
+        if (r["winner"] == n) != (r["verifiedSteps"] > 0):
+            raise ValueError("Unverified winner")
+        rows.append(r)
+        battles.extend(
+            [[n, s, a, *b] for b in json.loads((p / "defences.json").read_text())]
+        )
+    if len({r["source"] for r in rows}) != 1:
+        raise ValueError("Mixed engine sources")
+    confirm = stamp["phase"] == "confirm"
+    verdict = pair(rows, "local", "guard", confirm)
+    out = root / "tables"
+    out.mkdir(exist_ok=True)
+    (out / "results.jsonl").write_text(
+        "".join(json.dumps(r, sort_keys=True) + "\n" for r in rows)
+    )
+    (out / "decision.json").write_text(json.dumps(verdict, indent=2) + "\n")
+    with (out / "defences.csv").open("w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(
+            "nation seed arm turn army foe attack destroyed menLost ownTile danger action priorFoeTile distance relation defenceWin".split()
+        )
+        w.writerows(battles)
+    arms = list(dict.fromkeys(r["arm"] for r in rows))
+    lines = [
+        "# Frontier " + stamp["phase"],
+        "",
+        f"Game {stamp['engine']} · {len(rows)} campaigns · {sum(r['verifiedSteps']>0 for r in rows)} wins verified over {sum(r['verifiedSteps'] for r in rows):,} replay steps.",
+        "",
+        "| Nation | Arm | Wins | Near | Lost | Mean cities | Caught | Lost attacking | Deserted | Field casualties |",
+        "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|",
+    ]
+    for nation in ["All", *dict.fromkeys(r["nation"] for r in rows)]:
+        for a in arms:
+            x = stats(
+                [
+                    r
+                    for r in rows
+                    if r["arm"] == a and (nation == "All" or r["nation"] == nation)
+                ]
+            )
+            lines.append(
+                "| "
+                + " | ".join(
+                    [
+                        nation,
+                        a,
+                        *[f"{v:,.2f}" if i == 3 else f"{v:,}" for i, v in enumerate(x)],
+                    ]
+                )
+                + " |"
+            )
+    lines.extend(
+        [
+            "",
+            "## Guard against local",
+            "",
+            f"{verdict['pairs']} pairs, {verdict['wonBoth']} wins in both, {verdict['gained']} gained, {verdict['lost']} given up and {verdict['neither']} wins in neither. Mean city difference {verdict['cityDelta']:+.2f}. Gate {'passed' if verdict['passed'] else 'failed'}.",
+        ]
+    )
+    if confirm:
+        lines.append(f"Lower bound {verdict['lower']:.2f} cities.")
+    lines.extend(
+        [
+            "",
+            "## First incoming attack since the last own turn",
+            "",
+            "| Arm | Prior forecast | Defences | Expected survival | Observed survival |",
+            "|---|---|---:|---:|---:|",
+        ]
+    )
+    for a in arms:
+        for lo, hi in [(0, 0.55), (0.55, 0.8), (0.8, 1.01)]:
+            subset = [
+                b
+                for b in battles
+                if b[2] == a and b[6] == 1 and b[-1] != "" and lo <= float(b[-1]) < hi
+            ]
+            if subset:
+                lines.append(
+                    f"| {a} | {lo:.0%} to {min(1,hi):.0%} | {len(subset)} | {st.mean(float(b[-1]) for b in subset):.1%} | {st.mean(b[7]=='False' for b in subset):.1%} |"
+                )
+    lines.extend(
+        [
+            "",
+            "Prior estimates cover visible enemies within 32 tiles. Missing estimates and later attacks are excluded from this table and retained in the CSV. Near means 300–333 cities at expiry. Lost counts lost seats. All games count toward the city mean.",
+            "",
+            "[Campaign records](results.jsonl) · [All defences](defences.csv) · [Decision](decision.json)",
+        ]
+    )
+    (out / "README.md").write_text("\n".join(lines) + "\n")
+    print("\n".join(lines))
+    return verdict
