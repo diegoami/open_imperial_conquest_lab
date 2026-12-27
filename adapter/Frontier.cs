@@ -77,11 +77,12 @@ public sealed partial class Strategist
             return true;
         }
 
-        var enemies = _armies.Values.Where(e => Hostile(e.Nation)
-            && _map.Distance(army.Tile,e.Tile)<=settings.AvoidTiles).ToArray();
+        var hostiles = _armies.Values.Where(e => Hostile(e.Nation)).ToArray();
+        var enemies = hostiles.Where(e => _map.Distance(army.Tile, e.Tile) <= settings.AvoidTiles).ToArray();
         int Gap(int tile) => enemies.Min(e => _map.Distance(tile,e.Tile));
         var exit = reach.Keys.OrderByDescending(Gap).ThenBy(t=>reach[t]).ThenBy(t=>t).First();
-        double hold = enemies.Where(e => _map.Distance(exit,e.Tile)<=settings.AvoidTiles)
+        // The exit can bring the army within reach of a different hostile force.
+        double hold = hostiles.Where(e => _map.Distance(exit, e.Tile) <= settings.AvoidTiles)
             .Min(e => Forecast(army,e,false).OwnRetained);
         foreach (var e in enemies.OrderByDescending(e => Forecast(army,e,true).OwnRetained))
         {
