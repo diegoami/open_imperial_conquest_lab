@@ -1,0 +1,1321 @@
+nation	seed	arm	outcome	lostBy	turn	cities	destroyed	destroyedMen	battles	battlesWon	replayedTurns
+ptolemaic	2001	v0.1.5-dev	time		480	316	5	149089	76	71	0
+ptolemaic	2001	reserve3-steady	time		480	326	9	432428	92	82	0
+seleucid	2001	v0.1.5-dev	WON		382	334	4	132320	76	71	382
+seleucid	2001	reserve3-steady	time		480	325	11	358030	95	82	0
+carthage	2001	v0.1.5-dev	WON		400	334	4	103902	103	97	400
+carthage	2001	reserve3-steady	time		480	325	12	389755	110	97	0
+rome	2001	v0.1.5-dev	time		480	276	10	209436	95	82	0
+rome	2001	reserve3-steady	time		480	226	6	195344	87	79	0
+greece	2001	v0.1.5-dev	time		480	252	6	197937	101	90	0
+greece	2001	reserve3-steady	time		480	210	7	177076	105	97	0
+macedonia	2001	v0.1.5-dev	time		480	139	8	144981	69	61	0
+macedonia	2001	reserve3-steady	time		480	140	6	195015	57	44	0
+media	2001	v0.1.5-dev	lost	unpaid	83	18	1	81434	8	4	0
+media	2001	reserve3-steady	time		480	188	8	226956	59	50	0
+armenia	2001	v0.1.5-dev	time		480	120	4	99684	78	74	0
+armenia	2001	reserve3-steady	lost	conquered	61	0	0	0	2	1	0
+bithynia	2001	v0.1.5-dev	lost	unpaid	54	14	1	11418	4	3	0
+bithynia	2001	reserve3-steady	lost	conquered	156	0	1	31632	5	4	0
+thracia	2001	v0.1.5-dev	time		480	265	4	69301	116	111	0
+thracia	2001	reserve3-steady	lost	unpopular	207	63	5	160697	22	17	0
+numidia	2001	v0.1.5-dev	lost	unpaid	122	10	3	90357	6	2	0
+numidia	2001	reserve3-steady	lost	unpopular	174	7	4	107388	11	7	0
+ptolemaic	2002	v0.1.5-dev	time		480	319	7	144777	91	80	0
+ptolemaic	2002	reserve3-steady	WON		383	334	9	324827	71	60	383
+seleucid	2002	v0.1.5-dev	WON		415	334	5	93391	93	84	415
+seleucid	2002	reserve3-steady	WON		415	334	5	93391	93	84	415
+carthage	2002	v0.1.5-dev	time		480	183	14	324040	104	86	0
+carthage	2002	reserve3-steady	lost	unpopular	416	194	12	430666	85	70	0
+rome	2002	v0.1.5-dev	time		480	149	11	311465	89	73	0
+rome	2002	reserve3-steady	time		480	244	12	290461	90	74	0
+greece	2002	v0.1.5-dev	lost	unpopular	305	133	6	108427	54	47	0
+greece	2002	reserve3-steady	lost	unpopular	430	154	9	213558	52	40	0
+macedonia	2002	v0.1.5-dev	time		480	222	5	139974	78	71	0
+macedonia	2002	reserve3-steady	time		480	170	12	264740	94	82	0
+media	2002	v0.1.5-dev	time		480	157	7	103225	84	77	0
+media	2002	reserve3-steady	lost	unpopular	155	64	4	64630	16	12	0
+armenia	2002	v0.1.5-dev	lost	unpaid	294	9	4	135431	21	16	0
+armenia	2002	reserve3-steady	lost	conquered	88	0	1	22344	1	0	0
+bithynia	2002	v0.1.5-dev	lost	unpaid	151	23	1	74093	12	11	0
+bithynia	2002	reserve3-steady	lost	conquered	61	0	2	73673	4	2	0
+thracia	2002	v0.1.5-dev	lost	unpaid	41	10	0	0	5	4	0
+thracia	2002	reserve3-steady	time		480	232	9	206563	94	83	0
+numidia	2002	v0.1.5-dev	time		480	12	6	162886	27	20	0
+numidia	2002	reserve3-steady	lost	conquered	48	0	0	0	0	0	0
+ptolemaic	2003	v0.1.5-dev	WON		422	334	9	312012	79	66	422
+ptolemaic	2003	reserve3-steady	WON		459	334	6	281457	87	76	459
+seleucid	2003	v0.1.5-dev	lost	unpaid	420	181	4	98227	59	54	0
+seleucid	2003	reserve3-steady	lost	unpaid	420	181	4	98227	59	54	0
+carthage	2003	v0.1.5-dev	time		480	190	6	134845	96	82	0
+carthage	2003	reserve3-steady	time		480	271	9	234154	99	86	0
+rome	2003	v0.1.5-dev	time		480	289	7	113301	124	112	0
+rome	2003	reserve3-steady	time		480	267	10	231553	96	86	0
+greece	2003	v0.1.5-dev	time		480	266	8	229919	130	120	0
+greece	2003	reserve3-steady	time		480	251	12	243826	114	100	0
+macedonia	2003	v0.1.5-dev	time		480	23	8	178077	101	80	0
+macedonia	2003	reserve3-steady	time		480	271	9	148024	115	105	0
+media	2003	v0.1.5-dev	time		480	154	6	84050	95	87	0
+media	2003	reserve3-steady	time		480	204	7	208392	87	76	0
+armenia	2003	v0.1.5-dev	lost	unpaid	71	7	2	49039	3	1	0
+armenia	2003	reserve3-steady	lost	conquered	102	0	4	143293	4	0	0
+bithynia	2003	v0.1.5-dev	lost	unpaid	33	8	1	36865	4	3	0
+bithynia	2003	reserve3-steady	lost	conquered	51	0	0	0	2	1	0
+thracia	2003	v0.1.5-dev	lost	unpaid	113	15	3	76827	12	9	0
+thracia	2003	reserve3-steady	lost	unpopular	103	34	4	159022	11	6	0
+numidia	2003	v0.1.5-dev	lost	unpaid	39	10	0	0	1	0	0
+numidia	2003	reserve3-steady	lost	conquered	75	0	0	0	2	2	0
+ptolemaic	2004	v0.1.5-dev	WON		424	334	3	125025	68	64	424
+ptolemaic	2004	reserve3-steady	time		480	314	10	362801	90	79	0
+seleucid	2004	v0.1.5-dev	WON		432	334	4	107564	104	100	432
+seleucid	2004	reserve3-steady	WON		432	334	4	107564	104	100	432
+carthage	2004	v0.1.5-dev	WON		388	334	4	154524	82	76	388
+carthage	2004	reserve3-steady	WON		478	334	7	168390	99	90	478
+rome	2004	v0.1.5-dev	lost	unpopular	348	128	8	147035	53	41	0
+rome	2004	reserve3-steady	lost	unpopular	109	33	1	37288	20	16	0
+greece	2004	v0.1.5-dev	lost	unpopular	424	207	4	113345	86	78	0
+greece	2004	reserve3-steady	time		480	289	7	218137	83	74	0
+macedonia	2004	v0.1.5-dev	time		480	257	3	46624	108	102	0
+macedonia	2004	reserve3-steady	time		480	220	6	97334	101	93	0
+media	2004	v0.1.5-dev	time		480	223	5	101877	88	79	0
+media	2004	reserve3-steady	lost	unpopular	219	62	8	195110	29	20	0
+armenia	2004	v0.1.5-dev	lost	unpaid	77	7	2	25696	3	1	0
+armenia	2004	reserve3-steady	lost	unpaid	144	14	2	19264	18	15	0
+bithynia	2004	v0.1.5-dev	time		480	283	3	78046	78	74	0
+bithynia	2004	reserve3-steady	lost	unpopular	219	25	1	11550	27	24	0
+thracia	2004	v0.1.5-dev	time		480	192	6	146171	90	78	0
+thracia	2004	reserve3-steady	lost	unpopular	326	120	9	261293	55	44	0
+numidia	2004	v0.1.5-dev	lost	unpaid	42	10	1	14437	1	0	0
+numidia	2004	reserve3-steady	lost	conquered	66	0	3	55692	4	0	0
+ptolemaic	2005	v0.1.5-dev	WON		385	334	3	72528	68	63	385
+ptolemaic	2005	reserve3-steady	WON		411	334	9	399770	87	78	411
+seleucid	2005	v0.1.5-dev	WON		401	334	9	403520	93	80	401
+seleucid	2005	reserve3-steady	WON		401	334	9	403520	93	80	401
+carthage	2005	v0.1.5-dev	time		480	322	13	352465	133	115	0
+carthage	2005	reserve3-steady	time		480	252	10	250834	102	92	0
+rome	2005	v0.1.5-dev	time		480	229	11	205224	98	84	0
+rome	2005	reserve3-steady	time		480	224	7	195411	98	89	0
+greece	2005	v0.1.5-dev	time		480	327	11	179360	105	94	0
+greece	2005	reserve3-steady	time		480	295	9	196401	122	111	0
+macedonia	2005	v0.1.5-dev	time		480	254	6	107761	104	93	0
+macedonia	2005	reserve3-steady	time		480	251	6	81241	124	115	0
+media	2005	v0.1.5-dev	lost	unpaid	176	30	6	219799	20	12	0
+media	2005	reserve3-steady	time		480	202	10	182551	72	60	0
+armenia	2005	v0.1.5-dev	lost	unpaid	32	7	1	14000	3	2	0
+armenia	2005	reserve3-steady	time		480	107	4	62710	99	93	0
+bithynia	2005	v0.1.5-dev	lost	unpaid	125	15	2	33859	11	9	0
+bithynia	2005	reserve3-steady	lost	unpaid	66	9	0	0	2	2	0
+thracia	2005	v0.1.5-dev	lost	unpopular	272	25	5	123405	15	8	0
+thracia	2005	reserve3-steady	lost	unpopular	478	172	9	144788	107	94	0
+numidia	2005	v0.1.5-dev	time		480	14	4	175920	65	58	0
+numidia	2005	reserve3-steady	lost	unpopular	280	10	7	199633	17	10	0
+ptolemaic	2006	v0.1.5-dev	WON		377	334	5	195616	82	73	377
+ptolemaic	2006	reserve3-steady	WON		366	334	2	76054	67	63	366
+seleucid	2006	v0.1.5-dev	time		480	239	3	72320	72	65	0
+seleucid	2006	reserve3-steady	time		480	239	3	72320	72	65	0
+carthage	2006	v0.1.5-dev	time		480	309	13	426939	103	87	0
+carthage	2006	reserve3-steady	time		480	266	13	309788	110	95	0
+rome	2006	v0.1.5-dev	time		480	198	8	174356	90	80	0
+rome	2006	reserve3-steady	time		480	171	2	31252	83	77	0
+greece	2006	v0.1.5-dev	time		480	314	5	109853	105	96	0
+greece	2006	reserve3-steady	time		480	284	10	192089	110	98	0
+macedonia	2006	v0.1.5-dev	lost	unpopular	151	16	3	66176	18	13	0
+macedonia	2006	reserve3-steady	time		480	248	9	279267	91	77	0
+media	2006	v0.1.5-dev	time		480	175	3	44745	78	72	0
+media	2006	reserve3-steady	time		480	155	4	64701	72	65	0
+armenia	2006	v0.1.5-dev	lost	unpaid	65	8	0	0	0	0	0
+armenia	2006	reserve3-steady	lost	conquered	64	0	2	47435	3	1	0
+bithynia	2006	v0.1.5-dev	lost	unpaid	78	15	0	0	6	6	0
+bithynia	2006	reserve3-steady	time		480	157	10	232177	92	79	0
+thracia	2006	v0.1.5-dev	lost	unpopular	124	12	3	132125	4	0	0
+thracia	2006	reserve3-steady	lost	unpopular	321	16	5	115295	15	7	0
+numidia	2006	v0.1.5-dev	time		480	24	5	142622	69	62	0
+numidia	2006	reserve3-steady	lost	unpaid	42	10	0	0	1	0	0
+ptolemaic	2007	v0.1.5-dev	WON		371	334	7	187229	91	82	371
+ptolemaic	2007	reserve3-steady	WON		396	334	4	186471	87	81	396
+seleucid	2007	v0.1.5-dev	WON		462	334	6	140907	96	88	462
+seleucid	2007	reserve3-steady	WON		462	334	6	140907	96	88	462
+carthage	2007	v0.1.5-dev	time		480	266	12	349156	93	79	0
+carthage	2007	reserve3-steady	time		480	176	14	432184	111	96	0
+rome	2007	v0.1.5-dev	lost	unpopular	398	174	5	138961	79	72	0
+rome	2007	reserve3-steady	time		480	162	12	269457	109	91	0
+greece	2007	v0.1.5-dev	time		480	293	4	37809	116	109	0
+greece	2007	reserve3-steady	time		480	293	5	91061	108	102	0
+macedonia	2007	v0.1.5-dev	time		480	251	8	200597	129	117	0
+macedonia	2007	reserve3-steady	lost	conquered	60	0	1	48000	4	2	0
+media	2007	v0.1.5-dev	time		480	174	6	117589	85	78	0
+media	2007	reserve3-steady	time		480	173	4	50552	70	66	0
+armenia	2007	v0.1.5-dev	lost	unpaid	103	10	0	0	2	1	0
+armenia	2007	reserve3-steady	lost	unpaid	294	11	4	105720	23	19	0
+bithynia	2007	v0.1.5-dev	time		480	20	7	137885	66	57	0
+bithynia	2007	reserve3-steady	lost	conquered	29	0	1	22608	3	2	0
+thracia	2007	v0.1.5-dev	lost	conquered	120	0	2	96897	3	0	0
+thracia	2007	reserve3-steady	time		480	109	5	102970	58	51	0
+numidia	2007	v0.1.5-dev	lost	unpaid	83	13	0	0	4	4	0
+numidia	2007	reserve3-steady	lost	conquered	98	0	0	0	3	1	0
+ptolemaic	2008	v0.1.5-dev	WON		470	334	7	191874	90	80	470
+ptolemaic	2008	reserve3-steady	WON		397	334	5	101251	70	66	397
+seleucid	2008	v0.1.5-dev	time		480	260	8	251970	93	82	0
+seleucid	2008	reserve3-steady	time		480	260	8	251970	93	82	0
+carthage	2008	v0.1.5-dev	time		480	184	12	471785	92	77	0
+carthage	2008	reserve3-steady	time		480	248	16	489923	106	88	0
+rome	2008	v0.1.5-dev	time		480	225	12	227860	116	100	0
+rome	2008	reserve3-steady	lost	unpopular	115	51	3	99651	17	13	0
+greece	2008	v0.1.5-dev	time		480	232	8	208785	109	100	0
+greece	2008	reserve3-steady	time		480	295	8	120091	131	119	0
+macedonia	2008	v0.1.5-dev	time		480	211	7	134431	113	102	0
+macedonia	2008	reserve3-steady	lost	conquered	46	0	1	10621	6	5	0
+media	2008	v0.1.5-dev	time		480	281	3	139634	43	39	0
+media	2008	reserve3-steady	lost	unpopular	203	26	6	241193	17	9	0
+armenia	2008	v0.1.5-dev	lost	unpaid	24	7	0	0	0	0	0
+armenia	2008	reserve3-steady	lost	conquered	68	0	1	34080	2	0	0
+bithynia	2008	v0.1.5-dev	lost	unpaid	116	15	1	30106	18	14	0
+bithynia	2008	reserve3-steady	lost	unpopular	90	12	3	160752	6	2	0
+thracia	2008	v0.1.5-dev	time		480	285	7	198284	112	105	0
+thracia	2008	reserve3-steady	lost	conquered	103	0	4	116804	7	2	0
+numidia	2008	v0.1.5-dev	lost	unpopular	109	8	1	25334	1	0	0
+numidia	2008	reserve3-steady	time		480	28	7	172628	48	38	0
+ptolemaic	2009	v0.1.5-dev	time		480	323	4	142697	102	95	0
+ptolemaic	2009	reserve3-steady	WON		386	334	4	124555	87	81	386
+seleucid	2009	v0.1.5-dev	time		480	327	8	212752	101	91	0
+seleucid	2009	reserve3-steady	time		480	327	8	212752	101	91	0
+carthage	2009	v0.1.5-dev	time		480	204	12	335870	110	93	0
+carthage	2009	reserve3-steady	time		480	314	11	355421	101	87	0
+rome	2009	v0.1.5-dev	time		480	279	2	51662	105	101	0
+rome	2009	reserve3-steady	time		480	230	8	216145	96	83	0
+greece	2009	v0.1.5-dev	time		480	155	11	254681	94	84	0
+greece	2009	reserve3-steady	time		480	283	9	283756	109	97	0
+macedonia	2009	v0.1.5-dev	time		480	223	7	149692	102	93	0
+macedonia	2009	reserve3-steady	time		480	276	6	104184	109	100	0
+media	2009	v0.1.5-dev	time		480	168	10	240642	62	51	0
+media	2009	reserve3-steady	time		480	183	4	145140	72	67	0
+armenia	2009	v0.1.5-dev	time		480	157	9	189296	69	57	0
+armenia	2009	reserve3-steady	lost	conquered	60	0	1	14948	1	0	0
+bithynia	2009	v0.1.5-dev	time		480	247	5	134926	113	103	0
+bithynia	2009	reserve3-steady	lost	conquered	45	0	1	30257	2	1	0
+thracia	2009	v0.1.5-dev	time		480	310	6	102331	116	110	0
+thracia	2009	reserve3-steady	lost	unpopular	164	25	6	202227	11	3	0
+numidia	2009	v0.1.5-dev	lost	unpaid	35	11	1	52659	1	0	0
+numidia	2009	reserve3-steady	time		480	30	10	217688	67	57	0
+ptolemaic	2010	v0.1.5-dev	time		480	328	5	216030	84	72	0
+ptolemaic	2010	reserve3-steady	time		480	299	6	203456	100	91	0
+seleucid	2010	v0.1.5-dev	time		480	299	15	612515	98	82	0
+seleucid	2010	reserve3-steady	time		480	299	15	612515	98	82	0
+carthage	2010	v0.1.5-dev	WON		392	334	7	246028	89	81	392
+carthage	2010	reserve3-steady	time		480	327	9	192661	109	97	0
+rome	2010	v0.1.5-dev	time		480	280	7	112487	126	118	0
+rome	2010	reserve3-steady	time		480	302	4	58670	116	107	0
+greece	2010	v0.1.5-dev	time		480	302	5	154118	113	105	0
+greece	2010	reserve3-steady	lost	unpopular	190	113	6	91113	33	26	0
+macedonia	2010	v0.1.5-dev	time		480	246	8	245047	82	69	0
+macedonia	2010	reserve3-steady	time		480	256	4	93750	90	85	0
+media	2010	v0.1.5-dev	time		480	195	6	80308	80	73	0
+media	2010	reserve3-steady	time		480	199	5	136686	95	85	0
+armenia	2010	v0.1.5-dev	lost	unpopular	136	15	3	94855	14	9	0
+armenia	2010	reserve3-steady	time		480	177	7	256278	60	53	0
+bithynia	2010	v0.1.5-dev	lost	conquered	156	0	3	53259	10	5	0
+bithynia	2010	reserve3-steady	time		480	111	13	286244	127	109	0
+thracia	2010	v0.1.5-dev	time		480	256	6	139771	84	78	0
+thracia	2010	reserve3-steady	time		480	327	5	97690	85	78	0
+numidia	2010	v0.1.5-dev	lost	unpaid	270	13	1	30687	8	6	0
+numidia	2010	reserve3-steady	time		480	72	2	47448	56	53	0
+ptolemaic	2011	v0.1.5-dev	WON		417	334	3	108099	84	80	417
+ptolemaic	2011	reserve3-steady	WON		321	334	4	180089	65	61	321
+seleucid	2011	v0.1.5-dev	time		480	326	7	260983	86	78	0
+seleucid	2011	reserve3-steady	time		480	326	7	260983	86	78	0
+carthage	2011	v0.1.5-dev	time		480	270	9	238393	89	78	0
+carthage	2011	reserve3-steady	WON		477	334	5	175215	93	87	477
+rome	2011	v0.1.5-dev	time		480	227	10	336075	98	86	0
+rome	2011	reserve3-steady	time		480	226	12	393053	111	98	0
+greece	2011	v0.1.5-dev	lost	unpopular	256	109	5	58106	31	23	0
+greece	2011	reserve3-steady	lost	unpopular	49	26	3	122866	5	2	0
+macedonia	2011	v0.1.5-dev	time		480	212	4	70012	110	104	0
+macedonia	2011	reserve3-steady	time		480	266	10	135292	137	124	0
+media	2011	v0.1.5-dev	time		480	178	2	16933	62	59	0
+media	2011	reserve3-steady	time		480	170	4	113804	79	75	0
+armenia	2011	v0.1.5-dev	lost	unpaid	46	7	1	27623	1	0	0
+armenia	2011	reserve3-steady	time		480	172	8	194402	80	71	0
+bithynia	2011	v0.1.5-dev	lost	unpaid	62	15	0	0	6	6	0
+bithynia	2011	reserve3-steady	lost	conquered	151	0	2	29622	3	1	0
+thracia	2011	v0.1.5-dev	time		480	87	10	287704	61	45	0
+thracia	2011	reserve3-steady	time		480	191	4	53704	93	84	0
+numidia	2011	v0.1.5-dev	lost	unpaid	39	10	0	0	1	1	0
+numidia	2011	reserve3-steady	lost	unpaid	61	9	0	0	0	0	0
+ptolemaic	2012	v0.1.5-dev	WON		472	334	5	177209	93	82	472
+ptolemaic	2012	reserve3-steady	WON		359	334	3	49596	75	70	359
+seleucid	2012	v0.1.5-dev	lost	unpopular	341	175	6	125979	68	60	0
+seleucid	2012	reserve3-steady	lost	unpopular	341	175	6	125979	68	60	0
+carthage	2012	v0.1.5-dev	time		480	294	10	189291	100	87	0
+carthage	2012	reserve3-steady	WON		460	334	10	214141	105	94	460
+rome	2012	v0.1.5-dev	time		480	238	5	139057	96	88	0
+rome	2012	reserve3-steady	time		480	199	12	257515	116	102	0
+greece	2012	v0.1.5-dev	time		480	254	9	198645	121	107	0
+greece	2012	reserve3-steady	time		480	297	6	119123	98	89	0
+macedonia	2012	v0.1.5-dev	time		480	280	6	94377	114	103	0
+macedonia	2012	reserve3-steady	time		480	197	9	232657	102	88	0
+media	2012	v0.1.5-dev	time		480	303	9	261956	88	77	0
+media	2012	reserve3-steady	time		480	84	7	167777	84	72	0
+armenia	2012	v0.1.5-dev	time		480	193	2	55618	83	75	0
+armenia	2012	reserve3-steady	lost	conquered	40	0	1	11346	3	2	0
+bithynia	2012	v0.1.5-dev	lost	unpaid	72	11	1	25831	13	10	0
+bithynia	2012	reserve3-steady	lost	unpopular	212	26	5	78384	18	10	0
+thracia	2012	v0.1.5-dev	lost	unpopular	406	26	16	567693	36	20	0
+thracia	2012	reserve3-steady	lost	unpopular	414	208	4	78104	59	55	0
+numidia	2012	v0.1.5-dev	lost	unpaid	42	12	0	0	1	1	0
+numidia	2012	reserve3-steady	time		480	26	5	185301	40	35	0
+ptolemaic	2013	v0.1.5-dev	WON		412	334	7	221393	90	80	412
+ptolemaic	2013	reserve3-steady	time		480	327	6	292481	71	64	0
+seleucid	2013	v0.1.5-dev	WON		420	334	3	96888	69	65	420
+seleucid	2013	reserve3-steady	WON		420	334	3	96888	69	65	420
+carthage	2013	v0.1.5-dev	time		480	202	10	318166	99	88	0
+carthage	2013	reserve3-steady	time		480	311	12	218158	132	120	0
+rome	2013	v0.1.5-dev	lost	unpopular	174	52	5	180384	30	24	0
+rome	2013	reserve3-steady	time		480	219	8	151888	92	76	0
+greece	2013	v0.1.5-dev	time		480	261	9	206286	109	95	0
+greece	2013	reserve3-steady	time		480	287	6	142527	110	99	0
+macedonia	2013	v0.1.5-dev	time		480	253	7	103502	103	93	0
+macedonia	2013	reserve3-steady	time		480	174	6	137838	94	85	0
+media	2013	v0.1.5-dev	time		480	156	8	152316	93	81	0
+media	2013	reserve3-steady	time		480	62	9	191582	136	124	0
+armenia	2013	v0.1.5-dev	time		480	142	6	163760	70	63	0
+armenia	2013	reserve3-steady	time		480	194	2	91814	82	76	0
+bithynia	2013	v0.1.5-dev	time		480	193	8	172071	92	83	0
+bithynia	2013	reserve3-steady	lost	conquered	31	0	1	32533	2	1	0
+thracia	2013	v0.1.5-dev	time		480	137	10	276067	76	64	0
+thracia	2013	reserve3-steady	lost	unpaid	30	12	1	51437	2	1	0
+numidia	2013	v0.1.5-dev	lost	conquered	235	0	2	42124	30	24	0
+numidia	2013	reserve3-steady	time		480	31	13	272449	61	48	0
+ptolemaic	2014	v0.1.5-dev	time		480	328	7	184825	83	72	0
+ptolemaic	2014	reserve3-steady	WON		468	334	12	453956	111	95	468
+seleucid	2014	v0.1.5-dev	time		480	318	7	166310	98	90	0
+seleucid	2014	reserve3-steady	time		480	318	7	166310	98	90	0
+carthage	2014	v0.1.5-dev	WON		477	334	8	163194	97	86	477
+carthage	2014	reserve3-steady	WON		449	334	5	131257	83	75	449
+rome	2014	v0.1.5-dev	lost	unpopular	168	68	2	128845	21	17	0
+rome	2014	reserve3-steady	time		480	251	13	340769	114	98	0
+greece	2014	v0.1.5-dev	time		480	238	8	229715	89	77	0
+greece	2014	reserve3-steady	lost	unpopular	44	16	1	70736	5	1	0
+macedonia	2014	v0.1.5-dev	time		480	96	8	177774	91	77	0
+macedonia	2014	reserve3-steady	lost	unpopular	447	198	7	290380	85	77	0
+media	2014	v0.1.5-dev	lost	unpopular	343	102	9	138373	70	55	0
+media	2014	reserve3-steady	time		480	254	2	55814	93	90	0
+armenia	2014	v0.1.5-dev	lost	unpaid	306	17	6	115071	37	31	0
+armenia	2014	reserve3-steady	time		480	225	4	104558	81	76	0
+bithynia	2014	v0.1.5-dev	lost	unpaid	37	16	0	0	4	2	0
+bithynia	2014	reserve3-steady	lost	conquered	53	0	1	25372	2	1	0
+thracia	2014	v0.1.5-dev	lost	unpaid	180	31	2	51410	17	14	0
+thracia	2014	reserve3-steady	time		480	179	10	271410	93	81	0
+numidia	2014	v0.1.5-dev	time		480	62	6	153782	74	67	0
+numidia	2014	reserve3-steady	lost	conquered	142	0	2	43607	6	3	0
+ptolemaic	2015	v0.1.5-dev	WON		388	334	6	214624	77	69	388
+ptolemaic	2015	reserve3-steady	WON		402	334	5	198526	82	74	402
+seleucid	2015	v0.1.5-dev	WON		351	334	1	20923	81	79	351
+seleucid	2015	reserve3-steady	WON		351	334	1	20923	81	79	351
+carthage	2015	v0.1.5-dev	time		480	280	15	543156	118	101	0
+carthage	2015	reserve3-steady	time		480	242	9	262004	104	89	0
+rome	2015	v0.1.5-dev	time		480	307	8	177096	112	101	0
+rome	2015	reserve3-steady	time		480	305	7	219574	96	89	0
+greece	2015	v0.1.5-dev	time		480	251	4	152770	111	106	0
+greece	2015	reserve3-steady	time		480	254	7	154833	90	80	0
+macedonia	2015	v0.1.5-dev	time		480	240	8	208241	102	91	0
+macedonia	2015	reserve3-steady	time		480	221	7	172475	87	77	0
+media	2015	v0.1.5-dev	time		480	192	9	249848	78	67	0
+media	2015	reserve3-steady	time		480	13	11	274590	34	23	0
+armenia	2015	v0.1.5-dev	lost	conquered	60	0	2	89176	3	1	0
+armenia	2015	reserve3-steady	lost	conquered	50	0	1	23370	1	0	0
+bithynia	2015	v0.1.5-dev	lost	unpaid	19	7	0	0	1	1	0
+bithynia	2015	reserve3-steady	lost	conquered	38	0	1	37931	3	2	0
+thracia	2015	v0.1.5-dev	time		480	236	16	370743	105	85	0
+thracia	2015	reserve3-steady	time		480	260	8	140560	91	83	0
+numidia	2015	v0.1.5-dev	lost	conquered	116	0	2	86516	2	0	0
+numidia	2015	reserve3-steady	lost	unpaid	156	7	0	0	5	5	0
+ptolemaic	2016	v0.1.5-dev	WON		438	334	7	249401	89	81	438
+ptolemaic	2016	reserve3-steady	time		480	327	7	281862	111	98	0
+seleucid	2016	v0.1.5-dev	WON		445	334	1	14680	87	82	445
+seleucid	2016	reserve3-steady	WON		445	334	1	14680	87	82	445
+carthage	2016	v0.1.5-dev	time		480	299	10	350861	90	73	0
+carthage	2016	reserve3-steady	time		480	147	24	628603	104	75	0
+rome	2016	v0.1.5-dev	time		480	230	7	73734	98	87	0
+rome	2016	reserve3-steady	time		480	159	10	238125	103	86	0
+greece	2016	v0.1.5-dev	time		480	233	6	88765	118	108	0
+greece	2016	reserve3-steady	time		480	225	10	265575	103	92	0
+macedonia	2016	v0.1.5-dev	lost	unpopular	295	41	7	134839	30	21	0
+macedonia	2016	reserve3-steady	time		480	158	13	299381	84	68	0
+media	2016	v0.1.5-dev	lost	unpaid	94	13	4	113508	9	5	0
+media	2016	reserve3-steady	WON		468	334	3	61116	60	55	468
+armenia	2016	v0.1.5-dev	time		480	151	10	315298	71	58	0
+armenia	2016	reserve3-steady	lost	unpopular	246	25	4	107572	23	19	0
+bithynia	2016	v0.1.5-dev	lost	conquered	49	0	1	14000	5	3	0
+bithynia	2016	reserve3-steady	time		480	173	4	89400	108	104	0
+thracia	2016	v0.1.5-dev	lost	unpaid	56	12	1	18189	4	3	0
+thracia	2016	reserve3-steady	time		480	74	8	178145	99	89	0
+numidia	2016	v0.1.5-dev	lost	conquered	170	0	4	123118	8	3	0
+numidia	2016	reserve3-steady	lost	unpopular	289	8	3	86235	12	8	0
+ptolemaic	2017	v0.1.5-dev	time		480	317	6	234212	96	87	0
+ptolemaic	2017	reserve3-steady	WON		391	334	2	37069	73	70	391
+seleucid	2017	v0.1.5-dev	WON		437	334	2	88630	103	99	437
+seleucid	2017	reserve3-steady	WON		437	334	2	88630	103	99	437
+carthage	2017	v0.1.5-dev	time		480	233	13	373080	90	77	0
+carthage	2017	reserve3-steady	WON		464	334	8	215403	88	74	464
+rome	2017	v0.1.5-dev	time		480	228	9	225460	93	79	0
+rome	2017	reserve3-steady	time		480	255	8	214182	104	95	0
+greece	2017	v0.1.5-dev	time		480	284	7	152507	117	106	0
+greece	2017	reserve3-steady	time		480	317	9	140841	102	95	0
+macedonia	2017	v0.1.5-dev	time		480	261	6	132633	109	101	0
+macedonia	2017	reserve3-steady	time		480	224	5	109502	128	120	0
+media	2017	v0.1.5-dev	time		480	170	7	215732	81	71	0
+media	2017	reserve3-steady	lost	unpopular	274	126	5	179924	32	26	0
+armenia	2017	v0.1.5-dev	time		480	184	3	130861	88	83	0
+armenia	2017	reserve3-steady	lost	unpopular	380	30	12	239016	49	31	0
+bithynia	2017	v0.1.5-dev	lost	unpaid	15	8	0	0	1	1	0
+bithynia	2017	reserve3-steady	lost	conquered	35	0	1	26697	4	3	0
+thracia	2017	v0.1.5-dev	time		480	222	4	97015	105	100	0
+thracia	2017	reserve3-steady	lost	conquered	97	0	1	40646	5	2	0
+numidia	2017	v0.1.5-dev	time		480	58	10	310088	64	52	0
+numidia	2017	reserve3-steady	lost	unpaid	60	8	0	0	2	1	0
+ptolemaic	2018	v0.1.5-dev	WON		349	334	4	183094	74	69	349
+ptolemaic	2018	reserve3-steady	WON		414	334	5	276274	93	83	414
+seleucid	2018	v0.1.5-dev	time		480	263	10	284396	101	84	0
+seleucid	2018	reserve3-steady	time		480	263	10	284396	101	84	0
+carthage	2018	v0.1.5-dev	time		480	328	15	348114	106	90	0
+carthage	2018	reserve3-steady	time		480	316	13	347777	99	84	0
+rome	2018	v0.1.5-dev	time		480	265	8	148015	122	111	0
+rome	2018	reserve3-steady	time		480	199	6	97846	108	99	0
+greece	2018	v0.1.5-dev	lost	unpopular	381	190	4	49013	79	71	0
+greece	2018	reserve3-steady	time		480	230	9	219042	101	90	0
+macedonia	2018	v0.1.5-dev	time		480	230	6	162081	99	92	0
+macedonia	2018	reserve3-steady	time		480	148	8	181775	74	64	0
+media	2018	v0.1.5-dev	time		480	201	5	131620	75	68	0
+media	2018	reserve3-steady	lost	unpaid	183	6	5	211049	17	12	0
+armenia	2018	v0.1.5-dev	lost	unpaid	83	8	0	0	2	2	0
+armenia	2018	reserve3-steady	lost	conquered	75	0	2	32399	4	2	0
+bithynia	2018	v0.1.5-dev	time		480	160	8	200981	82	73	0
+bithynia	2018	reserve3-steady	time		480	178	10	261624	73	62	0
+thracia	2018	v0.1.5-dev	time		480	176	16	236001	116	99	0
+thracia	2018	reserve3-steady	time		480	221	10	250516	103	92	0
+numidia	2018	v0.1.5-dev	time		480	28	3	109570	27	23	0
+numidia	2018	reserve3-steady	lost	unpopular	115	7	4	111144	9	4	0
+ptolemaic	2019	v0.1.5-dev	time		480	318	4	246454	85	78	0
+ptolemaic	2019	reserve3-steady	WON		402	334	6	278116	92	82	402
+seleucid	2019	v0.1.5-dev	WON		363	334	9	300999	83	72	363
+seleucid	2019	reserve3-steady	WON		363	334	9	300999	83	72	363
+carthage	2019	v0.1.5-dev	lost	unpopular	429	197	15	439187	84	66	0
+carthage	2019	reserve3-steady	WON		405	334	7	212136	100	93	405
+rome	2019	v0.1.5-dev	time		480	132	11	330979	82	66	0
+rome	2019	reserve3-steady	time		480	305	11	265503	110	100	0
+greece	2019	v0.1.5-dev	lost	unpopular	319	122	7	285962	48	41	0
+greece	2019	reserve3-steady	time		480	258	6	115536	92	82	0
+macedonia	2019	v0.1.5-dev	lost	unpaid	194	8	1	18341	19	16	0
+macedonia	2019	reserve3-steady	lost	unpopular	368	66	6	126261	51	43	0
+media	2019	v0.1.5-dev	time		480	271	4	111099	82	75	0
+media	2019	reserve3-steady	time		480	157	12	316787	85	72	0
+armenia	2019	v0.1.5-dev	time		480	83	9	242328	60	49	0
+armenia	2019	reserve3-steady	time		480	131	6	116418	68	61	0
+bithynia	2019	v0.1.5-dev	lost	unpaid	64	6	2	85793	10	8	0
+bithynia	2019	reserve3-steady	lost	unpopular	279	9	5	96322	20	15	0
+thracia	2019	v0.1.5-dev	lost	unpopular	187	14	3	64192	8	1	0
+thracia	2019	reserve3-steady	lost	unpopular	333	25	7	203331	14	5	0
+numidia	2019	v0.1.5-dev	lost	unpaid	38	11	1	37595	1	0	0
+numidia	2019	reserve3-steady	lost	unpaid	114	10	0	0	0	0	0
+ptolemaic	2020	v0.1.5-dev	WON		451	334	5	141103	78	70	451
+ptolemaic	2020	reserve3-steady	WON		405	334	6	102335	74	63	405
+seleucid	2020	v0.1.5-dev	time		480	201	10	310811	87	73	0
+seleucid	2020	reserve3-steady	time		480	201	10	310811	87	73	0
+carthage	2020	v0.1.5-dev	WON		375	334	7	183360	94	86	375
+carthage	2020	reserve3-steady	time		480	282	10	440065	101	89	0
+rome	2020	v0.1.5-dev	time		480	200	8	148801	108	97	0
+rome	2020	reserve3-steady	time		480	209	11	305271	110	97	0
+greece	2020	v0.1.5-dev	time		480	253	8	224181	145	134	0
+greece	2020	reserve3-steady	time		480	199	13	315678	94	80	0
+macedonia	2020	v0.1.5-dev	time		480	216	7	201384	94	84	0
+macedonia	2020	reserve3-steady	time		480	64	12	237091	82	67	0
+media	2020	v0.1.5-dev	lost	unpopular	439	151	5	122734	70	64	0
+media	2020	reserve3-steady	time		480	283	8	181977	81	71	0
+armenia	2020	v0.1.5-dev	lost	unpaid	98	17	1	26966	11	7	0
+armenia	2020	reserve3-steady	time		480	115	10	213558	64	49	0
+bithynia	2020	v0.1.5-dev	time		480	180	11	338346	97	83	0
+bithynia	2020	reserve3-steady	lost	conquered	35	0	1	28500	3	1	0
+thracia	2020	v0.1.5-dev	time		480	247	3	70278	106	102	0
+thracia	2020	reserve3-steady	lost	unpopular	250	15	3	128490	5	0	0
+numidia	2020	v0.1.5-dev	lost	unpaid	90	14	1	6913	3	2	0
+numidia	2020	reserve3-steady	time		480	18	5	170187	27	19	0
+ptolemaic	2021	v0.1.5-dev	time		480	309	4	144351	97	91	0
+ptolemaic	2021	reserve3-steady	WON		428	334	4	88486	83	78	428
+seleucid	2021	v0.1.5-dev	WON		464	334	8	280911	95	84	464
+seleucid	2021	reserve3-steady	WON		464	334	8	280911	95	84	464
+carthage	2021	v0.1.5-dev	time		480	209	15	344728	108	87	0
+carthage	2021	reserve3-steady	time		480	327	15	294839	121	107	0
+rome	2021	v0.1.5-dev	time		480	270	9	136748	126	117	0
+rome	2021	reserve3-steady	time		480	281	6	69676	96	87	0
+greece	2021	v0.1.5-dev	time		480	293	5	70828	102	94	0
+greece	2021	reserve3-steady	time		480	252	7	258137	106	99	0
+macedonia	2021	v0.1.5-dev	time		480	292	7	135672	103	96	0
+macedonia	2021	reserve3-steady	lost	unpopular	144	15	4	72417	19	14	0
+media	2021	v0.1.5-dev	lost	unpaid	134	19	2	35433	12	8	0
+media	2021	reserve3-steady	time		480	245	4	80797	70	65	0
+armenia	2021	v0.1.5-dev	lost	unpaid	71	6	1	37932	1	0	0
+armenia	2021	reserve3-steady	lost	conquered	69	0	0	0	1	1	0
+bithynia	2021	v0.1.5-dev	time		480	326	6	177959	89	83	0
+bithynia	2021	reserve3-steady	lost	conquered	65	0	2	76810	3	1	0
+thracia	2021	v0.1.5-dev	time		480	109	11	199032	111	97	0
+thracia	2021	reserve3-steady	time		480	254	6	223711	85	78	0
+numidia	2021	v0.1.5-dev	lost	conquered	44	0	0	0	2	1	0
+numidia	2021	reserve3-steady	lost	conquered	82	0	1	23196	3	2	0
+ptolemaic	2022	v0.1.5-dev	WON		447	334	9	285608	87	77	447
+ptolemaic	2022	reserve3-steady	WON		332	334	3	167011	70	65	332
+seleucid	2022	v0.1.5-dev	time		480	199	15	367540	96	78	0
+seleucid	2022	reserve3-steady	WON		428	334	7	209931	100	93	428
+carthage	2022	v0.1.5-dev	WON		446	334	9	241717	89	77	446
+carthage	2022	reserve3-steady	lost	unpopular	350	231	6	221062	86	79	0
+rome	2022	v0.1.5-dev	time		480	308	9	184549	108	94	0
+rome	2022	reserve3-steady	time		480	266	8	154371	98	84	0
+greece	2022	v0.1.5-dev	time		480	287	7	151276	119	109	0
+greece	2022	reserve3-steady	time		480	252	9	194816	89	76	0
+macedonia	2022	v0.1.5-dev	lost	conquered	227	0	7	88891	42	33	0
+macedonia	2022	reserve3-steady	time		480	50	13	192831	67	52	0
+media	2022	v0.1.5-dev	time		480	160	6	184913	61	50	0
+media	2022	reserve3-steady	lost	unpopular	206	83	4	106782	24	18	0
+armenia	2022	v0.1.5-dev	lost	conquered	71	0	2	31686	3	1	0
+armenia	2022	reserve3-steady	time		480	175	4	70761	101	94	0
+bithynia	2022	v0.1.5-dev	lost	unpaid	61	8	1	40799	5	4	0
+bithynia	2022	reserve3-steady	lost	conquered	40	0	1	28219	2	1	0
+thracia	2022	v0.1.5-dev	time		480	279	6	81245	121	112	0
+thracia	2022	reserve3-steady	lost	conquered	54	0	3	106025	7	2	0
+numidia	2022	v0.1.5-dev	lost	unpaid	33	10	0	0	0	0	0
+numidia	2022	reserve3-steady	lost	unpopular	164	8	6	97992	13	7	0
+ptolemaic	2023	v0.1.5-dev	WON		476	334	8	283213	84	73	476
+ptolemaic	2023	reserve3-steady	WON		349	334	6	204365	80	72	349
+seleucid	2023	v0.1.5-dev	time		480	303	4	197154	91	84	0
+seleucid	2023	reserve3-steady	time		480	303	4	197154	91	84	0
+carthage	2023	v0.1.5-dev	WON		426	334	16	401783	97	79	426
+carthage	2023	reserve3-steady	lost	unpopular	302	173	7	238616	52	42	0
+rome	2023	v0.1.5-dev	time		480	238	10	150819	107	92	0
+rome	2023	reserve3-steady	time		480	274	7	174042	121	111	0
+greece	2023	v0.1.5-dev	time		480	296	13	318859	127	111	0
+greece	2023	reserve3-steady	time		480	293	13	289258	116	99	0
+macedonia	2023	v0.1.5-dev	time		480	279	5	141925	91	82	0
+macedonia	2023	reserve3-steady	time		480	245	3	90911	101	95	0
+media	2023	v0.1.5-dev	time		480	194	10	373042	74	63	0
+media	2023	reserve3-steady	time		480	175	7	275136	57	49	0
+armenia	2023	v0.1.5-dev	lost	unpaid	36	8	0	0	0	0	0
+armenia	2023	reserve3-steady	time		480	209	3	53264	65	58	0
+bithynia	2023	v0.1.5-dev	lost	unpaid	18	9	0	0	1	1	0
+bithynia	2023	reserve3-steady	lost	conquered	78	0	1	9038	3	2	0
+thracia	2023	v0.1.5-dev	time		480	140	3	69803	58	55	0
+thracia	2023	reserve3-steady	lost	unpopular	131	20	3	142064	9	5	0
+numidia	2023	v0.1.5-dev	lost	unpaid	31	8	0	0	0	0	0
+numidia	2023	reserve3-steady	lost	unpaid	66	7	0	0	3	2	0
+ptolemaic	2024	v0.1.5-dev	time		480	183	0	0	44	41	0
+ptolemaic	2024	reserve3-steady	time		480	319	5	237908	76	66	0
+seleucid	2024	v0.1.5-dev	WON		375	334	3	66040	66	61	375
+seleucid	2024	reserve3-steady	WON		375	334	3	66040	66	61	375
+carthage	2024	v0.1.5-dev	WON		451	334	9	291608	88	76	451
+carthage	2024	reserve3-steady	WON		442	334	8	178989	86	78	442
+rome	2024	v0.1.5-dev	time		480	264	12	283409	115	101	0
+rome	2024	reserve3-steady	time		480	184	10	253427	93	77	0
+greece	2024	v0.1.5-dev	time		480	242	12	320600	124	110	0
+greece	2024	reserve3-steady	time		480	297	6	199048	113	106	0
+macedonia	2024	v0.1.5-dev	time		480	256	5	107706	90	79	0
+macedonia	2024	reserve3-steady	time		480	219	10	193334	102	85	0
+media	2024	v0.1.5-dev	time		480	231	3	83114	86	77	0
+media	2024	reserve3-steady	time		480	250	9	290757	68	57	0
+armenia	2024	v0.1.5-dev	lost	conquered	90	0	1	13520	4	2	0
+armenia	2024	reserve3-steady	lost	unpopular	148	7	4	133014	6	0	0
+bithynia	2024	v0.1.5-dev	time		480	298	1	14713	113	112	0
+bithynia	2024	reserve3-steady	lost	conquered	47	0	0	0	1	1	0
+thracia	2024	v0.1.5-dev	lost	unpopular	429	206	12	316709	76	60	0
+thracia	2024	reserve3-steady	time		480	152	3	72027	99	91	0
+numidia	2024	v0.1.5-dev	lost	conquered	68	0	0	0	2	1	0
+numidia	2024	reserve3-steady	lost	conquered	104	0	1	37430	1	0	0
+ptolemaic	2025	v0.1.5-dev	WON		437	334	5	145812	85	76	437
+ptolemaic	2025	reserve3-steady	lost	unpopular	380	196	9	305916	48	38	0
+seleucid	2025	v0.1.5-dev	WON		388	334	7	200330	103	93	388
+seleucid	2025	reserve3-steady	WON		388	334	7	200330	103	93	388
+carthage	2025	v0.1.5-dev	time		480	222	7	169723	104	93	0
+carthage	2025	reserve3-steady	time		480	251	16	409941	121	104	0
+rome	2025	v0.1.5-dev	time		480	265	8	160484	100	90	0
+rome	2025	reserve3-steady	time		480	213	8	156760	103	92	0
+greece	2025	v0.1.5-dev	time		480	170	12	245545	98	85	0
+greece	2025	reserve3-steady	time		480	284	8	212799	100	87	0
+macedonia	2025	v0.1.5-dev	time		480	265	5	119952	108	102	0
+macedonia	2025	reserve3-steady	lost	unpopular	284	118	7	132029	50	40	0
+media	2025	v0.1.5-dev	time		480	176	6	167990	64	53	0
+media	2025	reserve3-steady	time		480	190	6	136958	67	61	0
+armenia	2025	v0.1.5-dev	lost	unpaid	42	7	1	27926	2	0	0
+armenia	2025	reserve3-steady	time		480	48	6	107959	40	32	0
+bithynia	2025	v0.1.5-dev	lost	unpaid	10	8	0	0	1	0	0
+bithynia	2025	reserve3-steady	lost	conquered	96	0	1	9883	3	1	0
+thracia	2025	v0.1.5-dev	time		480	230	14	318499	117	99	0
+thracia	2025	reserve3-steady	time		480	160	7	157045	96	87	0
+numidia	2025	v0.1.5-dev	lost	unpaid	32	11	0	0	2	1	0
+numidia	2025	reserve3-steady	lost	conquered	69	0	0	0	3	3	0
+ptolemaic	2026	v0.1.5-dev	WON		373	334	9	320226	71	61	373
+ptolemaic	2026	reserve3-steady	WON		354	334	5	220735	73	67	354
+seleucid	2026	v0.1.5-dev	WON		453	334	5	158427	105	95	453
+seleucid	2026	reserve3-steady	WON		425	334	5	166797	100	90	425
+carthage	2026	v0.1.5-dev	time		480	316	10	258920	95	83	0
+carthage	2026	reserve3-steady	WON		474	334	10	312241	95	81	474
+rome	2026	v0.1.5-dev	time		480	141	10	251726	79	67	0
+rome	2026	reserve3-steady	lost	unpopular	105	52	2	28447	17	15	0
+greece	2026	v0.1.5-dev	lost	unpopular	136	37	3	117114	20	16	0
+greece	2026	reserve3-steady	time		480	195	7	259108	73	64	0
+macedonia	2026	v0.1.5-dev	time		480	129	5	87661	76	64	0
+macedonia	2026	reserve3-steady	time		480	304	6	148425	109	101	0
+media	2026	v0.1.5-dev	time		480	161	8	154965	95	88	0
+media	2026	reserve3-steady	time		480	237	4	107457	89	78	0
+armenia	2026	v0.1.5-dev	lost	conquered	37	0	1	42660	1	0	0
+armenia	2026	reserve3-steady	lost	conquered	30	0	0	0	0	0	0
+bithynia	2026	v0.1.5-dev	time		480	161	10	248977	93	80	0
+bithynia	2026	reserve3-steady	lost	conquered	43	0	1	29017	2	1	0
+thracia	2026	v0.1.5-dev	time		480	81	5	79766	47	42	0
+thracia	2026	reserve3-steady	lost	unpaid	121	25	5	153402	9	4	0
+numidia	2026	v0.1.5-dev	lost	unpaid	180	16	5	106507	14	8	0
+numidia	2026	reserve3-steady	lost	conquered	81	0	1	34935	5	4	0
+ptolemaic	2027	v0.1.5-dev	time		480	327	10	362143	83	70	0
+ptolemaic	2027	reserve3-steady	time		480	328	4	163982	80	72	0
+seleucid	2027	v0.1.5-dev	WON		478	334	10	205482	104	91	478
+seleucid	2027	reserve3-steady	WON		478	334	10	205482	104	91	478
+carthage	2027	v0.1.5-dev	time		480	206	11	437107	91	78	0
+carthage	2027	reserve3-steady	WON		402	334	9	255051	92	82	402
+rome	2027	v0.1.5-dev	time		480	262	5	87555	113	104	0
+rome	2027	reserve3-steady	time		480	184	8	235889	120	107	0
+greece	2027	v0.1.5-dev	time		480	226	8	150670	119	103	0
+greece	2027	reserve3-steady	time		480	290	11	275419	126	114	0
+macedonia	2027	v0.1.5-dev	lost	unpopular	297	131	6	124211	62	53	0
+macedonia	2027	reserve3-steady	time		480	259	7	116131	115	106	0
+media	2027	v0.1.5-dev	time		480	110	13	305296	82	61	0
+media	2027	reserve3-steady	time		480	93	5	178050	57	49	0
+armenia	2027	v0.1.5-dev	lost	unpaid	89	15	0	0	2	2	0
+armenia	2027	reserve3-steady	time		480	188	3	120781	84	81	0
+bithynia	2027	v0.1.5-dev	lost	unpaid	12	9	0	0	1	1	0
+bithynia	2027	reserve3-steady	lost	conquered	21	0	1	23350	2	1	0
+thracia	2027	v0.1.5-dev	lost	unpaid	126	14	3	115992	16	12	0
+thracia	2027	reserve3-steady	time		480	288	4	75479	120	114	0
+numidia	2027	v0.1.5-dev	lost	unpaid	40	10	1	20097	1	0	0
+numidia	2027	reserve3-steady	time		480	62	8	175500	70	60	0
+ptolemaic	2028	v0.1.5-dev	WON		438	334	9	368750	89	77	438
+ptolemaic	2028	reserve3-steady	WON		478	334	7	267674	105	96	478
+seleucid	2028	v0.1.5-dev	WON		463	334	8	247296	84	75	463
+seleucid	2028	reserve3-steady	WON		463	334	8	247296	84	75	463
+carthage	2028	v0.1.5-dev	time		480	233	20	604583	115	95	0
+carthage	2028	reserve3-steady	WON		383	334	6	93410	79	74	383
+rome	2028	v0.1.5-dev	lost	unpopular	223	52	2	57787	38	31	0
+rome	2028	reserve3-steady	lost	unpopular	73	8	5	119578	13	7	0
+greece	2028	v0.1.5-dev	time		480	281	6	108058	123	114	0
+greece	2028	reserve3-steady	time		480	275	7	156441	139	128	0
+macedonia	2028	v0.1.5-dev	time		480	90	4	67217	76	68	0
+macedonia	2028	reserve3-steady	time		480	240	7	135406	116	103	0
+media	2028	v0.1.5-dev	time		480	202	7	138234	87	78	0
+media	2028	reserve3-steady	time		480	230	6	206709	76	70	0
+armenia	2028	v0.1.5-dev	lost	conquered	73	0	2	36547	3	1	0
+armenia	2028	reserve3-steady	lost	conquered	49	0	0	0	0	0	0
+bithynia	2028	v0.1.5-dev	lost	unpaid	96	24	2	83218	10	8	0
+bithynia	2028	reserve3-steady	time		480	49	5	61204	88	81	0
+thracia	2028	v0.1.5-dev	lost	unpopular	275	35	4	56109	16	11	0
+thracia	2028	reserve3-steady	time		480	138	15	220812	61	45	0
+numidia	2028	v0.1.5-dev	lost	unpaid	133	6	2	78876	4	2	0
+numidia	2028	reserve3-steady	lost	unpopular	285	7	6	123347	11	3	0
+ptolemaic	2029	v0.1.5-dev	WON		456	334	2	99022	80	74	456
+ptolemaic	2029	reserve3-steady	WON		393	334	5	133189	72	64	393
+seleucid	2029	v0.1.5-dev	time		480	319	7	234471	79	68	0
+seleucid	2029	reserve3-steady	time		480	319	7	234471	79	68	0
+carthage	2029	v0.1.5-dev	time		480	308	8	150000	100	90	0
+carthage	2029	reserve3-steady	WON		468	334	8	264655	90	79	468
+rome	2029	v0.1.5-dev	time		480	248	6	88683	113	105	0
+rome	2029	reserve3-steady	lost	unpopular	390	116	12	235312	59	43	0
+greece	2029	v0.1.5-dev	time		480	307	7	79061	107	98	0
+greece	2029	reserve3-steady	time		480	275	11	228573	103	91	0
+macedonia	2029	v0.1.5-dev	lost	unpaid	40	19	0	0	7	7	0
+macedonia	2029	reserve3-steady	time		480	141	7	120702	75	65	0
+media	2029	v0.1.5-dev	lost	unpaid	34	16	1	23235	1	0	0
+media	2029	reserve3-steady	lost	unpopular	218	30	6	168972	26	18	0
+armenia	2029	v0.1.5-dev	lost	unpopular	249	60	8	224321	32	24	0
+armenia	2029	reserve3-steady	lost	conquered	38	0	1	22955	1	0	0
+bithynia	2029	v0.1.5-dev	lost	unpaid	41	7	2	63134	4	2	0
+bithynia	2029	reserve3-steady	time		480	128	7	178704	81	74	0
+thracia	2029	v0.1.5-dev	time		480	161	9	209813	75	64	0
+thracia	2029	reserve3-steady	time		480	268	4	31264	91	87	0
+numidia	2029	v0.1.5-dev	time		480	74	3	76010	78	71	0
+numidia	2029	reserve3-steady	lost	unpaid	150	9	0	0	6	5	0
+ptolemaic	2030	v0.1.5-dev	WON		475	334	7	267694	99	89	475
+ptolemaic	2030	reserve3-steady	WON		400	334	4	198309	75	68	400
+seleucid	2030	v0.1.5-dev	time		480	321	6	168754	105	98	0
+seleucid	2030	reserve3-steady	time		480	321	6	168754	105	98	0
+carthage	2030	v0.1.5-dev	WON		463	334	9	292451	109	96	463
+carthage	2030	reserve3-steady	WON		471	334	11	431287	84	70	471
+rome	2030	v0.1.5-dev	time		480	145	5	58441	71	62	0
+rome	2030	reserve3-steady	time		480	233	7	158492	109	98	0
+greece	2030	v0.1.5-dev	time		480	312	7	73283	115	108	0
+greece	2030	reserve3-steady	time		480	246	8	302322	97	84	0
+macedonia	2030	v0.1.5-dev	time		480	300	12	264727	120	106	0
+macedonia	2030	reserve3-steady	time		480	299	3	52059	87	84	0
+media	2030	v0.1.5-dev	time		480	181	4	148767	64	60	0
+media	2030	reserve3-steady	lost	unpopular	205	35	5	220188	17	10	0
+armenia	2030	v0.1.5-dev	lost	unpaid	112	15	4	65130	9	5	0
+armenia	2030	reserve3-steady	lost	conquered	78	0	1	25158	2	1	0
+bithynia	2030	v0.1.5-dev	lost	unpaid	18	6	0	0	1	1	0
+bithynia	2030	reserve3-steady	time		480	133	5	85338	92	82	0
+thracia	2030	v0.1.5-dev	lost	unpopular	234	14	7	174638	10	2	0
+thracia	2030	reserve3-steady	time		480	85	4	75977	55	49	0
+numidia	2030	v0.1.5-dev	time		480	17	6	169136	67	60	0
+numidia	2030	reserve3-steady	lost	conquered	66	0	1	37083	4	3	0
+ptolemaic	2031	v0.1.5-dev	time		480	217	8	332752	67	56	0
+ptolemaic	2031	reserve3-steady	time		480	327	8	318397	92	82	0
+seleucid	2031	v0.1.5-dev	WON		452	334	9	317059	91	81	452
+seleucid	2031	reserve3-steady	WON		452	334	9	317059	91	81	452
+carthage	2031	v0.1.5-dev	time		480	265	12	424202	98	84	0
+carthage	2031	reserve3-steady	WON		478	334	13	338729	105	87	478
+rome	2031	v0.1.5-dev	time		480	296	5	161281	114	107	0
+rome	2031	reserve3-steady	lost	unpopular	392	193	5	80352	76	69	0
+greece	2031	v0.1.5-dev	time		480	234	9	245063	124	114	0
+greece	2031	reserve3-steady	time		480	301	9	301211	121	110	0
+macedonia	2031	v0.1.5-dev	time		480	263	6	82736	93	88	0
+macedonia	2031	reserve3-steady	lost	unpopular	423	216	6	142292	80	70	0
+media	2031	v0.1.5-dev	lost	unpopular	177	91	7	222133	29	21	0
+media	2031	reserve3-steady	time		480	275	8	233862	80	72	0
+armenia	2031	v0.1.5-dev	lost	unpaid	31	8	0	0	1	1	0
+armenia	2031	reserve3-steady	lost	conquered	43	0	1	11568	1	0	0
+bithynia	2031	v0.1.5-dev	lost	unpaid	40	9	4	142815	5	1	0
+bithynia	2031	reserve3-steady	time		480	290	8	232014	83	75	0
+thracia	2031	v0.1.5-dev	lost	unpopular	414	194	5	100136	91	84	0
+thracia	2031	reserve3-steady	lost	conquered	120	0	3	70399	10	5	0
+numidia	2031	v0.1.5-dev	lost	conquered	47	0	1	5603	8	6	0
+numidia	2031	reserve3-steady	lost	unpaid	127	6	2	60577	7	5	0
+ptolemaic	2032	v0.1.5-dev	WON		393	334	4	226440	81	75	393
+ptolemaic	2032	reserve3-steady	WON		364	334	4	186561	71	65	364
+seleucid	2032	v0.1.5-dev	WON		361	334	2	46532	73	68	361
+seleucid	2032	reserve3-steady	WON		361	334	2	46532	73	68	361
+carthage	2032	v0.1.5-dev	WON		468	334	9	297790	82	74	468
+carthage	2032	reserve3-steady	WON		406	334	8	259088	87	77	406
+rome	2032	v0.1.5-dev	time		480	220	7	124313	129	118	0
+rome	2032	reserve3-steady	lost	unpopular	405	133	12	283209	50	35	0
+greece	2032	v0.1.5-dev	time		480	287	9	232657	123	109	0
+greece	2032	reserve3-steady	time		480	255	7	175496	123	111	0
+macedonia	2032	v0.1.5-dev	lost	unpaid	75	6	1	29834	7	6	0
+macedonia	2032	reserve3-steady	lost	unpopular	447	134	5	75587	74	66	0
+media	2032	v0.1.5-dev	time		480	166	9	265919	56	45	0
+media	2032	reserve3-steady	lost	unpopular	148	12	3	104833	7	2	0
+armenia	2032	v0.1.5-dev	lost	conquered	92	0	2	33872	4	2	0
+armenia	2032	reserve3-steady	time		480	39	5	100599	101	90	0
+bithynia	2032	v0.1.5-dev	time		480	175	5	123369	79	71	0
+bithynia	2032	reserve3-steady	lost	unpaid	86	6	1	28381	2	1	0
+thracia	2032	v0.1.5-dev	time		480	264	7	189027	90	81	0
+thracia	2032	reserve3-steady	lost	conquered	75	0	5	135694	7	2	0
+numidia	2032	v0.1.5-dev	lost	unpaid	29	8	1	24500	2	0	0
+numidia	2032	reserve3-steady	time		480	25	6	69224	90	78	0
+ptolemaic	2033	v0.1.5-dev	WON		445	334	7	160303	74	65	445
+ptolemaic	2033	reserve3-steady	time		480	277	8	308473	106	95	0
+seleucid	2033	v0.1.5-dev	WON		424	334	10	355520	92	79	424
+seleucid	2033	reserve3-steady	WON		424	334	10	355520	92	79	424
+carthage	2033	v0.1.5-dev	WON		477	334	12	333498	107	91	477
+carthage	2033	reserve3-steady	time		480	178	14	331124	99	78	0
+rome	2033	v0.1.5-dev	lost	unpopular	121	60	3	60679	16	10	0
+rome	2033	reserve3-steady	time		480	226	8	167660	96	82	0
+greece	2033	v0.1.5-dev	time		480	280	8	196565	112	101	0
+greece	2033	reserve3-steady	time		480	277	7	134510	109	98	0
+macedonia	2033	v0.1.5-dev	lost	unpopular	459	131	9	151729	54	40	0
+macedonia	2033	reserve3-steady	time		480	129	9	247715	54	42	0
+media	2033	v0.1.5-dev	time		480	275	6	152429	88	77	0
+media	2033	reserve3-steady	lost	unpopular	166	30	7	235313	18	10	0
+armenia	2033	v0.1.5-dev	lost	unpaid	100	14	2	37623	3	1	0
+armenia	2033	reserve3-steady	time		480	153	8	165867	74	64	0
+bithynia	2033	v0.1.5-dev	lost	unpaid	173	21	3	92244	12	8	0
+bithynia	2033	reserve3-steady	lost	conquered	82	0	2	26008	4	2	0
+thracia	2033	v0.1.5-dev	time		480	94	6	142267	30	22	0
+thracia	2033	reserve3-steady	lost	unpopular	202	15	3	144202	6	1	0
+numidia	2033	v0.1.5-dev	time		480	26	12	342725	69	55	0
+numidia	2033	reserve3-steady	time		480	21	8	214868	50	42	0
+ptolemaic	2034	v0.1.5-dev	time		480	256	5	236172	91	82	0
+ptolemaic	2034	reserve3-steady	time		480	308	9	188483	90	78	0
+seleucid	2034	v0.1.5-dev	WON		416	334	4	120279	69	64	416
+seleucid	2034	reserve3-steady	WON		416	334	4	120279	69	64	416
+carthage	2034	v0.1.5-dev	time		480	269	8	177493	110	101	0
+carthage	2034	reserve3-steady	time		480	312	11	302889	127	112	0
+rome	2034	v0.1.5-dev	time		480	228	14	296989	98	79	0
+rome	2034	reserve3-steady	time		480	290	8	117030	111	99	0
+greece	2034	v0.1.5-dev	time		480	213	4	102740	144	136	0
+greece	2034	reserve3-steady	lost	unpopular	441	158	8	247553	91	79	0
+macedonia	2034	v0.1.5-dev	time		480	135	7	282337	53	45	0
+macedonia	2034	reserve3-steady	lost	unpopular	229	10	6	140738	32	25	0
+media	2034	v0.1.5-dev	lost	unpaid	96	28	3	98667	15	12	0
+media	2034	reserve3-steady	time		480	181	4	79589	73	66	0
+armenia	2034	v0.1.5-dev	time		480	56	12	271759	86	69	0
+armenia	2034	reserve3-steady	time		480	149	9	257274	82	72	0
+bithynia	2034	v0.1.5-dev	lost	unpaid	168	17	4	96371	17	11	0
+bithynia	2034	reserve3-steady	lost	conquered	80	0	2	49737	4	1	0
+thracia	2034	v0.1.5-dev	lost	unpaid	278	19	5	97200	38	32	0
+thracia	2034	reserve3-steady	time		480	248	6	117541	82	70	0
+numidia	2034	v0.1.5-dev	lost	conquered	178	0	1	26088	9	7	0
+numidia	2034	reserve3-steady	lost	conquered	97	0	3	79156	4	1	0
+ptolemaic	2035	v0.1.5-dev	WON		379	334	2	55814	70	65	379
+ptolemaic	2035	reserve3-steady	WON		398	334	7	212110	81	73	398
+seleucid	2035	v0.1.5-dev	time		480	327	14	352224	107	88	0
+seleucid	2035	reserve3-steady	time		480	327	14	352224	107	88	0
+carthage	2035	v0.1.5-dev	WON		452	334	4	182123	85	79	452
+carthage	2035	reserve3-steady	time		480	246	9	307178	81	71	0
+rome	2035	v0.1.5-dev	time		480	222	6	85184	144	132	0
+rome	2035	reserve3-steady	time		480	148	6	140790	82	71	0
+greece	2035	v0.1.5-dev	time		480	245	13	292069	130	115	0
+greece	2035	reserve3-steady	time		480	246	11	293492	105	88	0
+macedonia	2035	v0.1.5-dev	time		480	238	8	126044	106	96	0
+macedonia	2035	reserve3-steady	lost	conquered	199	0	8	178677	18	9	0
+media	2035	v0.1.5-dev	time		480	274	6	170463	79	69	0
+media	2035	reserve3-steady	time		480	122	5	159855	50	45	0
+armenia	2035	v0.1.5-dev	time		480	148	6	208698	65	58	0
+armenia	2035	reserve3-steady	lost	conquered	63	0	1	11592	2	0	0
+bithynia	2035	v0.1.5-dev	time		480	176	6	153049	83	75	0
+bithynia	2035	reserve3-steady	lost	unpopular	81	7	4	84555	11	6	0
+thracia	2035	v0.1.5-dev	time		480	249	1	28500	67	65	0
+thracia	2035	reserve3-steady	time		480	223	14	254493	67	49	0
+numidia	2035	v0.1.5-dev	time		480	69	4	88658	66	62	0
+numidia	2035	reserve3-steady	lost	conquered	286	0	4	120057	13	8	0
+ptolemaic	2036	v0.1.5-dev	WON		431	334	7	270303	83	74	431
+ptolemaic	2036	reserve3-steady	WON		362	334	3	88000	77	72	362
+seleucid	2036	v0.1.5-dev	time		480	325	7	277657	109	95	0
+seleucid	2036	reserve3-steady	time		480	325	7	277657	109	95	0
+carthage	2036	v0.1.5-dev	time		480	314	10	218503	114	100	0
+carthage	2036	reserve3-steady	time		480	223	10	436545	96	81	0
+rome	2036	v0.1.5-dev	lost	unpopular	432	170	8	100654	61	51	0
+rome	2036	reserve3-steady	time		480	252	9	231083	93	82	0
+greece	2036	v0.1.5-dev	time		480	254	11	301836	130	114	0
+greece	2036	reserve3-steady	time		480	290	6	202743	117	108	0
+macedonia	2036	v0.1.5-dev	time		480	253	10	170040	108	95	0
+macedonia	2036	reserve3-steady	lost	unpopular	319	181	5	62002	68	64	0
+media	2036	v0.1.5-dev	time		480	156	7	201771	74	63	0
+media	2036	reserve3-steady	time		480	170	10	260852	96	83	0
+armenia	2036	v0.1.5-dev	lost	conquered	62	0	2	62874	2	0	0
+armenia	2036	reserve3-steady	time		480	262	5	143972	74	66	0
+bithynia	2036	v0.1.5-dev	lost	unpopular	318	36	3	81959	40	32	0
+bithynia	2036	reserve3-steady	lost	unpopular	324	42	8	139625	48	38	0
+thracia	2036	v0.1.5-dev	time		480	247	6	99852	102	91	0
+thracia	2036	reserve3-steady	lost	unpaid	420	20	6	178744	24	17	0
+numidia	2036	v0.1.5-dev	lost	conquered	56	0	2	79231	3	1	0
+numidia	2036	reserve3-steady	time		480	30	5	202202	66	58	0
+ptolemaic	2037	v0.1.5-dev	time		480	312	3	67565	94	90	0
+ptolemaic	2037	reserve3-steady	time		480	324	8	400116	72	63	0
+seleucid	2037	v0.1.5-dev	WON		363	334	6	145993	81	72	363
+seleucid	2037	reserve3-steady	WON		363	334	6	145993	81	72	363
+carthage	2037	v0.1.5-dev	time		480	295	13	283857	138	122	0
+carthage	2037	reserve3-steady	time		480	306	10	312959	123	110	0
+rome	2037	v0.1.5-dev	time		480	251	4	112862	119	113	0
+rome	2037	reserve3-steady	time		480	228	10	202577	104	93	0
+greece	2037	v0.1.5-dev	lost	unpopular	374	130	11	241965	66	53	0
+greece	2037	reserve3-steady	time		480	284	8	162913	114	103	0
+macedonia	2037	v0.1.5-dev	time		480	270	4	59254	127	120	0
+macedonia	2037	reserve3-steady	time		480	245	8	198806	130	120	0
+media	2037	v0.1.5-dev	time		480	188	4	169977	70	64	0
+media	2037	reserve3-steady	time		480	176	7	235663	68	59	0
+armenia	2037	v0.1.5-dev	lost	unpaid	264	26	5	229831	38	31	0
+armenia	2037	reserve3-steady	lost	unpaid	66	8	0	0	2	1	0
+bithynia	2037	v0.1.5-dev	lost	unpopular	42	10	1	16500	2	0	0
+bithynia	2037	reserve3-steady	lost	unpaid	90	8	0	0	2	2	0
+thracia	2037	v0.1.5-dev	time		480	180	8	231315	87	77	0
+thracia	2037	reserve3-steady	lost	unpopular	279	17	4	112847	23	17	0
+numidia	2037	v0.1.5-dev	lost	conquered	61	0	1	16500	3	1	0
+numidia	2037	reserve3-steady	lost	unpaid	42	8	0	0	2	1	0
+ptolemaic	2038	v0.1.5-dev	time		480	300	6	254648	68	60	0
+ptolemaic	2038	reserve3-steady	time		480	298	10	395774	100	86	0
+seleucid	2038	v0.1.5-dev	WON		372	334	6	128469	92	85	372
+seleucid	2038	reserve3-steady	WON		372	334	6	128469	92	85	372
+carthage	2038	v0.1.5-dev	WON		412	334	5	155040	82	74	412
+carthage	2038	reserve3-steady	WON		439	334	12	440858	125	111	439
+rome	2038	v0.1.5-dev	time		480	254	10	184331	108	92	0
+rome	2038	reserve3-steady	lost	unpopular	96	43	3	78842	15	11	0
+greece	2038	v0.1.5-dev	time		480	249	5	183696	112	105	0
+greece	2038	reserve3-steady	time		480	256	13	220028	94	80	0
+macedonia	2038	v0.1.5-dev	time		480	249	6	86423	98	92	0
+macedonia	2038	reserve3-steady	time		480	259	10	244318	101	91	0
+media	2038	v0.1.5-dev	lost	unpaid	89	21	2	43221	9	6	0
+media	2038	reserve3-steady	time		480	190	9	249638	89	77	0
+armenia	2038	v0.1.5-dev	lost	unpaid	47	7	0	0	2	2	0
+armenia	2038	reserve3-steady	time		480	288	2	59537	75	70	0
+bithynia	2038	v0.1.5-dev	lost	unpopular	96	19	3	93980	8	3	0
+bithynia	2038	reserve3-steady	time		480	132	11	269545	85	72	0
+thracia	2038	v0.1.5-dev	time		480	216	2	29130	97	92	0
+thracia	2038	reserve3-steady	lost	conquered	310	0	7	239119	14	5	0
+numidia	2038	v0.1.5-dev	lost	conquered	58	0	2	60247	3	0	0
+numidia	2038	reserve3-steady	lost	conquered	45	0	1	38827	6	4	0
+ptolemaic	2039	v0.1.5-dev	WON		471	334	3	79326	74	68	471
+ptolemaic	2039	reserve3-steady	WON		475	334	6	256660	103	88	475
+seleucid	2039	v0.1.5-dev	time		480	322	14	485111	107	92	0
+seleucid	2039	reserve3-steady	time		480	322	14	485111	107	92	0
+carthage	2039	v0.1.5-dev	WON		472	334	11	296716	99	87	472
+carthage	2039	reserve3-steady	WON		477	334	9	202210	104	91	477
+rome	2039	v0.1.5-dev	time		480	261	10	185088	131	117	0
+rome	2039	reserve3-steady	time		480	229	14	421838	105	90	0
+greece	2039	v0.1.5-dev	time		480	259	8	190240	104	93	0
+greece	2039	reserve3-steady	time		480	208	12	344712	104	92	0
+macedonia	2039	v0.1.5-dev	lost	unpaid	40	24	1	19176	1	0	0
+macedonia	2039	reserve3-steady	time		480	247	5	137371	103	96	0
+media	2039	v0.1.5-dev	time		480	201	6	128265	79	71	0
+media	2039	reserve3-steady	time		480	170	13	372147	91	76	0
+armenia	2039	v0.1.5-dev	lost	unpaid	27	8	0	0	0	0	0
+armenia	2039	reserve3-steady	lost	conquered	129	0	2	39502	3	1	0
+bithynia	2039	v0.1.5-dev	lost	unpaid	15	8	0	0	1	1	0
+bithynia	2039	reserve3-steady	time		480	173	3	66809	63	58	0
+thracia	2039	v0.1.5-dev	lost	conquered	140	0	5	189385	5	0	0
+thracia	2039	reserve3-steady	time		480	251	4	160872	74	68	0
+numidia	2039	v0.1.5-dev	lost	conquered	214	0	3	91684	7	4	0
+numidia	2039	reserve3-steady	time		480	17	4	114506	17	12	0
+ptolemaic	2040	v0.1.5-dev	WON		426	334	8	281936	82	69	426
+ptolemaic	2040	reserve3-steady	time		480	311	5	182219	99	87	0
+seleucid	2040	v0.1.5-dev	time		480	327	5	216275	90	85	0
+seleucid	2040	reserve3-steady	time		480	327	5	216275	90	85	0
+carthage	2040	v0.1.5-dev	WON		477	334	9	174736	73	59	477
+carthage	2040	reserve3-steady	time		480	294	6	125075	113	101	0
+rome	2040	v0.1.5-dev	time		480	228	6	308435	83	76	0
+rome	2040	reserve3-steady	time		480	254	8	163847	98	89	0
+greece	2040	v0.1.5-dev	time		480	258	5	96819	127	114	0
+greece	2040	reserve3-steady	time		480	300	9	187087	104	93	0
+macedonia	2040	v0.1.5-dev	lost	unpaid	35	14	0	0	4	4	0
+macedonia	2040	reserve3-steady	lost	unpopular	379	24	5	118391	58	51	0
+media	2040	v0.1.5-dev	time		480	252	5	157989	74	67	0
+media	2040	reserve3-steady	time		480	297	5	181190	70	64	0
+armenia	2040	v0.1.5-dev	time		480	176	2	83556	86	83	0
+armenia	2040	reserve3-steady	lost	conquered	69	0	1	19089	2	1	0
+bithynia	2040	v0.1.5-dev	lost	unpaid	15	8	0	0	1	1	0
+bithynia	2040	reserve3-steady	lost	conquered	70	0	1	26910	2	1	0
+thracia	2040	v0.1.5-dev	lost	unpopular	194	84	2	52234	31	28	0
+thracia	2040	reserve3-steady	time		480	257	6	145262	120	113	0
+numidia	2040	v0.1.5-dev	lost	conquered	47	0	0	0	2	1	0
+numidia	2040	reserve3-steady	time		480	35	9	194151	51	38	0
+ptolemaic	2041	v0.1.5-dev	time		480	313	16	507423	106	86	0
+ptolemaic	2041	reserve3-steady	time		480	326	9	175290	84	76	0
+seleucid	2041	v0.1.5-dev	WON		408	334	1	46542	94	90	408
+seleucid	2041	reserve3-steady	WON		408	334	1	46542	94	90	408
+carthage	2041	v0.1.5-dev	WON		394	334	3	164276	88	82	394
+carthage	2041	reserve3-steady	time		480	320	9	196730	111	101	0
+rome	2041	v0.1.5-dev	time		480	269	9	239919	107	93	0
+rome	2041	reserve3-steady	time		480	183	7	177028	95	86	0
+greece	2041	v0.1.5-dev	lost	unpopular	407	133	11	239351	60	47	0
+greece	2041	reserve3-steady	lost	unpopular	278	127	9	279895	53	43	0
+macedonia	2041	v0.1.5-dev	lost	unpopular	168	23	5	79946	20	11	0
+macedonia	2041	reserve3-steady	time		480	235	8	156714	97	86	0
+media	2041	v0.1.5-dev	time		480	203	5	181526	91	85	0
+media	2041	reserve3-steady	time		480	194	8	261942	92	84	0
+armenia	2041	v0.1.5-dev	time		480	140	3	76309	90	86	0
+armenia	2041	reserve3-steady	time		480	27	5	96602	55	47	0
+bithynia	2041	v0.1.5-dev	lost	conquered	69	0	0	0	3	3	0
+bithynia	2041	reserve3-steady	time		480	171	10	204611	101	87	0
+thracia	2041	v0.1.5-dev	lost	unpaid	204	18	2	32165	16	12	0
+thracia	2041	reserve3-steady	lost	unpopular	305	16	4	153443	10	4	0
+numidia	2041	v0.1.5-dev	lost	conquered	245	0	2	18825	3	1	0
+numidia	2041	reserve3-steady	time		480	37	3	102893	56	53	0
+ptolemaic	2042	v0.1.5-dev	WON		403	334	8	391736	87	77	403
+ptolemaic	2042	reserve3-steady	time		480	327	3	136644	94	90	0
+seleucid	2042	v0.1.5-dev	time		480	292	9	334379	107	94	0
+seleucid	2042	reserve3-steady	time		480	292	9	334379	107	94	0
+carthage	2042	v0.1.5-dev	time		480	273	9	220817	102	91	0
+carthage	2042	reserve3-steady	time		480	251	15	497432	93	75	0
+rome	2042	v0.1.5-dev	time		480	246	5	96688	102	91	0
+rome	2042	reserve3-steady	time		480	236	11	264145	89	79	0
+greece	2042	v0.1.5-dev	time		480	133	4	106642	59	55	0
+greece	2042	reserve3-steady	time		480	277	6	103472	103	96	0
+macedonia	2042	v0.1.5-dev	time		480	283	4	114074	88	81	0
+macedonia	2042	reserve3-steady	lost	conquered	129	0	2	37725	8	6	0
+media	2042	v0.1.5-dev	time		480	234	11	255546	99	87	0
+media	2042	reserve3-steady	time		480	63	13	356554	78	63	0
+armenia	2042	v0.1.5-dev	lost	unpaid	90	9	1	25530	7	6	0
+armenia	2042	reserve3-steady	lost	conquered	45	0	0	0	0	0	0
+bithynia	2042	v0.1.5-dev	time		480	212	6	117101	123	116	0
+bithynia	2042	reserve3-steady	lost	unpopular	175	14	5	163127	20	13	0
+thracia	2042	v0.1.5-dev	time		480	141	7	130883	59	49	0
+thracia	2042	reserve3-steady	lost	unpopular	194	18	7	141936	16	8	0
+numidia	2042	v0.1.5-dev	time		480	40	5	60063	70	63	0
+numidia	2042	reserve3-steady	lost	unpaid	84	8	0	0	3	3	0
+ptolemaic	2043	v0.1.5-dev	time		480	305	14	529854	79	64	0
+ptolemaic	2043	reserve3-steady	time		480	328	2	71701	92	88	0
+seleucid	2043	v0.1.5-dev	time		480	310	5	158027	95	88	0
+seleucid	2043	reserve3-steady	time		480	310	5	158027	95	88	0
+carthage	2043	v0.1.5-dev	WON		379	334	5	155449	81	73	379
+carthage	2043	reserve3-steady	time		480	325	12	379435	88	71	0
+rome	2043	v0.1.5-dev	time		480	303	4	164423	112	105	0
+rome	2043	reserve3-steady	time		480	221	14	310183	106	89	0
+greece	2043	v0.1.5-dev	time		480	290	4	112984	112	104	0
+greece	2043	reserve3-steady	time		480	249	5	156868	88	80	0
+macedonia	2043	v0.1.5-dev	time		480	158	7	119309	113	104	0
+macedonia	2043	reserve3-steady	time		480	241	6	173973	101	93	0
+media	2043	v0.1.5-dev	lost	unpaid	30	17	0	0	1	1	0
+media	2043	reserve3-steady	time		480	299	4	114796	73	67	0
+armenia	2043	v0.1.5-dev	time		480	194	10	248239	98	88	0
+armenia	2043	reserve3-steady	lost	unpopular	281	29	2	19904	15	13	0
+bithynia	2043	v0.1.5-dev	time		480	192	5	139395	81	74	0
+bithynia	2043	reserve3-steady	lost	conquered	42	0	2	57457	3	1	0
+thracia	2043	v0.1.5-dev	time		480	235	4	109195	104	100	0
+thracia	2043	reserve3-steady	time		480	168	5	134707	60	52	0
+numidia	2043	v0.1.5-dev	lost	unpopular	130	7	2	62531	6	4	0
+numidia	2043	reserve3-steady	lost	unpopular	251	11	3	79829	17	13	0
+ptolemaic	2044	v0.1.5-dev	WON		406	334	2	82366	92	87	406
+ptolemaic	2044	reserve3-steady	time		480	324	7	235637	103	94	0
+seleucid	2044	v0.1.5-dev	WON		445	334	8	158400	90	81	445
+seleucid	2044	reserve3-steady	time		480	173	7	167705	104	92	0
+carthage	2044	v0.1.5-dev	time		480	241	12	315489	113	98	0
+carthage	2044	reserve3-steady	WON		431	334	9	237630	87	77	431
+rome	2044	v0.1.5-dev	lost	unpopular	79	48	1	12041	10	8	0
+rome	2044	reserve3-steady	time		480	259	9	195809	128	116	0
+greece	2044	v0.1.5-dev	time		480	265	10	181789	112	98	0
+greece	2044	reserve3-steady	lost	unpopular	456	207	6	98511	76	67	0
+macedonia	2044	v0.1.5-dev	time		480	262	12	332450	103	88	0
+macedonia	2044	reserve3-steady	lost	conquered	288	0	5	123034	30	23	0
+media	2044	v0.1.5-dev	time		480	173	9	191029	67	55	0
+media	2044	reserve3-steady	lost	unpopular	345	69	7	103165	54	42	0
+armenia	2044	v0.1.5-dev	lost	unpaid	72	10	1	22537	1	0	0
+armenia	2044	reserve3-steady	lost	conquered	51	0	0	0	0	0	0
+bithynia	2044	v0.1.5-dev	lost	unpaid	46	13	1	42495	4	3	0
+bithynia	2044	reserve3-steady	time		480	99	10	208486	84	67	0
+thracia	2044	v0.1.5-dev	time		480	233	5	100348	88	79	0
+thracia	2044	reserve3-steady	time		480	293	7	150322	124	114	0
+numidia	2044	v0.1.5-dev	lost	unpaid	55	10	1	47258	2	1	0
+numidia	2044	reserve3-steady	lost	unpopular	121	7	3	112159	5	2	0
+ptolemaic	2045	v0.1.5-dev	WON		460	334	4	125831	67	63	460
+ptolemaic	2045	reserve3-steady	time		480	318	10	309018	88	76	0
+seleucid	2045	v0.1.5-dev	WON		380	334	4	96927	87	82	380
+seleucid	2045	reserve3-steady	time		480	317	9	240943	112	100	0
+carthage	2045	v0.1.5-dev	time		480	195	11	272309	72	55	0
+carthage	2045	reserve3-steady	time		480	178	14	459568	83	67	0
+rome	2045	v0.1.5-dev	lost	unpopular	447	124	8	208703	80	72	0
+rome	2045	reserve3-steady	lost	unpopular	192	64	6	142691	29	22	0
+greece	2045	v0.1.5-dev	time		480	262	9	232344	88	75	0
+greece	2045	reserve3-steady	time		480	299	7	264132	115	107	0
+macedonia	2045	v0.1.5-dev	lost	unpaid	34	27	0	0	2	2	0
+macedonia	2045	reserve3-steady	time		480	262	4	96337	89	83	0
+media	2045	v0.1.5-dev	lost	unpopular	444	174	5	82255	74	67	0
+media	2045	reserve3-steady	time		480	211	6	243770	70	63	0
+armenia	2045	v0.1.5-dev	lost	unpaid	58	14	0	0	4	3	0
+armenia	2045	reserve3-steady	lost	conquered	74	0	1	21571	3	1	0
+bithynia	2045	v0.1.5-dev	lost	unpaid	114	12	2	37251	17	14	0
+bithynia	2045	reserve3-steady	time		480	165	5	121583	107	101	0
+thracia	2045	v0.1.5-dev	lost	unpopular	142	15	4	91813	7	2	0
+thracia	2045	reserve3-steady	lost	conquered	110	0	3	109259	4	1	0
+numidia	2045	v0.1.5-dev	lost	conquered	318	0	3	50389	14	8	0
+numidia	2045	reserve3-steady	lost	unpaid	47	8	0	0	0	0	0
+ptolemaic	2046	v0.1.5-dev	time		480	262	10	263168	78	65	0
+ptolemaic	2046	reserve3-steady	time		480	326	5	153749	81	75	0
+seleucid	2046	v0.1.5-dev	time		480	303	2	36383	98	90	0
+seleucid	2046	reserve3-steady	time		480	303	2	36383	98	90	0
+carthage	2046	v0.1.5-dev	time		480	294	9	271403	101	91	0
+carthage	2046	reserve3-steady	WON		418	334	8	283177	86	75	418
+rome	2046	v0.1.5-dev	time		480	268	6	67005	95	86	0
+rome	2046	reserve3-steady	time		480	169	9	127896	92	76	0
+greece	2046	v0.1.5-dev	time		480	310	7	200106	107	96	0
+greece	2046	reserve3-steady	time		480	241	15	344316	112	93	0
+macedonia	2046	v0.1.5-dev	time		480	238	10	182175	109	97	0
+macedonia	2046	reserve3-steady	time		480	219	8	154964	103	94	0
+media	2046	v0.1.5-dev	lost	unpaid	180	30	4	101580	26	22	0
+media	2046	reserve3-steady	time		480	273	6	146597	90	83	0
+armenia	2046	v0.1.5-dev	lost	unpaid	86	6	1	34129	1	0	0
+armenia	2046	reserve3-steady	lost	unpopular	331	96	8	134397	73	58	0
+bithynia	2046	v0.1.5-dev	time		480	158	3	63447	72	68	0
+bithynia	2046	reserve3-steady	lost	conquered	61	0	3	39072	10	7	0
+thracia	2046	v0.1.5-dev	time		480	146	8	181593	66	55	0
+thracia	2046	reserve3-steady	lost	unpopular	182	11	5	111577	10	4	0
+numidia	2046	v0.1.5-dev	lost	unpopular	123	6	1	23003	5	1	0
+numidia	2046	reserve3-steady	lost	conquered	78	0	1	8935	4	2	0
+ptolemaic	2047	v0.1.5-dev	WON		445	334	10	256037	102	89	445
+ptolemaic	2047	reserve3-steady	WON		405	334	6	280117	75	69	405
+seleucid	2047	v0.1.5-dev	WON		360	334	6	156622	69	63	360
+seleucid	2047	reserve3-steady	time		480	328	10	439402	93	81	0
+carthage	2047	v0.1.5-dev	WON		449	334	11	238571	97	83	449
+carthage	2047	reserve3-steady	WON		398	334	6	180474	74	64	398
+rome	2047	v0.1.5-dev	time		480	133	9	216119	92	76	0
+rome	2047	reserve3-steady	time		480	144	5	84355	83	74	0
+greece	2047	v0.1.5-dev	time		480	238	12	388212	83	67	0
+greece	2047	reserve3-steady	lost	unpopular	137	62	4	59352	22	15	0
+macedonia	2047	v0.1.5-dev	time		480	140	8	130052	85	71	0
+macedonia	2047	reserve3-steady	time		480	257	6	167987	110	102	0
+media	2047	v0.1.5-dev	time		480	194	7	221280	80	74	0
+media	2047	reserve3-steady	time		480	186	3	102252	82	78	0
+armenia	2047	v0.1.5-dev	lost	unpaid	34	9	0	0	1	0	0
+armenia	2047	reserve3-steady	lost	unpaid	343	14	3	79805	33	26	0
+bithynia	2047	v0.1.5-dev	time		480	177	3	53100	106	101	0
+bithynia	2047	reserve3-steady	time		480	198	3	48594	82	76	0
+thracia	2047	v0.1.5-dev	lost	unpopular	202	17	3	67287	13	9	0
+thracia	2047	reserve3-steady	lost	unpopular	389	19	8	138631	61	46	0
+numidia	2047	v0.1.5-dev	lost	unpaid	36	6	1	55112	1	0	0
+numidia	2047	reserve3-steady	time		480	14	3	80507	69	62	0
+ptolemaic	2048	v0.1.5-dev	WON		426	334	9	280876	76	62	426
+ptolemaic	2048	reserve3-steady	WON		437	334	8	404646	95	84	437
+seleucid	2048	v0.1.5-dev	time		480	308	11	419927	86	71	0
+seleucid	2048	reserve3-steady	time		480	308	11	419927	86	71	0
+carthage	2048	v0.1.5-dev	WON		440	334	6	193879	105	97	440
+carthage	2048	reserve3-steady	time		480	205	15	408064	99	80	0
+rome	2048	v0.1.5-dev	time		480	217	7	199618	102	96	0
+rome	2048	reserve3-steady	time		480	305	10	167827	86	75	0
+greece	2048	v0.1.5-dev	time		480	246	9	218747	118	101	0
+greece	2048	reserve3-steady	time		480	271	12	283948	101	87	0
+macedonia	2048	v0.1.5-dev	lost	unpaid	105	13	3	49053	12	6	0
+macedonia	2048	reserve3-steady	time		480	183	5	77964	82	76	0
+media	2048	v0.1.5-dev	time		480	191	9	287946	68	59	0
+media	2048	reserve3-steady	time		480	250	7	232122	62	53	0
+armenia	2048	v0.1.5-dev	time		480	170	6	121355	100	90	0
+armenia	2048	reserve3-steady	time		480	180	7	216561	73	63	0
+bithynia	2048	v0.1.5-dev	time		480	191	2	34862	86	84	0
+bithynia	2048	reserve3-steady	time		480	100	8	105222	87	77	0
+thracia	2048	v0.1.5-dev	lost	unpaid	73	6	0	0	1	0	0
+thracia	2048	reserve3-steady	lost	conquered	90	0	2	56245	5	3	0
+numidia	2048	v0.1.5-dev	lost	unpaid	50	8	1	46753	1	0	0
+numidia	2048	reserve3-steady	lost	unpaid	468	10	3	68312	24	21	0
+ptolemaic	2049	v0.1.5-dev	WON		392	334	5	214680	66	60	392
+ptolemaic	2049	reserve3-steady	WON		467	334	2	49594	82	77	467
+seleucid	2049	v0.1.5-dev	WON		381	334	5	138677	86	76	381
+seleucid	2049	reserve3-steady	WON		381	334	5	138677	86	76	381
+carthage	2049	v0.1.5-dev	time		480	219	9	346546	111	100	0
+carthage	2049	reserve3-steady	WON		471	334	8	216194	91	80	471
+rome	2049	v0.1.5-dev	lost	unpopular	207	59	9	195436	43	31	0
+rome	2049	reserve3-steady	time		480	210	11	202619	103	88	0
+greece	2049	v0.1.5-dev	time		480	295	5	52012	111	105	0
+greece	2049	reserve3-steady	time		480	230	6	152954	119	104	0
+macedonia	2049	v0.1.5-dev	time		480	232	7	133971	112	98	0
+macedonia	2049	reserve3-steady	time		480	172	14	387661	77	60	0
+media	2049	v0.1.5-dev	lost	unpaid	102	22	0	0	9	9	0
+media	2049	reserve3-steady	lost	unpaid	53	19	1	57698	3	2	0
+armenia	2049	v0.1.5-dev	time		480	173	4	128219	61	55	0
+armenia	2049	reserve3-steady	lost	unpaid	210	11	1	20710	20	17	0
+bithynia	2049	v0.1.5-dev	lost	unpaid	37	15	1	45568	5	4	0
+bithynia	2049	reserve3-steady	lost	unpaid	139	14	4	177104	17	13	0
+thracia	2049	v0.1.5-dev	time		480	243	12	305773	109	96	0
+thracia	2049	reserve3-steady	time		480	166	5	178556	111	102	0
+numidia	2049	v0.1.5-dev	lost	conquered	73	0	0	0	2	2	0
+numidia	2049	reserve3-steady	lost	conquered	64	0	2	48625	2	0	0
+ptolemaic	2050	v0.1.5-dev	time		480	311	7	288878	94	81	0
+ptolemaic	2050	reserve3-steady	WON		413	334	5	149234	100	91	413
+seleucid	2050	v0.1.5-dev	WON		445	334	0	0	81	81	445
+seleucid	2050	reserve3-steady	WON		445	334	0	0	81	81	445
+carthage	2050	v0.1.5-dev	time		480	207	10	358501	98	85	0
+carthage	2050	reserve3-steady	time		480	286	12	409030	102	85	0
+rome	2050	v0.1.5-dev	time		480	305	7	131984	107	95	0
+rome	2050	reserve3-steady	time		480	256	6	164711	101	94	0
+greece	2050	v0.1.5-dev	time		480	320	6	211642	101	94	0
+greece	2050	reserve3-steady	time		480	278	9	161396	112	101	0
+macedonia	2050	v0.1.5-dev	time		480	151	10	216896	74	62	0
+macedonia	2050	reserve3-steady	time		480	251	7	166597	96	86	0
+media	2050	v0.1.5-dev	time		480	151	9	223679	74	60	0
+media	2050	reserve3-steady	time		480	175	13	250818	68	55	0
+armenia	2050	v0.1.5-dev	time		480	155	7	133617	64	56	0
+armenia	2050	reserve3-steady	lost	conquered	34	0	0	0	1	0	0
+bithynia	2050	v0.1.5-dev	lost	unpaid	15	7	0	0	1	1	0
+bithynia	2050	reserve3-steady	time		480	67	3	52253	100	92	0
+thracia	2050	v0.1.5-dev	time		480	279	11	199166	86	75	0
+thracia	2050	reserve3-steady	time		480	297	8	112507	83	73	0
+numidia	2050	v0.1.5-dev	lost	unpaid	97	13	0	0	2	1	0
+numidia	2050	reserve3-steady	lost	conquered	139	0	2	64195	2	0	0
+ptolemaic	2051	v0.1.5-dev	WON		377	334	5	163374	85	80	377
+ptolemaic	2051	reserve3-steady	time		480	326	10	456060	105	93	0
+seleucid	2051	v0.1.5-dev	WON		401	334	4	176492	98	92	401
+seleucid	2051	reserve3-steady	WON		401	334	4	176492	98	92	401
+carthage	2051	v0.1.5-dev	time		480	317	7	234599	102	92	0
+carthage	2051	reserve3-steady	time		480	313	13	294987	93	79	0
+rome	2051	v0.1.5-dev	time		480	320	5	123829	103	95	0
+rome	2051	reserve3-steady	lost	unpopular	213	36	4	56485	46	41	0
+greece	2051	v0.1.5-dev	time		480	291	8	324135	100	86	0
+greece	2051	reserve3-steady	time		480	299	3	72112	102	95	0
+macedonia	2051	v0.1.5-dev	time		480	275	7	86957	138	129	0
+macedonia	2051	reserve3-steady	time		480	229	7	168693	83	75	0
+media	2051	v0.1.5-dev	time		480	111	11	333963	80	65	0
+media	2051	reserve3-steady	time		480	212	2	41764	59	55	0
+armenia	2051	v0.1.5-dev	lost	unpaid	36	7	0	0	1	1	0
+armenia	2051	reserve3-steady	lost	conquered	65	0	1	33922	2	1	0
+bithynia	2051	v0.1.5-dev	time		480	40	6	82491	85	73	0
+bithynia	2051	reserve3-steady	time		480	88	7	165446	91	82	0
+thracia	2051	v0.1.5-dev	time		480	251	6	148137	106	97	0
+thracia	2051	reserve3-steady	lost	unpopular	155	8	6	165018	12	6	0
+numidia	2051	v0.1.5-dev	lost	conquered	77	0	2	56030	5	3	0
+numidia	2051	reserve3-steady	time		480	48	3	107511	75	71	0
+ptolemaic	2052	v0.1.5-dev	WON		380	334	1	60300	71	67	380
+ptolemaic	2052	reserve3-steady	WON		359	334	1	50729	67	62	359
+seleucid	2052	v0.1.5-dev	WON		446	334	6	113824	93	86	446
+seleucid	2052	reserve3-steady	WON		399	334	5	107824	95	88	399
+carthage	2052	v0.1.5-dev	WON		428	334	5	123256	79	74	428
+carthage	2052	reserve3-steady	time		480	288	8	228089	91	83	0
+rome	2052	v0.1.5-dev	time		480	229	14	344422	99	85	0
+rome	2052	reserve3-steady	time		480	306	11	296654	106	95	0
+greece	2052	v0.1.5-dev	time		480	299	9	238437	117	104	0
+greece	2052	reserve3-steady	time		480	311	6	155801	128	117	0
+macedonia	2052	v0.1.5-dev	lost	unpaid	77	11	2	62375	11	8	0
+macedonia	2052	reserve3-steady	time		480	189	13	242656	135	117	0
+media	2052	v0.1.5-dev	time		480	171	9	280230	92	81	0
+media	2052	reserve3-steady	time		480	188	3	52756	76	72	0
+armenia	2052	v0.1.5-dev	time		480	168	10	196590	87	75	0
+armenia	2052	reserve3-steady	time		480	277	6	168538	84	76	0
+bithynia	2052	v0.1.5-dev	time		480	175	4	83326	73	66	0
+bithynia	2052	reserve3-steady	time		480	86	7	96337	56	44	0
+thracia	2052	v0.1.5-dev	lost	unpopular	116	15	2	103253	8	4	0
+thracia	2052	reserve3-steady	time		480	137	11	210423	67	56	0
+numidia	2052	v0.1.5-dev	lost	unpaid	168	9	3	106866	6	3	0
+numidia	2052	reserve3-steady	lost	unpopular	167	10	2	78000	6	4	0
+ptolemaic	2053	v0.1.5-dev	WON		417	334	2	110269	94	90	417
+ptolemaic	2053	reserve3-steady	time		480	318	9	332650	92	80	0
+seleucid	2053	v0.1.5-dev	WON		466	334	7	263404	107	97	466
+seleucid	2053	reserve3-steady	WON		466	334	7	263404	107	97	466
+carthage	2053	v0.1.5-dev	time		480	319	10	267143	91	77	0
+carthage	2053	reserve3-steady	time		480	320	8	249796	93	80	0
+rome	2053	v0.1.5-dev	time		480	263	7	160742	100	89	0
+rome	2053	reserve3-steady	time		480	226	6	87704	122	112	0
+greece	2053	v0.1.5-dev	time		480	292	7	195908	107	93	0
+greece	2053	reserve3-steady	time		480	294	8	162109	104	94	0
+macedonia	2053	v0.1.5-dev	time		480	186	4	45269	90	82	0
+macedonia	2053	reserve3-steady	lost	unpopular	150	17	4	201453	6	2	0
+media	2053	v0.1.5-dev	time		480	150	12	394428	64	50	0
+media	2053	reserve3-steady	time		480	226	4	153980	58	52	0
+armenia	2053	v0.1.5-dev	lost	unpaid	93	6	2	18006	6	4	0
+armenia	2053	reserve3-steady	lost	conquered	45	0	1	23148	1	0	0
+bithynia	2053	v0.1.5-dev	lost	unpaid	83	21	1	85000	6	5	0
+bithynia	2053	reserve3-steady	time		480	178	4	105161	81	76	0
+thracia	2053	v0.1.5-dev	time		480	259	3	82067	87	84	0
+thracia	2053	reserve3-steady	time		480	192	5	140161	112	99	0
+numidia	2053	v0.1.5-dev	lost	unpaid	36	9	0	0	0	0	0
+numidia	2053	reserve3-steady	lost	unpaid	60	9	1	39954	1	0	0
+ptolemaic	2054	v0.1.5-dev	WON		379	334	5	177705	89	83	379
+ptolemaic	2054	reserve3-steady	time		480	304	7	235832	87	75	0
+seleucid	2054	v0.1.5-dev	WON		400	334	9	253545	81	73	400
+seleucid	2054	reserve3-steady	WON		400	334	9	253545	81	73	400
+carthage	2054	v0.1.5-dev	WON		445	334	8	220826	102	93	445
+carthage	2054	reserve3-steady	time		480	294	11	381406	113	99	0
+rome	2054	v0.1.5-dev	time		480	279	8	177689	128	117	0
+rome	2054	reserve3-steady	time		480	207	10	279217	124	105	0
+greece	2054	v0.1.5-dev	time		480	237	6	100813	99	89	0
+greece	2054	reserve3-steady	time		480	291	9	212439	110	97	0
+macedonia	2054	v0.1.5-dev	time		480	135	9	156133	98	86	0
+macedonia	2054	reserve3-steady	time		480	237	9	186842	132	118	0
+media	2054	v0.1.5-dev	time		480	175	8	167038	84	74	0
+media	2054	reserve3-steady	time		480	185	7	112697	71	64	0
+armenia	2054	v0.1.5-dev	time		480	241	4	60764	64	58	0
+armenia	2054	reserve3-steady	time		480	124	8	181935	63	52	0
+bithynia	2054	v0.1.5-dev	time		480	168	6	164518	110	103	0
+bithynia	2054	reserve3-steady	lost	unpaid	43	6	1	27861	2	1	0
+thracia	2054	v0.1.5-dev	time		480	196	3	105191	83	79	0
+thracia	2054	reserve3-steady	time		480	132	12	308369	57	44	0
+numidia	2054	v0.1.5-dev	lost	unpaid	85	9	2	55814	3	1	0
+numidia	2054	reserve3-steady	lost	conquered	71	0	2	54158	2	0	0
+ptolemaic	2055	v0.1.5-dev	time		480	326	8	383116	89	78	0
+ptolemaic	2055	reserve3-steady	WON		407	334	8	296788	87	78	407
+seleucid	2055	v0.1.5-dev	WON		479	334	15	309475	119	101	479
+seleucid	2055	reserve3-steady	WON		479	334	15	309475	119	101	479
+carthage	2055	v0.1.5-dev	WON		346	334	4	130696	69	64	346
+carthage	2055	reserve3-steady	time		480	231	12	342092	90	77	0
+rome	2055	v0.1.5-dev	time		480	274	5	143561	115	107	0
+rome	2055	reserve3-steady	time		480	242	6	197188	97	90	0
+greece	2055	v0.1.5-dev	lost	unpopular	310	129	7	197196	57	45	0
+greece	2055	reserve3-steady	time		480	311	11	264763	112	100	0
+macedonia	2055	v0.1.5-dev	time		480	264	13	217317	116	97	0
+macedonia	2055	reserve3-steady	time		480	241	5	84609	148	140	0
+media	2055	v0.1.5-dev	lost	unpopular	119	19	4	84496	9	4	0
+media	2055	reserve3-steady	time		480	243	3	89356	76	71	0
+armenia	2055	v0.1.5-dev	lost	unpaid	47	9	0	0	2	2	0
+armenia	2055	reserve3-steady	lost	conquered	74	0	0	0	2	2	0
+bithynia	2055	v0.1.5-dev	lost	unpaid	168	20	4	130959	18	14	0
+bithynia	2055	reserve3-steady	lost	unpopular	305	33	5	118679	37	29	0
+thracia	2055	v0.1.5-dev	time		480	221	6	127346	73	66	0
+thracia	2055	reserve3-steady	lost	unpopular	82	32	2	76600	3	1	0
+numidia	2055	v0.1.5-dev	lost	unpaid	355	10	4	138432	16	11	0
+numidia	2055	reserve3-steady	lost	conquered	59	0	1	27652	3	1	0
+ptolemaic	2056	v0.1.5-dev	WON		423	334	10	230958	84	72	423
+ptolemaic	2056	reserve3-steady	lost	unpaid	325	177	0	0	35	33	0
+seleucid	2056	v0.1.5-dev	WON		420	334	12	364721	88	75	420
+seleucid	2056	reserve3-steady	WON		420	334	12	364721	88	75	420
+carthage	2056	v0.1.5-dev	WON		468	334	8	290052	95	85	468
+carthage	2056	reserve3-steady	time		480	224	11	333898	113	100	0
+rome	2056	v0.1.5-dev	time		480	149	10	247741	89	74	0
+rome	2056	reserve3-steady	time		480	242	10	282255	82	68	0
+greece	2056	v0.1.5-dev	time		480	266	10	230835	74	61	0
+greece	2056	reserve3-steady	time		480	277	9	215690	102	90	0
+macedonia	2056	v0.1.5-dev	lost	unpaid	64	8	1	44897	11	8	0
+macedonia	2056	reserve3-steady	lost	unpopular	446	202	6	98515	82	71	0
+media	2056	v0.1.5-dev	time		480	172	0	0	60	58	0
+media	2056	reserve3-steady	lost	unpopular	318	124	9	259545	51	40	0
+armenia	2056	v0.1.5-dev	time		480	180	2	88535	75	71	0
+armenia	2056	reserve3-steady	lost	conquered	82	0	2	52145	2	0	0
+bithynia	2056	v0.1.5-dev	lost	unpopular	83	18	3	101907	7	4	0
+bithynia	2056	reserve3-steady	lost	conquered	36	0	0	0	1	1	0
+thracia	2056	v0.1.5-dev	time		480	29	12	199881	59	38	0
+thracia	2056	reserve3-steady	lost	unpopular	411	26	7	153141	43	35	0
+numidia	2056	v0.1.5-dev	lost	unpaid	58	16	1	18000	2	1	0
+numidia	2056	reserve3-steady	lost	conquered	141	0	1	21129	5	4	0
+ptolemaic	2057	v0.1.5-dev	WON		465	334	10	412730	104	92	465
+ptolemaic	2057	reserve3-steady	time		480	312	9	355320	103	90	0
+seleucid	2057	v0.1.5-dev	WON		474	334	9	267122	111	100	474
+seleucid	2057	reserve3-steady	WON		474	334	9	267122	111	100	474
+carthage	2057	v0.1.5-dev	time		480	294	12	351937	98	80	0
+carthage	2057	reserve3-steady	WON		422	334	9	283725	86	76	422
+rome	2057	v0.1.5-dev	lost	unpopular	93	38	3	79506	15	12	0
+rome	2057	reserve3-steady	time		480	257	7	113300	110	98	0
+greece	2057	v0.1.5-dev	time		480	220	13	292722	110	95	0
+greece	2057	reserve3-steady	time		480	173	9	271568	111	99	0
+macedonia	2057	v0.1.5-dev	time		480	280	6	102901	98	92	0
+macedonia	2057	reserve3-steady	time		480	287	5	94419	114	108	0
+media	2057	v0.1.5-dev	time		480	268	5	122247	98	91	0
+media	2057	reserve3-steady	time		480	180	6	152429	57	51	0
+armenia	2057	v0.1.5-dev	lost	unpaid	30	8	0	0	0	0	0
+armenia	2057	reserve3-steady	lost	conquered	108	0	3	62940	4	1	0
+bithynia	2057	v0.1.5-dev	time		480	173	6	138802	89	78	0
+bithynia	2057	reserve3-steady	lost	unpopular	368	25	7	128817	32	22	0
+thracia	2057	v0.1.5-dev	time		480	252	12	219209	112	98	0
+thracia	2057	reserve3-steady	lost	unpopular	236	22	7	164548	16	7	0
+numidia	2057	v0.1.5-dev	lost	conquered	158	0	2	41226	16	13	0
+numidia	2057	reserve3-steady	lost	conquered	62	0	3	68124	3	0	0
+ptolemaic	2058	v0.1.5-dev	time		480	325	9	291490	88	78	0
+ptolemaic	2058	reserve3-steady	time		480	328	1	9952	69	67	0
+seleucid	2058	v0.1.5-dev	time		480	319	4	135003	73	65	0
+seleucid	2058	reserve3-steady	time		480	319	4	135003	73	65	0
+carthage	2058	v0.1.5-dev	time		480	227	12	282378	105	92	0
+carthage	2058	reserve3-steady	time		480	308	10	327481	90	78	0
+rome	2058	v0.1.5-dev	lost	unpopular	477	198	7	207928	82	69	0
+rome	2058	reserve3-steady	time		480	260	5	111677	97	90	0
+greece	2058	v0.1.5-dev	time		480	279	13	351064	122	109	0
+greece	2058	reserve3-steady	time		480	177	7	115330	95	82	0
+macedonia	2058	v0.1.5-dev	time		480	256	3	128154	107	99	0
+macedonia	2058	reserve3-steady	time		480	184	9	210421	92	83	0
+media	2058	v0.1.5-dev	lost	unpopular	168	91	4	119484	14	8	0
+media	2058	reserve3-steady	time		480	326	3	46767	81	76	0
+armenia	2058	v0.1.5-dev	lost	unpaid	153	8	2	20504	4	2	0
+armenia	2058	reserve3-steady	time		480	57	10	128631	69	57	0
+bithynia	2058	v0.1.5-dev	time		480	196	3	76714	77	71	0
+bithynia	2058	reserve3-steady	time		480	162	7	166101	108	97	0
+thracia	2058	v0.1.5-dev	time		480	147	5	131992	67	62	0
+thracia	2058	reserve3-steady	lost	unpopular	150	25	2	28062	11	7	0
+numidia	2058	v0.1.5-dev	lost	conquered	187	0	2	81268	5	3	0
+numidia	2058	reserve3-steady	time		480	48	5	176082	60	53	0
+ptolemaic	2059	v0.1.5-dev	time		480	319	8	217854	95	85	0
+ptolemaic	2059	reserve3-steady	WON		454	334	9	266144	115	104	454
+seleucid	2059	v0.1.5-dev	WON		413	334	9	248654	85	75	413
+seleucid	2059	reserve3-steady	WON		413	334	9	248654	85	75	413
+carthage	2059	v0.1.5-dev	time		480	241	13	273049	105	89	0
+carthage	2059	reserve3-steady	WON		462	334	4	104568	108	102	462
+rome	2059	v0.1.5-dev	lost	unpopular	411	125	10	255185	90	78	0
+rome	2059	reserve3-steady	time		480	260	7	193332	89	81	0
+greece	2059	v0.1.5-dev	WON		451	334	4	92097	108	103	451
+greece	2059	reserve3-steady	time		480	319	6	127701	122	114	0
+macedonia	2059	v0.1.5-dev	lost	unpopular	119	46	1	32312	19	18	0
+macedonia	2059	reserve3-steady	lost	unpopular	240	13	6	118158	44	33	0
+media	2059	v0.1.5-dev	time		480	180	8	286923	79	70	0
+media	2059	reserve3-steady	time		480	174	13	399490	62	46	0
+armenia	2059	v0.1.5-dev	lost	unpaid	60	13	0	0	3	3	0
+armenia	2059	reserve3-steady	lost	unpaid	90	7	0	0	3	3	0
+bithynia	2059	v0.1.5-dev	lost	unpaid	18	9	0	0	1	1	0
+bithynia	2059	reserve3-steady	lost	conquered	64	0	1	23097	2	1	0
+thracia	2059	v0.1.5-dev	lost	unpaid	69	13	2	58181	6	4	0
+thracia	2059	reserve3-steady	time		480	230	7	134132	104	96	0
+numidia	2059	v0.1.5-dev	lost	conquered	72	0	1	9429	4	2	0
+numidia	2059	reserve3-steady	lost	conquered	60	0	0	0	2	1	0
+ptolemaic	2060	v0.1.5-dev	WON		403	334	1	60176	68	62	403
+ptolemaic	2060	reserve3-steady	WON		452	334	9	247231	103	90	452
+seleucid	2060	v0.1.5-dev	WON		433	334	2	34815	91	83	433
+seleucid	2060	reserve3-steady	WON		433	334	2	34815	91	83	433
+carthage	2060	v0.1.5-dev	time		480	198	13	511747	108	93	0
+carthage	2060	reserve3-steady	lost	unpopular	460	166	15	676172	83	64	0
+rome	2060	v0.1.5-dev	time		480	237	13	309667	119	104	0
+rome	2060	reserve3-steady	lost	unpopular	425	150	11	323297	51	33	0
+greece	2060	v0.1.5-dev	time		480	326	5	85774	122	113	0
+greece	2060	reserve3-steady	time		480	301	6	104872	114	106	0
+macedonia	2060	v0.1.5-dev	lost	unpaid	110	9	2	89134	8	4	0
+macedonia	2060	reserve3-steady	lost	unpopular	145	14	5	68225	15	10	0
+media	2060	v0.1.5-dev	time		480	274	3	79619	65	60	0
+media	2060	reserve3-steady	lost	unpopular	179	26	5	150745	12	7	0
+armenia	2060	v0.1.5-dev	lost	unpaid	115	13	1	17182	6	4	0
+armenia	2060	reserve3-steady	time		480	237	6	162867	97	87	0
+bithynia	2060	v0.1.5-dev	lost	unpaid	63	8	0	0	7	6	0
+bithynia	2060	reserve3-steady	time		480	174	6	201495	81	75	0
+thracia	2060	v0.1.5-dev	lost	unpaid	124	18	3	66629	11	6	0
+thracia	2060	reserve3-steady	lost	unpopular	184	26	6	114777	27	19	0
+numidia	2060	v0.1.5-dev	lost	unpaid	45	6	0	0	1	1	0
+numidia	2060	reserve3-steady	lost	conquered	78	0	1	67263	1	0	0
