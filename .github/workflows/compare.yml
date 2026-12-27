@@ -1,0 +1,79 @@
+name: Paired campaigns
+on:
+  workflow_dispatch:
+    inputs:
+      experiment:
+        description: Committed trial definition
+        default: experiments/frontier.json
+        required: true
+      confirm:
+        description: Run confirmation only if the pilot passes
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest -v
+      - run: python lab.py plan
+  trial:
+    needs: verify
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      PLAN: ${{ inputs.experiment }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Validate experiment and resolve game commit
+        id: spec
+        run: |
+          [[ "$PLAN" =~ ^experiments/[a-z0-9-]+\.json$ ]]
+          python lab.py plan --experiment "$PLAN"
+          echo "revision=$(jq -r .engine "$PLAN")" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: diegoami/imperial_conquest_2
+          path: work/source
+          ref: ${{ steps.spec.outputs.revision }}
+          persist-credentials: false
+      - name: Build and compare pilot
+        run: |
+          python build.py work/source --experiment "$PLAN"
+          python lab.py run --experiment "$PLAN" --jobs 2
+          python lab.py report --experiment "$PLAN" >> "$GITHUB_STEP_SUMMARY"
+      - name: Confirm if eligible
+        if: inputs.confirm
+        run: |
+          if jq -e .passed work/pilot/tables/decision.json; then
+            python lab.py run --experiment "$PLAN" --phase confirm --jobs 2
+            python lab.py report --experiment "$PLAN" --phase confirm >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: campaigns-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            work/pilot/
+            work/confirm/
+            experiments/
+          retention-days: 30
