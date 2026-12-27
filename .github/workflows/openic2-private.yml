@@ -1,0 +1,45 @@
+name: OpenIC2 campaigns on private infrastructure
+on:
+  workflow_dispatch:
+    inputs:
+      experiment:
+        description: Reviewed experiments/openic2/*.json plan
+        type: string
+        required: true
+permissions:
+  contents: read
+jobs:
+  trial:
+    if: github.event.repository.private && github.ref == 'refs/heads/main' && github.actor == github.repository_owner
+    runs-on: [self-hosted, linux, openic2-data]
+    timeout-minutes: 330
+    env:
+      PLAN: ${{ inputs.experiment }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Validate prerequisites and precommitted plan
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$PLAN" =~ ^experiments/openic2/[a-z0-9-]+\.json$ ]]
+          test -r "$OPENIC2_DATA"
+          test -d "$OPENIC2_CHECKOUT/.git"
+          python3 openic2_trial.py plan "$PLAN"
+          python3 -c 'import json,sys; sys.exit(0 if json.load(open(sys.argv[1])).get("replay",True) is True else 1)' "$PLAN"
+      - name: Play and replay on the data owner's machine
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 openic2_trial.py build "$PLAN" --checkout "$OPENIC2_CHECKOUT"
+          python3 openic2_trial.py run "$PLAN" --jobs 4
+          python3 openic2_trial.py report "$PLAN" --results work/summary
+          cat work/summary/README.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: openic2-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            work/summary/README.md
+            work/summary/results.tsv
+          if-no-files-found: error

@@ -24,7 +24,7 @@ Two versions that start from the same nation and seed end about 74 cities apart,
 
 ## Run one
 
-It needs Python 3.12, .NET 10 and your own original game file, so it cannot run on GitHub Actions. Copy a plan in `experiments/openic2/`, change it, and commit it before the first game.
+It needs Python 3.12, .NET 10 and your own original game file, so a campaign needs a local run or [private CI](CI.md#openic2). Public CI verifies the archived tables. Copy a plan in `experiments/openic2/`, change it, and commit it before the first game.
 
 ```sh
 export OPENIC2_DATA="/path/to/Imperial Conquest 2.dat"

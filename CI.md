@@ -1,0 +1,29 @@
+# Running experiments on CI
+
+[Paired campaigns](https://github.com/diegoami/open_imperial_conquest_lab/actions/workflows/compare.yml) · [Permanent reports](https://github.com/diegoami/open_imperial_conquest_lab/tree/results/runs) · [Queue an experiment](https://github.com/diegoami/open_imperial_conquest_lab/issues/new?template=experiment.yml)
+
+## Issue to report
+
+1. An owner-opened issue or the owner's **experiment** label queues a request. The separate experiment session checks hourly. Issue text describes the question. No issue content is executed by a runner.
+2. The session follows [RULES.md](RULES.md) and [PROFILES.md](PROFILES.md). It commits **one** reviewed OIC plan named `experiments/issue-N.json` on main, where N is the issue number. The push starts the paired pilot. Further edits to that plan trigger a new run. Reserve fresh seeds for changed policies. Pull requests validate code, plans and archived OpenIC2 tables without launching games.
+3. CI resolves the pinned game commit. Workers build the same lab revision against that commit on GitHub-hosted Ubuntu. Each campaign belongs to one shard. Each worker runs up to two games concurrently. Wins are replayed from orders against a second session. A failure or missing result prevents publication of a complete comparison.
+4. The collector downloads all cells, checks the exact grid and generates the paired report. Automatic issue runs advance only when the pilot passes and the plan has confirmation seeds. Each confirmation worker checks the full pilot again. A failed campaign check is a valid experiment result. CI success alone says nothing about adoption.
+5. The publish job appends summaries to `results` branch `runs/PLAN/RUN_ID-ATTEMPT/pilot/` and, when run, `confirm/`. Each has the exact JSON plan, lab commit, results with terminal hashes, defence CSV, decision and Markdown report. See the run summary for the permanent link. Raw logs and order journals are separate Actions artifacts retained for 30 days.
+6. The session checks both the exact run and its published records. It saves the behaviour analysis and links under `results/issue-N/` on main and updates the issue labels. No automatic changes to either game.
+
+## Manual or larger runs
+
+Select **Run workflow** on main or use GitHub CLI. Only pass committed plans. Choose 1–16 shards, limited to the number of cells, with at most eight simultaneous jobs. For example, to exercise a known win without consuming holdouts:
+
+```sh
+gh workflow run compare.yml --ref main -f experiment=experiments/replay-check.json -f shards=2 -f confirm=false
+gh run list --workflow compare.yml --event workflow_dispatch
+```
+
+Set `confirm=true` to run a passing pilot and its reserved phase. The default manual plan is a two-game smoke check. Changes to the adapter, game runner, CI planner or comparison workflows on main also trigger that smoke check. Neither infrastructure check is evidence for a new policy. Merging several issue plans in one push is refused. Dispatch each separately instead.
+
+## OpenIC2
+
+Public CI loads the large trial definitions, checks archived TSV grids and regenerates their reports. Historical imports retain their original replay caveats. The original game data must never be published or attached to the public runner.
+
+For data-dependent campaigns use [the private workflow](.github/workflows/openic2-private.yml) on a **private** trusted mirror. It deliberately skips public repositories. Use a dedicated Linux runner labelled `openic2-data` with Python 3.12, Git, .NET 10, and runner-local environment variables `OPENIC2_DATA` (the owner's file outside the checkout) and `OPENIC2_CHECKOUT` (a trusted checkout with the pinned revisions). Only the owner on main can dispatch. Supply a reviewed `experiments/openic2/NAME.json` with replay enabled. The historical rescue plan disables replay and cannot be dispatched unchanged. Only the two report files are uploaded to the private run. Review them before sharing numerical results. No runner or data is provisioned by this repository.
