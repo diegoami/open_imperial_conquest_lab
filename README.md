@@ -4,6 +4,22 @@ Headless, paired campaign trials for [Open Imperial Conquest](https://github.com
 
 [Trial definition](experiments/frontier.json) · [OpenIC2 handoff](OPENIC2.md) · [How to read the measurements](METHODS.md)
 
+## First shared pilot
+
+[Open Imperial Conquest tables and calibration](results/frontier/oic/README.md) · [OpenIC2 tables](results/frontier/openic2/README.md) · [30 campaigns as CSV](docs/campaigns.csv) · [Findings](METHODS.md#first-pilot-findings)
+
+Six nations, one pilot seed each. All three victories verified by replay. The movement package failed the registered comparison and stays out of live play.
+
+| Engine | Arm | Wins | Near | Lost seats | Mean cities |
+|---|---|---:|---:|---:|---:|
+| Open Imperial Conquest | Stock | 0 | 3 | 1 | 243.83 |
+| Open Imperial Conquest | Local payments | 1 | 2 | 0 | 285.17 |
+| Open Imperial Conquest | Local payments and guard | 1 | 0 | 1 | 235.50 |
+| OpenIC2 | Baseline | 0 | 2 | 1 | 244.00 |
+| OpenIC2 | Purse | 1 | 1 | 1 | 231.17 |
+
+[Paired campaigns](https://github.com/diegoami/open_imperial_conquest_lab/actions/workflows/compare.yml) runs tests on changes. Use **Run workflow** on main to launch a headless OIC pilot and optionally confirm if it passes. Each attempt has its own 30-day artifact with journals, logs and reports. Keep permanent summaries in a new results directory. OpenIC2 runs locally because it needs your game data.
+
 ## Run locally
 
 Requires Git, Python 3.12 and .NET 10. Run commands from the lab root. The game checkout can be on any branch containing the pinned commit. The builder exports the commit into an empty work directory and instruments only the exported copy.
