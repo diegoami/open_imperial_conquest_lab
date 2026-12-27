@@ -1,5 +1,13 @@
 # Issue #4 · Guard versus local over 240 pairs
 
+## Repaired comparison
+
+[Actions run 52169319412](https://github.com/diegoami/open_imperial_conquest_lab/actions/runs/52169319412) started automatically on the [merge of #5](https://github.com/diegoami/open_imperial_conquest_lab/commit/9fa005ffee022f9cac1d9003c153b80e3a01e2e8). The [new fixed plan](https://github.com/diegoami/open_imperial_conquest_lab/blob/9fa005ffee022f9cac1d9003c153b80e3a01e2e8/experiments/issue-4.json) compares local payments with and without guard on 40 fresh seeds for each of six nations. Four workers share 480 campaigns. Check all 240 pairs and victory replays before drawing a conclusion.
+
+For automated follow-up, query the plan's merge SHA with the explicit `push` event. Check `workflow_dispatch` separately. The collector publishes this single-phase trial to `runs/issue-4/52169319412-<attempt>/fixed/` on the results branch after success.
+
+## Original attempt
+
 The registered Actions run finished with a failure. Nine campaign shards succeeded and seven failed. Each failed job named a `guard` campaign, and Actions skipped collection and publication. The incomplete grid cannot support a campaign verdict. [Issue #4](https://github.com/diegoami/open_imperial_conquest_lab/issues/4) · [Paired campaigns run](https://github.com/diegoami/open_imperial_conquest_lab/actions/runs/52139681740)
 
 ## Registered comparison
@@ -21,4 +29,4 @@ The repair scores retention against visible hostiles near the exit. Four `guard`
 
 ## Recommendation
 
-Keep `guard` out of live play pending a complete comparison. The repair can change guard decisions, so the proposed plan reserves 240 fresh paired seeds with no overlap with prior remake plans. The new comparison can run on Actions once the repair and plan are reviewed and on `main`. Require the complete grid and replay every victory. [Proposed plan](https://github.com/diegoami/open_imperial_conquest_lab/blob/0f3b947dcbf9d68f789fdffa002415f828c19b45/experiments/issue-4.json) · [Decision rule](../../RULES.md)
+Keep `guard` out of live play pending a complete comparison. The repair can change guard decisions, so the proposed plan reserves 240 fresh paired seeds with no overlap with prior remake plans. The repaired comparison is linked above. Require the complete grid and replay every victory. [Proposed plan](https://github.com/diegoami/open_imperial_conquest_lab/blob/0f3b947dcbf9d68f789fdffa002415f828c19b45/experiments/issue-4.json) · [Decision rule](../../RULES.md)
