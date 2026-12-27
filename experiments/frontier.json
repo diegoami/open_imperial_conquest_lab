@@ -1,0 +1,54 @@
+{
+  "engine": "5d153a74391c5d6099d90db4b591c0542db7ad42",
+  "scenario": "classical-mediterranean",
+  "information": "player",
+  "general": "focus-v3",
+  "computer": "formula",
+  "repeat": "on",
+  "control": "local",
+  "arms": [
+    "stock",
+    "local",
+    "guard"
+  ],
+  "prediction": "Restricting direct payments to adjacent eligible towns increases desertions. Anticipating siege losses and breaking exposed missions should reduce defensive deaths and improve conquest over local.",
+  "gate": "Pilot on first seed per nation. Advance guard only with at least as many wins, no more lost seats and higher mean cities than local. Confirm on remaining three seeds per nation with local and guard only. Require more wins, no more lost seats and mean paired city delta minus 2.11 standard errors above zero. No live changes in this repository.",
+  "seeds": {
+    "media": [
+      848677596,
+      1398987091,
+      1968916608,
+      729353120
+    ],
+    "seleucid": [
+      1281333938,
+      1537174521,
+      1818146155,
+      1610123867
+    ],
+    "ptolemaic": [
+      1109417983,
+      1696914160,
+      82800957,
+      1631391774
+    ],
+    "carthage": [
+      653414721,
+      486482134,
+      1764438729,
+      1647903226
+    ],
+    "rome": [
+      1049570511,
+      1717674143,
+      224501206,
+      1957274828
+    ],
+    "macedonia": [
+      792630084,
+      1967631919,
+      2061128042,
+      650133078
+    ]
+  }
+}
