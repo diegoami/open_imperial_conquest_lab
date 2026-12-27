@@ -8,10 +8,17 @@ The fixed plan calls for 480 campaigns across 240 paired seeds, with 40 pairs ea
 
 ## Failure and repair
 
-Shard 3 produced 9 of its 30 assigned campaign records. Seleucid seed `451781342` failed in the `guard` arm. The recruiter chose an exit outside the range of every hostile near its starting tile, but within range of another visible hostile. The adapter took the minimum forecast retention over the starting threats still near the exit. That set was empty, so `Strategist.Interrupt` threw `InvalidOperationException`. [Failed job](https://github.com/diegoami/open_imperial_conquest_lab/actions/runs/52139681740/job/161225565173) · [Partial shard artifact](https://github.com/diegoami/open_imperial_conquest_lab/actions/runs/52139681740/artifacts/17987219336)
+Shard 3 produced 9 of its 30 assigned campaign records. Seleucid seed `451781342` failed in the `guard` arm. The recruiter's chosen exit left the range of every hostile near its starting tile and entered the range of another visible hostile. The adapter took the minimum forecast retention over the starting threats still near the exit. That set was empty, so `Strategist.Interrupt` threw `InvalidOperationException`. [Failed job](https://github.com/diegoami/open_imperial_conquest_lab/actions/runs/52139681740/job/161225565173) · [Partial shard artifact](https://github.com/diegoami/open_imperial_conquest_lab/actions/runs/52139681740/artifacts/17987219336)
 
-The pinned build reproduced the failure locally on the same seed. The repair scores retention against visible hostiles near the exit. The repaired build matched the first 39 trace entries and completed the diagnostic campaign at the time limit. All 21 lab tests passed. [Lab adapter fix](https://github.com/diegoami/open_imperial_conquest_lab/pull/5)
+The repair scores retention against visible hostiles near the exit. Four `guard` seeds from failed Actions shards reproduced the same exception locally. On each seed the repaired build matched the trace before the fault and completed the campaign at the time limit. All 21 lab tests and the pull request verification job passed. [Lab adapter fix](https://github.com/diegoami/open_imperial_conquest_lab/pull/5) · [Verification job](https://github.com/diegoami/open_imperial_conquest_lab/actions/runs/52142181320/job/161233466363)
+
+| Nation | Seed | Matching trace entries before the original crash |
+|---|---:|---:|
+| Seleucid | 451781342 | 39 |
+| Seleucid | 602786588 | 129 |
+| Rome | 1785173232 | 1,210 |
+| Rome | 794863961 | 176 |
 
 ## Recommendation
 
-Keep `guard` out of live play pending a complete comparison. The repair can change guard decisions, so reserve fresh paired seeds and commit a new plan before testing the repaired candidate in Actions. Require the complete grid and replay every victory. [Decision rule](../../RULES.md)
+Keep `guard` out of live play pending a complete comparison. The repair can change guard decisions, so the proposed plan reserves 240 fresh paired seeds with no overlap with prior remake plans. The comparison can run on Actions once the original run has ended and the repair and plan are reviewed and on `main`. Require the complete grid and replay every victory. [Proposed plan](https://github.com/diegoami/open_imperial_conquest_lab/blob/0f3b947dcbf9d68f789fdffa002415f828c19b45/experiments/issue-4.json) · [Decision rule](../../RULES.md)
