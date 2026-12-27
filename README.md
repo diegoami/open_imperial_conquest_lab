@@ -2,7 +2,7 @@
 
 Headless, paired campaign trials for [Open Imperial Conquest](https://github.com/diegoami/imperial_conquest_2) and [OpenIC2](https://github.com/diegoami/OpenIC2). Inspired by [Borg zoo](https://github.com/diegoami/borg-zoo). Each trial freezes the specimen, rules, predictions and seeds before play. Both engines use a human seat without the computer morale bonus, standard planning, player reports for campaign and battle, Focus v3, and formula battles between computer nations.
 
-[Trial definition](experiments/frontier.json) · [OpenIC2 handoff](OPENIC2.md) · [How to read the measurements](METHODS.md)
+[Trial definition](experiments/frontier.json) · [OpenIC2 handoff](OPENIC2.md) · [How to read the measurements](METHODS.md) · [Large OpenIC2 trials](OPENIC2-TRIALS.md)
 
 [Configure alternative behaviours](PROFILES.md) · [Runnable JSON example](experiments/smoke.json)
 

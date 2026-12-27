@@ -1,0 +1,1981 @@
+nation	seed	arm	outcome	lostBy	turn	cities	destroyed	destroyedMen	battles	battlesWon	replayedTurns
+ptolemaic	801	v0.1.4	WON		398	334	7	275586	75	66	0
+ptolemaic	801	join	time		480	326	5	179888	68	63	0
+ptolemaic	801	join-fight	time		480	327	6	231225	99	92	0
+seleucid	801	v0.1.4	WON		458	334	6	235495	84	76	0
+seleucid	801	join	WON		457	334	5	260738	82	76	0
+seleucid	801	join-fight	WON		478	334	7	297046	82	73	0
+carthage	801	v0.1.4	WON		385	334	12	402892	79	67	0
+carthage	801	join	lost	unpopular	384	176	15	482933	68	52	0
+carthage	801	join-fight	time		480	244	14	474617	105	89	0
+rome	801	v0.1.4	time		480	181	14	389769	109	89	0
+rome	801	join	lost	unpopular	346	132	7	231538	48	40	0
+rome	801	join-fight	time		480	248	5	105236	105	98	0
+greece	801	v0.1.4	time		480	239	11	228408	131	116	0
+greece	801	join	time		480	289	9	268497	120	109	0
+greece	801	join-fight	time		480	263	9	268774	122	110	0
+macedonia	801	v0.1.4	time		480	234	8	187842	104	91	0
+macedonia	801	join	lost	unpaid	48	17	1	6900	5	4	0
+macedonia	801	join-fight	lost	unpaid	48	17	1	6900	5	4	0
+media	801	v0.1.4	time		480	164	11	358281	98	84	0
+media	801	join	time		480	243	6	213024	69	61	0
+media	801	join-fight	time		480	194	7	303121	65	54	0
+armenia	801	v0.1.4	lost	unpaid	221	10	3	67065	7	1	0
+armenia	801	join	lost	unpaid	60	9	2	56348	2	0	0
+armenia	801	join-fight	lost	unpaid	60	9	2	56348	2	0	0
+bithynia	801	v0.1.4	lost	unpaid	45	11	1	33681	3	2	0
+bithynia	801	join	lost	unpaid	45	11	1	33681	3	2	0
+bithynia	801	join-fight	lost	unpaid	45	11	1	33681	3	2	0
+thracia	801	v0.1.4	lost	unpopular	91	35	2	61015	5	3	0
+thracia	801	join	time		480	165	8	83204	74	66	0
+thracia	801	join-fight	time		480	181	7	138540	92	81	0
+numidia	801	v0.1.4	lost	unpaid	42	7	0	0	0	0	0
+numidia	801	join	lost	unpaid	42	7	0	0	0	0	0
+numidia	801	join-fight	lost	unpaid	42	7	0	0	0	0	0
+ptolemaic	802	v0.1.4	WON		371	334	6	191781	76	68	0
+ptolemaic	802	join	WON		409	334	4	167559	79	71	0
+ptolemaic	802	join-fight	WON		372	334	6	201891	73	64	0
+seleucid	802	v0.1.4	time		480	295	11	355833	103	89	0
+seleucid	802	join	WON		429	334	6	130392	82	74	0
+seleucid	802	join-fight	time		480	320	7	212237	100	89	0
+carthage	802	v0.1.4	lost	unpopular	436	150	16	469002	82	63	0
+carthage	802	join	time		480	320	11	244219	96	85	0
+carthage	802	join-fight	time		480	219	17	449468	105	85	0
+rome	802	v0.1.4	time		480	257	7	105476	126	120	0
+rome	802	join	time		480	237	8	97330	112	103	0
+rome	802	join-fight	time		480	248	8	135574	118	107	0
+greece	802	v0.1.4	time		480	200	9	216996	110	96	0
+greece	802	join	time		480	229	10	241326	107	97	0
+greece	802	join-fight	time		480	301	10	229387	121	112	0
+macedonia	802	v0.1.4	lost	unpaid	108	24	4	90629	16	11	0
+macedonia	802	join	lost	unpopular	252	39	3	26059	41	35	0
+macedonia	802	join-fight	time		480	215	6	97241	118	111	0
+media	802	v0.1.4	time		480	177	9	141834	75	64	0
+media	802	join	lost	unpaid	266	21	5	150539	25	18	0
+media	802	join-fight	time		480	170	15	463100	102	83	0
+armenia	802	v0.1.4	lost	unpaid	36	7	0	0	3	3	0
+armenia	802	join	lost	unpaid	36	7	0	0	3	3	0
+armenia	802	join-fight	lost	unpaid	36	7	0	0	3	3	0
+bithynia	802	v0.1.4	lost	unpaid	55	11	0	0	4	4	0
+bithynia	802	join	lost	unpaid	56	11	0	0	4	4	0
+bithynia	802	join-fight	lost	unpopular	240	21	3	79570	21	16	0
+thracia	802	v0.1.4	lost	conquered	176	0	5	83402	9	4	0
+thracia	802	join	lost	unpaid	133	8	2	29839	6	4	0
+thracia	802	join-fight	lost	unpaid	133	8	2	29839	6	4	0
+numidia	802	v0.1.4	lost	conquered	181	0	5	131072	8	3	0
+numidia	802	join	time		480	34	7	164137	68	61	0
+numidia	802	join-fight	time		480	29	6	139945	62	55	0
+ptolemaic	803	v0.1.4	time		480	246	9	256898	80	68	0
+ptolemaic	803	join	time		480	285	7	295326	83	75	0
+ptolemaic	803	join-fight	time		480	315	4	86082	87	76	0
+seleucid	803	v0.1.4	time		480	317	6	186466	91	84	0
+seleucid	803	join	time		480	324	11	303672	107	94	0
+seleucid	803	join-fight	WON		426	334	4	162514	87	83	0
+carthage	803	v0.1.4	time		480	325	5	207976	88	80	0
+carthage	803	join	time		480	327	5	101115	121	114	0
+carthage	803	join-fight	WON		424	334	5	104207	87	79	0
+rome	803	v0.1.4	time		480	280	17	393823	114	97	0
+rome	803	join	time		480	224	17	327791	106	86	0
+rome	803	join-fight	time		480	212	13	223491	113	97	0
+greece	803	v0.1.4	time		480	276	13	239881	117	103	0
+greece	803	join	lost	unpopular	394	133	8	139877	44	34	0
+greece	803	join-fight	time		480	243	7	113154	76	66	0
+macedonia	803	v0.1.4	time		480	254	7	228017	94	85	0
+macedonia	803	join	time		480	258	4	97715	87	82	0
+macedonia	803	join-fight	time		480	251	9	230633	92	79	0
+media	803	v0.1.4	time		480	174	5	156785	66	59	0
+media	803	join	time		480	191	9	244457	71	61	0
+media	803	join-fight	lost	unpaid	116	28	3	88244	8	5	0
+armenia	803	v0.1.4	lost	unpaid	162	17	3	70924	4	1	0
+armenia	803	join	lost	unpaid	162	7	4	105926	5	1	0
+armenia	803	join-fight	lost	unpaid	162	7	4	105926	5	1	0
+bithynia	803	v0.1.4	lost	unpaid	14	8	0	0	1	1	0
+bithynia	803	join	lost	unpaid	14	8	0	0	1	1	0
+bithynia	803	join-fight	lost	unpaid	14	8	0	0	1	1	0
+thracia	803	v0.1.4	lost	unpopular	290	61	7	173182	44	34	0
+thracia	803	join	time		480	282	7	172243	100	93	0
+thracia	803	join-fight	lost	unpopular	273	7	9	207295	29	18	0
+numidia	803	v0.1.4	lost	unpaid	36	9	0	0	0	0	0
+numidia	803	join	lost	unpaid	36	9	0	0	0	0	0
+numidia	803	join-fight	lost	unpaid	36	9	0	0	0	0	0
+ptolemaic	804	v0.1.4	WON		454	334	4	138378	76	72	0
+ptolemaic	804	join	WON		456	334	1	4645	71	68	0
+ptolemaic	804	join-fight	WON		445	334	2	30647	81	76	0
+seleucid	804	v0.1.4	WON		466	334	12	495438	90	75	0
+seleucid	804	join	WON		411	334	8	284513	96	86	0
+seleucid	804	join-fight	WON		378	334	5	156282	98	90	0
+carthage	804	v0.1.4	WON		479	334	10	186579	102	91	0
+carthage	804	join	WON		467	334	10	410248	99	87	0
+carthage	804	join-fight	time		480	259	7	236824	113	105	0
+rome	804	v0.1.4	time		480	314	9	195318	92	80	0
+rome	804	join	lost	unpopular	474	204	8	176629	110	99	0
+rome	804	join-fight	time		480	259	11	191752	110	97	0
+greece	804	v0.1.4	time		480	284	9	188328	111	97	0
+greece	804	join	time		480	247	4	81501	94	83	0
+greece	804	join-fight	time		480	301	4	89136	104	99	0
+macedonia	804	v0.1.4	lost	unpaid	63	17	2	62341	4	0	0
+macedonia	804	join	lost	unpopular	214	12	8	183093	19	10	0
+macedonia	804	join-fight	time		480	45	5	91505	80	66	0
+media	804	v0.1.4	time		480	244	4	87808	78	72	0
+media	804	join	time		480	221	8	191867	66	57	0
+media	804	join-fight	time		480	176	2	62915	68	62	0
+armenia	804	v0.1.4	time		480	175	4	175011	54	47	0
+armenia	804	join	time		480	221	6	171571	93	87	0
+armenia	804	join-fight	time		480	150	7	200715	78	68	0
+bithynia	804	v0.1.4	time		480	154	12	292228	83	69	0
+bithynia	804	join	time		480	122	7	164830	97	85	0
+bithynia	804	join-fight	time		480	113	7	165888	92	80	0
+thracia	804	v0.1.4	time		480	151	7	150221	69	62	0
+thracia	804	join	time		480	165	4	143309	73	66	0
+thracia	804	join-fight	time		480	212	8	133541	98	89	0
+numidia	804	v0.1.4	lost	conquered	78	0	1	36086	2	0	0
+numidia	804	join	lost	unpaid	77	15	0	0	5	4	0
+numidia	804	join-fight	lost	unpaid	77	15	0	0	5	4	0
+ptolemaic	805	v0.1.4	time		480	327	5	209594	89	84	0
+ptolemaic	805	join	WON		364	334	8	332484	74	66	0
+ptolemaic	805	join-fight	WON		373	334	9	380129	70	61	0
+seleucid	805	v0.1.4	WON		447	334	8	285657	100	92	0
+seleucid	805	join	time		480	304	13	380255	115	102	0
+seleucid	805	join-fight	time		480	325	10	368541	93	81	0
+carthage	805	v0.1.4	WON		455	334	11	423164	113	96	0
+carthage	805	join	time		480	308	12	337787	103	88	0
+carthage	805	join-fight	WON		474	334	9	269816	103	92	0
+rome	805	v0.1.4	time		480	190	8	134124	103	93	0
+rome	805	join	lost	unpopular	213	24	3	31732	46	40	0
+rome	805	join-fight	lost	unpopular	180	20	3	28960	39	33	0
+greece	805	v0.1.4	time		480	267	8	167009	121	112	0
+greece	805	join	time		480	230	11	362537	90	76	0
+greece	805	join-fight	time		480	238	10	342172	118	100	0
+macedonia	805	v0.1.4	time		480	151	11	255091	84	70	0
+macedonia	805	join	time		480	134	8	96163	80	69	0
+macedonia	805	join-fight	lost	unpopular	184	12	6	149599	13	4	0
+media	805	v0.1.4	time		480	194	10	225521	65	55	0
+media	805	join	lost	unpaid	101	26	4	105177	11	7	0
+media	805	join-fight	lost	unpaid	101	26	4	105177	11	7	0
+armenia	805	v0.1.4	lost	conquered	138	0	3	48931	8	5	0
+armenia	805	join	lost	unpaid	222	28	4	90499	33	28	0
+armenia	805	join-fight	time		480	50	8	166643	81	69	0
+bithynia	805	v0.1.4	time		480	23	8	186898	91	73	0
+bithynia	805	join	time		480	133	11	158603	103	86	0
+bithynia	805	join-fight	time		480	90	10	139683	96	78	0
+thracia	805	v0.1.4	time		480	132	8	158241	57	47	0
+thracia	805	join	lost	unpopular	192	14	2	32341	10	7	0
+thracia	805	join-fight	lost	unpopular	212	16	4	101687	13	7	0
+numidia	805	v0.1.4	lost	conquered	60	0	1	24995	2	1	0
+numidia	805	join	lost	conquered	96	0	0	0	2	1	0
+numidia	805	join-fight	lost	conquered	96	0	0	0	2	1	0
+ptolemaic	806	v0.1.4	WON		388	334	3	110152	73	66	0
+ptolemaic	806	join	time		480	327	8	283742	77	68	0
+ptolemaic	806	join-fight	WON		435	334	5	95376	87	79	0
+seleucid	806	v0.1.4	WON		378	334	5	126167	76	71	0
+seleucid	806	join	time		480	322	11	345627	106	93	0
+seleucid	806	join-fight	time		480	324	9	306220	99	85	0
+carthage	806	v0.1.4	time		480	297	12	265557	98	85	0
+carthage	806	join	time		480	216	18	491700	97	77	0
+carthage	806	join-fight	time		480	208	6	233930	72	64	0
+rome	806	v0.1.4	time		480	291	5	86609	102	95	0
+rome	806	join	time		480	219	10	138339	108	95	0
+rome	806	join-fight	time		480	245	9	238554	97	80	0
+greece	806	v0.1.4	time		480	246	8	161669	101	88	0
+greece	806	join	time		480	295	6	120291	94	83	0
+greece	806	join-fight	time		480	293	10	242054	87	74	0
+macedonia	806	v0.1.4	time		480	253	14	300000	110	92	0
+macedonia	806	join	lost	unpopular	142	12	4	69938	26	19	0
+macedonia	806	join-fight	lost	unpopular	417	122	11	261892	54	42	0
+media	806	v0.1.4	time		480	176	11	347599	73	60	0
+media	806	join	time		480	181	6	174234	61	56	0
+media	806	join-fight	time		480	181	6	174234	61	56	0
+armenia	806	v0.1.4	lost	unpaid	42	8	0	0	1	1	0
+armenia	806	join	lost	unpaid	42	8	0	0	1	1	0
+armenia	806	join-fight	lost	unpaid	42	8	0	0	1	1	0
+bithynia	806	v0.1.4	time		480	209	6	113159	94	86	0
+bithynia	806	join	time		480	193	4	80809	102	96	0
+bithynia	806	join-fight	time		480	239	4	134209	94	89	0
+thracia	806	v0.1.4	time		480	156	10	325417	88	77	0
+thracia	806	join	time		480	209	4	98860	108	102	0
+thracia	806	join-fight	time		480	271	7	207886	106	98	0
+numidia	806	v0.1.4	lost	conquered	140	0	5	132838	7	2	0
+numidia	806	join	lost	conquered	140	0	5	132838	7	2	0
+numidia	806	join-fight	lost	conquered	140	0	5	132838	7	2	0
+ptolemaic	807	v0.1.4	WON		466	334	7	237270	108	99	0
+ptolemaic	807	join	WON		456	334	5	156713	99	92	0
+ptolemaic	807	join-fight	time		480	297	9	354918	116	100	0
+seleucid	807	v0.1.4	WON		383	334	4	115259	78	74	0
+seleucid	807	join	time		480	326	5	155435	87	80	0
+seleucid	807	join-fight	time		480	288	10	251417	92	80	0
+carthage	807	v0.1.4	WON		460	334	8	211188	110	101	0
+carthage	807	join	WON		473	334	6	115212	101	93	0
+carthage	807	join-fight	time		480	303	5	86844	112	104	0
+rome	807	v0.1.4	time		480	225	7	163387	83	73	0
+rome	807	join	lost	unpopular	187	60	5	141104	25	19	0
+rome	807	join-fight	time		480	237	14	319037	107	90	0
+greece	807	v0.1.4	time		480	237	11	285860	91	76	0
+greece	807	join	lost	unpopular	454	253	2	31091	102	97	0
+greece	807	join-fight	time		480	286	6	120692	103	93	0
+macedonia	807	v0.1.4	time		480	237	5	164821	98	89	0
+macedonia	807	join	time		480	233	6	110096	99	91	0
+macedonia	807	join-fight	time		480	233	6	110096	99	91	0
+media	807	v0.1.4	time		480	229	6	261261	73	65	0
+media	807	join	time		480	212	7	250675	96	88	0
+media	807	join-fight	time		480	198	8	280490	88	79	0
+armenia	807	v0.1.4	lost	unpaid	68	12	0	0	1	1	0
+armenia	807	join	lost	unpaid	59	9	1	22567	1	0	0
+armenia	807	join-fight	lost	unpaid	59	9	1	22567	1	0	0
+bithynia	807	v0.1.4	time		480	157	9	212835	100	87	0
+bithynia	807	join	lost	unpopular	226	62	4	68375	50	44	0
+bithynia	807	join-fight	time		480	155	11	235737	102	88	0
+thracia	807	v0.1.4	lost	unpopular	264	42	6	143824	26	17	0
+thracia	807	join	lost	unpopular	173	17	4	80354	12	8	0
+thracia	807	join-fight	lost	unpopular	134	8	2	18508	9	6	0
+numidia	807	v0.1.4	lost	unpaid	38	8	2	82656	2	0	0
+numidia	807	join	lost	unpaid	39	7	2	82656	2	0	0
+numidia	807	join-fight	lost	unpaid	39	7	2	82656	2	0	0
+ptolemaic	808	v0.1.4	time		480	326	8	222906	111	99	0
+ptolemaic	808	join	WON		386	334	7	207615	91	83	0
+ptolemaic	808	join-fight	WON		393	334	9	266146	94	84	0
+seleucid	808	v0.1.4	WON		384	334	5	209270	88	83	0
+seleucid	808	join	time		480	324	12	424114	102	88	0
+seleucid	808	join-fight	time		480	328	2	91500	98	95	0
+carthage	808	v0.1.4	time		480	239	15	556601	114	97	0
+carthage	808	join	time		480	194	17	554640	100	83	0
+carthage	808	join-fight	time		480	327	12	321135	107	93	0
+rome	808	v0.1.4	lost	unpopular	141	38	5	164446	21	15	0
+rome	808	join	time		480	258	9	170333	117	105	0
+rome	808	join-fight	time		480	262	8	161292	114	102	0
+greece	808	v0.1.4	WON		455	334	4	89716	105	100	0
+greece	808	join	time		480	314	6	131290	130	121	0
+greece	808	join-fight	time		480	292	8	149070	134	123	0
+macedonia	808	v0.1.4	time		480	251	16	293449	110	92	0
+macedonia	808	join	time		480	244	13	303417	121	103	0
+macedonia	808	join-fight	time		480	244	11	234728	121	104	0
+media	808	v0.1.4	lost	unpaid	322	29	10	244062	24	13	0
+media	808	join	time		480	171	4	135486	57	51	0
+media	808	join-fight	time		480	132	11	283507	83	69	0
+armenia	808	v0.1.4	time		480	265	7	191966	66	56	0
+armenia	808	join	lost	unpaid	83	17	2	25767	4	1	0
+armenia	808	join-fight	time		480	153	9	213178	86	75	0
+bithynia	808	v0.1.4	lost	unpaid	18	9	0	0	1	1	0
+bithynia	808	join	lost	unpaid	18	9	0	0	1	1	0
+bithynia	808	join-fight	lost	unpaid	18	9	0	0	1	1	0
+thracia	808	v0.1.4	lost	unpaid	34	14	1	8033	1	0	0
+thracia	808	join	lost	unpaid	34	14	1	8033	1	0	0
+thracia	808	join-fight	lost	unpopular	70	6	3	62987	7	2	0
+numidia	808	v0.1.4	lost	unpaid	34	10	0	0	0	0	0
+numidia	808	join	lost	unpaid	34	10	0	0	0	0	0
+numidia	808	join-fight	lost	unpaid	34	10	0	0	0	0	0
+ptolemaic	809	v0.1.4	time		480	320	9	290058	104	93	0
+ptolemaic	809	join	time		480	328	9	417657	83	72	0
+ptolemaic	809	join-fight	time		480	327	9	369631	70	59	0
+seleucid	809	v0.1.4	WON		388	334	6	229866	69	62	0
+seleucid	809	join	time		480	306	8	206616	94	82	0
+seleucid	809	join-fight	WON		443	334	12	338769	104	85	0
+carthage	809	v0.1.4	time		480	298	15	453344	110	94	0
+carthage	809	join	time		480	304	10	206214	93	80	0
+carthage	809	join-fight	time		480	327	10	273275	95	81	0
+rome	809	v0.1.4	time		480	290	10	250252	90	80	0
+rome	809	join	time		480	193	9	212997	106	93	0
+rome	809	join-fight	time		480	214	7	159953	102	91	0
+greece	809	v0.1.4	time		480	281	10	174370	95	80	0
+greece	809	join	time		480	262	5	61328	117	113	0
+greece	809	join-fight	time		480	241	3	47140	94	90	0
+macedonia	809	v0.1.4	time		480	233	10	159003	111	101	0
+macedonia	809	join	time		480	237	8	169771	99	90	0
+macedonia	809	join-fight	time		480	213	9	154992	94	82	0
+media	809	v0.1.4	time		480	170	9	246290	67	58	0
+media	809	join	time		480	163	11	262286	82	70	0
+media	809	join-fight	time		480	175	9	238872	82	72	0
+armenia	809	v0.1.4	time		480	186	8	116189	107	92	0
+armenia	809	join	lost	unpaid	102	14	0	0	8	4	0
+armenia	809	join-fight	lost	unpaid	69	19	1	81998	6	3	0
+bithynia	809	v0.1.4	lost	unpopular	464	181	3	97381	67	63	0
+bithynia	809	join	lost	unpaid	159	22	4	64629	17	12	0
+bithynia	809	join-fight	time		480	169	6	131587	88	80	0
+thracia	809	v0.1.4	time		480	25	6	186669	18	11	0
+thracia	809	join	time		480	213	2	51318	80	74	0
+thracia	809	join-fight	time		480	188	7	211465	80	70	0
+numidia	809	v0.1.4	lost	conquered	191	0	2	54883	7	2	0
+numidia	809	join	time		480	26	4	84256	37	33	0
+numidia	809	join-fight	time		480	49	5	77157	38	33	0
+ptolemaic	810	v0.1.4	time		480	326	9	319253	82	72	0
+ptolemaic	810	join	WON		370	334	4	143747	97	92	0
+ptolemaic	810	join-fight	time		480	326	4	138748	78	72	0
+seleucid	810	v0.1.4	time		480	320	8	216939	96	84	0
+seleucid	810	join	time		480	299	14	335076	104	87	0
+seleucid	810	join-fight	WON		403	334	6	171026	95	88	0
+carthage	810	v0.1.4	time		480	321	12	389909	117	103	0
+carthage	810	join	time		480	319	11	411019	115	102	0
+carthage	810	join-fight	time		480	279	12	333687	111	96	0
+rome	810	v0.1.4	time		480	261	7	200648	99	91	0
+rome	810	join	time		480	242	7	162543	97	87	0
+rome	810	join-fight	lost	unpopular	333	119	7	178123	51	41	0
+greece	810	v0.1.4	time		480	294	8	226934	107	93	0
+greece	810	join	time		480	246	10	251054	96	85	0
+greece	810	join-fight	time		480	146	5	174235	62	54	0
+macedonia	810	v0.1.4	time		480	249	8	166277	100	92	0
+macedonia	810	join	time		480	242	7	153625	127	119	0
+macedonia	810	join-fight	time		480	173	14	270054	113	94	0
+media	810	v0.1.4	lost	unpaid	31	20	0	0	0	0	0
+media	810	join	lost	unpaid	31	20	0	0	0	0	0
+media	810	join-fight	lost	unpaid	31	20	0	0	0	0	0
+armenia	810	v0.1.4	lost	unpaid	198	29	5	149638	9	4	0
+armenia	810	join	lost	unpaid	92	14	2	102132	2	0	0
+armenia	810	join-fight	time		480	28	8	181153	75	61	0
+bithynia	810	v0.1.4	time		480	190	8	231381	75	65	0
+bithynia	810	join	lost	unpaid	46	6	0	0	2	2	0
+bithynia	810	join-fight	lost	unpaid	46	6	0	0	2	2	0
+thracia	810	v0.1.4	lost	unpaid	95	17	1	16400	3	2	0
+thracia	810	join	lost	unpaid	60	12	1	16400	3	2	0
+thracia	810	join-fight	lost	unpaid	60	12	1	16400	3	2	0
+numidia	810	v0.1.4	time		480	16	9	120505	71	59	0
+numidia	810	join	lost	unpopular	115	6	3	82794	5	1	0
+numidia	810	join-fight	lost	unpopular	115	6	3	82794	5	1	0
+ptolemaic	811	v0.1.4	lost	unpopular	406	186	13	397143	51	35	0
+ptolemaic	811	join	time		480	318	8	272479	95	84	0
+ptolemaic	811	join-fight	lost	unpopular	445	216	4	135569	93	84	0
+seleucid	811	v0.1.4	WON		382	334	4	111764	100	92	0
+seleucid	811	join	WON		383	334	6	109850	74	66	0
+seleucid	811	join-fight	time		480	325	10	349250	95	81	0
+carthage	811	v0.1.4	WON		469	334	12	313091	101	87	0
+carthage	811	join	WON		431	334	8	224144	88	75	0
+carthage	811	join-fight	time		480	325	8	286445	95	86	0
+rome	811	v0.1.4	time		480	274	9	187474	123	112	0
+rome	811	join	time		480	239	11	293584	108	94	0
+rome	811	join-fight	time		480	266	8	254149	94	85	0
+greece	811	v0.1.4	time		480	272	8	169697	93	85	0
+greece	811	join	lost	unpopular	325	189	5	191663	57	51	0
+greece	811	join-fight	lost	unpopular	325	189	5	191663	57	51	0
+macedonia	811	v0.1.4	lost	unpopular	159	16	7	186081	17	8	0
+macedonia	811	join	time		480	9	11	181164	53	40	0
+macedonia	811	join-fight	lost	unpopular	185	13	5	99938	19	11	0
+media	811	v0.1.4	lost	unpopular	240	107	5	126747	27	21	0
+media	811	join	time		480	170	8	245904	73	62	0
+media	811	join-fight	time		480	186	6	183152	78	69	0
+armenia	811	v0.1.4	lost	unpaid	174	11	3	60890	20	16	0
+armenia	811	join	time		480	58	8	226758	92	80	0
+armenia	811	join-fight	time		480	111	7	182830	69	58	0
+bithynia	811	v0.1.4	lost	unpaid	37	13	1	17500	5	4	0
+bithynia	811	join	time		480	142	7	164972	60	51	0
+bithynia	811	join-fight	time		480	132	8	197323	59	50	0
+thracia	811	v0.1.4	lost	unpopular	131	18	3	136750	8	3	0
+thracia	811	join	time		480	141	7	207228	66	57	0
+thracia	811	join-fight	time		480	138	8	274193	82	70	0
+numidia	811	v0.1.4	lost	unpaid	55	11	0	0	2	2	0
+numidia	811	join	lost	conquered	72	0	2	85941	2	0	0
+numidia	811	join-fight	lost	conquered	72	0	2	85941	2	0	0
+ptolemaic	812	v0.1.4	time		480	326	7	315110	83	74	0
+ptolemaic	812	join	WON		411	334	4	148009	79	72	0
+ptolemaic	812	join-fight	WON		374	334	3	133086	77	69	0
+seleucid	812	v0.1.4	WON		401	334	3	85201	67	62	0
+seleucid	812	join	WON		387	334	3	123710	93	89	0
+seleucid	812	join-fight	WON		445	334	7	305166	102	94	0
+carthage	812	v0.1.4	time		480	326	10	298307	108	95	0
+carthage	812	join	WON		401	334	5	100856	85	79	0
+carthage	812	join-fight	WON		402	334	3	114226	78	70	0
+rome	812	v0.1.4	time		480	249	7	135770	111	101	0
+rome	812	join	time		480	155	7	124079	87	76	0
+rome	812	join-fight	time		480	165	7	95143	102	92	0
+greece	812	v0.1.4	time		480	289	9	235349	99	86	0
+greece	812	join	time		480	253	15	314766	135	117	0
+greece	812	join-fight	time		480	293	9	158532	129	117	0
+macedonia	812	v0.1.4	time		480	261	6	143623	102	94	0
+macedonia	812	join	time		480	286	8	105427	126	117	0
+macedonia	812	join-fight	time		480	283	10	185593	106	94	0
+media	812	v0.1.4	lost	unpaid	91	23	4	156591	9	5	0
+media	812	join	time		480	213	5	107224	86	81	0
+media	812	join-fight	time		480	186	5	76160	90	84	0
+armenia	812	v0.1.4	time		480	173	10	238737	61	51	0
+armenia	812	join	time		480	129	11	320255	73	61	0
+armenia	812	join-fight	time		480	143	13	317206	88	74	0
+bithynia	812	v0.1.4	time		480	94	11	316125	88	73	0
+bithynia	812	join	time		480	181	7	252313	91	84	0
+bithynia	812	join-fight	time		480	164	4	98311	102	95	0
+thracia	812	v0.1.4	lost	unpaid	53	7	1	47644	2	0	0
+thracia	812	join	lost	unpaid	53	7	1	47644	2	0	0
+thracia	812	join-fight	lost	unpaid	53	7	1	47644	2	0	0
+numidia	812	v0.1.4	time		480	88	5	119547	64	57	0
+numidia	812	join	lost	conquered	46	0	0	0	0	0	0
+numidia	812	join-fight	lost	conquered	46	0	0	0	0	0	0
+ptolemaic	813	v0.1.4	lost	unpopular	408	240	2	102396	71	65	0
+ptolemaic	813	join	WON		378	334	5	211625	86	79	0
+ptolemaic	813	join-fight	WON		349	334	4	165903	82	76	0
+seleucid	813	v0.1.4	WON		336	334	8	276574	76	68	0
+seleucid	813	join	WON		345	334	6	189958	84	76	0
+seleucid	813	join-fight	WON		412	334	4	110083	86	81	0
+carthage	813	v0.1.4	time		480	233	15	431241	119	104	0
+carthage	813	join	lost	unpopular	443	193	12	367099	88	75	0
+carthage	813	join-fight	WON		474	334	8	222818	112	102	0
+rome	813	v0.1.4	time		480	129	6	92818	103	92	0
+rome	813	join	time		480	146	7	75126	92	83	0
+rome	813	join-fight	time		480	209	11	254288	99	85	0
+greece	813	v0.1.4	lost	unpopular	291	131	5	174862	37	31	0
+greece	813	join	time		480	297	4	138257	84	79	0
+greece	813	join-fight	time		480	290	6	177927	88	79	0
+macedonia	813	v0.1.4	time		480	241	9	281462	93	81	0
+macedonia	813	join	time		480	177	12	163976	119	105	0
+macedonia	813	join-fight	time		480	286	5	104207	104	95	0
+media	813	v0.1.4	time		480	183	8	140740	66	56	0
+media	813	join	time		480	243	2	103173	101	97	0
+media	813	join-fight	time		480	195	7	285480	70	60	0
+armenia	813	v0.1.4	lost	unpaid	138	10	3	69215	5	2	0
+armenia	813	join	lost	unpaid	174	11	2	41171	6	4	0
+armenia	813	join-fight	lost	unpaid	62	9	0	0	1	1	0
+bithynia	813	v0.1.4	time		480	178	16	314082	98	80	0
+bithynia	813	join	time		480	43	11	280520	60	49	0
+bithynia	813	join-fight	time		480	171	6	96913	85	78	0
+thracia	813	v0.1.4	time		480	237	11	196093	83	71	0
+thracia	813	join	time		480	161	9	140391	67	57	0
+thracia	813	join-fight	time		480	216	11	249103	95	83	0
+numidia	813	v0.1.4	lost	unpaid	19	7	1	15892	1	0	0
+numidia	813	join	lost	unpaid	19	7	1	15892	1	0	0
+numidia	813	join-fight	lost	unpaid	19	7	1	15892	1	0	0
+ptolemaic	814	v0.1.4	lost	unpopular	337	203	3	79375	64	59	0
+ptolemaic	814	join	time		480	325	6	227560	77	69	0
+ptolemaic	814	join-fight	WON		369	334	5	173209	68	61	0
+seleucid	814	v0.1.4	WON		423	334	4	153224	94	90	0
+seleucid	814	join	WON		308	334	2	85767	78	76	0
+seleucid	814	join-fight	WON		326	334	5	156453	81	75	0
+carthage	814	v0.1.4	time		480	270	16	408940	118	103	0
+carthage	814	join	WON		451	334	10	219012	84	71	0
+carthage	814	join-fight	WON		471	334	18	479550	98	80	0
+rome	814	v0.1.4	time		480	203	13	343782	103	88	0
+rome	814	join	time		480	253	15	426376	101	85	0
+rome	814	join-fight	time		480	185	11	248342	85	71	0
+greece	814	v0.1.4	time		480	257	10	219044	111	95	0
+greece	814	join	time		480	280	6	111977	116	108	0
+greece	814	join-fight	time		480	263	11	219299	107	93	0
+macedonia	814	v0.1.4	lost	unpopular	91	24	2	27870	4	1	0
+macedonia	814	join	time		480	154	9	186691	91	78	0
+macedonia	814	join-fight	lost	unpaid	123	21	1	36138	9	6	0
+media	814	v0.1.4	time		480	29	2	51474	65	59	0
+media	814	join	lost	unpopular	267	47	4	117908	31	24	0
+media	814	join-fight	lost	unpopular	267	47	4	117908	31	24	0
+armenia	814	v0.1.4	lost	unpaid	35	7	0	0	1	1	0
+armenia	814	join	lost	unpaid	33	6	1	42690	1	0	0
+armenia	814	join-fight	lost	unpaid	33	6	1	42690	1	0	0
+bithynia	814	v0.1.4	time		480	109	11	328941	76	62	0
+bithynia	814	join	time		480	253	3	97340	84	77	0
+bithynia	814	join-fight	lost	unpaid	125	12	1	21621	10	7	0
+thracia	814	v0.1.4	time		480	145	8	127683	100	90	0
+thracia	814	join	time		480	138	8	175839	82	70	0
+thracia	814	join-fight	lost	unpopular	306	43	7	142046	51	41	0
+numidia	814	v0.1.4	lost	unpaid	34	9	0	0	1	1	0
+numidia	814	join	lost	unpaid	34	9	0	0	1	1	0
+numidia	814	join-fight	lost	unpaid	34	9	0	0	1	1	0
+ptolemaic	815	v0.1.4	WON		385	334	3	108935	80	75	0
+ptolemaic	815	join	time		480	320	13	525070	104	86	0
+ptolemaic	815	join-fight	WON		475	334	9	331152	86	75	0
+seleucid	815	v0.1.4	time		480	324	5	181132	100	93	0
+seleucid	815	join	WON		469	334	8	324756	84	75	0
+seleucid	815	join-fight	WON		308	334	2	88252	78	74	0
+carthage	815	v0.1.4	time		480	242	15	417877	105	89	0
+carthage	815	join	time		480	326	8	232727	100	89	0
+carthage	815	join-fight	time		480	309	13	305202	113	98	0
+rome	815	v0.1.4	time		480	306	7	102179	119	110	0
+rome	815	join	time		480	186	9	200937	119	107	0
+rome	815	join-fight	time		480	297	10	128354	119	104	0
+greece	815	v0.1.4	time		480	260	11	236861	128	116	0
+greece	815	join	time		480	305	7	115678	96	87	0
+greece	815	join-fight	time		480	221	6	193918	109	101	0
+macedonia	815	v0.1.4	lost	unpopular	184	41	4	76058	39	30	0
+macedonia	815	join	time		480	252	4	83273	88	82	0
+macedonia	815	join-fight	time		480	229	3	48636	93	84	0
+media	815	v0.1.4	time		480	213	5	77692	68	62	0
+media	815	join	time		480	170	6	119413	72	65	0
+media	815	join-fight	time		480	201	5	150572	78	73	0
+armenia	815	v0.1.4	time		480	163	9	157670	84	74	0
+armenia	815	join	time		480	234	11	287490	92	79	0
+armenia	815	join-fight	time		480	198	11	359622	82	71	0
+bithynia	815	v0.1.4	time		480	156	8	208438	91	82	0
+bithynia	815	join	time		480	150	3	42997	92	87	0
+bithynia	815	join-fight	time		480	131	11	203566	93	79	0
+thracia	815	v0.1.4	time		480	164	11	259838	108	93	0
+thracia	815	join	lost	unpaid	73	27	0	0	2	2	0
+thracia	815	join-fight	lost	unpaid	73	27	0	0	2	2	0
+numidia	815	v0.1.4	lost	conquered	100	0	2	45503	5	3	0
+numidia	815	join	time		480	168	2	56213	79	77	0
+numidia	815	join-fight	time		480	36	6	135267	69	59	0
+ptolemaic	816	v0.1.4	WON		452	334	7	270518	77	67	0
+ptolemaic	816	join	time		480	308	6	204193	82	75	0
+ptolemaic	816	join-fight	WON		371	334	4	165558	64	59	0
+seleucid	816	v0.1.4	WON		408	334	7	258797	97	87	0
+seleucid	816	join	WON		273	334	0	0	57	56	0
+seleucid	816	join-fight	WON		396	334	9	351346	82	72	0
+carthage	816	v0.1.4	time		480	226	13	387533	99	83	0
+carthage	816	join	time		480	325	10	303614	87	77	0
+carthage	816	join-fight	WON		465	334	7	156048	90	83	0
+rome	816	v0.1.4	time		480	228	13	203575	97	78	0
+rome	816	join	lost	unpopular	310	219	3	39652	56	52	0
+rome	816	join-fight	time		480	166	8	132455	116	104	0
+greece	816	v0.1.4	time		480	149	13	202764	51	38	0
+greece	816	join	lost	unpopular	456	215	7	227265	91	82	0
+greece	816	join-fight	time		480	275	7	157569	100	92	0
+macedonia	816	v0.1.4	lost	unpaid	132	14	2	73748	8	6	0
+macedonia	816	join	time		480	127	7	183079	72	65	0
+macedonia	816	join-fight	lost	unpopular	207	16	4	122123	11	7	0
+media	816	v0.1.4	time		480	197	8	294828	64	53	0
+media	816	join	time		480	209	7	189742	64	54	0
+media	816	join-fight	time		480	266	8	236736	78	68	0
+armenia	816	v0.1.4	time		480	149	11	171511	116	104	0
+armenia	816	join	lost	unpaid	93	11	1	28704	7	6	0
+armenia	816	join-fight	lost	unpaid	153	23	2	64067	16	13	0
+bithynia	816	v0.1.4	lost	unpaid	37	10	0	0	1	1	0
+bithynia	816	join	lost	unpaid	37	10	0	0	1	1	0
+bithynia	816	join-fight	lost	unpaid	76	8	5	131098	7	2	0
+thracia	816	v0.1.4	lost	unpaid	286	14	5	124472	12	6	0
+thracia	816	join	lost	unpaid	228	14	4	103500	7	2	0
+thracia	816	join-fight	lost	conquered	339	0	7	169026	11	2	0
+numidia	816	v0.1.4	lost	unpaid	102	11	2	38768	7	5	0
+numidia	816	join	lost	unpaid	46	10	1	20126	1	0	0
+numidia	816	join-fight	lost	unpaid	84	11	2	26266	5	3	0
+ptolemaic	817	v0.1.4	WON		398	334	5	109312	76	68	0
+ptolemaic	817	join	WON		344	334	2	53398	74	71	0
+ptolemaic	817	join-fight	WON		320	334	3	212607	77	70	0
+seleucid	817	v0.1.4	time		480	318	6	134379	113	101	0
+seleucid	817	join	time		480	318	11	387592	121	108	0
+seleucid	817	join-fight	WON		431	334	9	297152	112	101	0
+carthage	817	v0.1.4	WON		474	334	13	398055	96	82	0
+carthage	817	join	WON		471	334	12	355269	113	100	0
+carthage	817	join-fight	WON		435	334	10	352469	88	77	0
+rome	817	v0.1.4	time		480	279	6	78373	93	86	0
+rome	817	join	time		480	238	12	350878	115	102	0
+rome	817	join-fight	time		480	126	9	245650	83	69	0
+greece	817	v0.1.4	time		480	281	11	272748	126	112	0
+greece	817	join	lost	unpopular	266	200	3	99631	60	56	0
+greece	817	join-fight	time		480	275	6	160077	112	103	0
+macedonia	817	v0.1.4	time		480	306	8	198821	95	84	0
+macedonia	817	join	lost	unpopular	380	121	3	47519	48	43	0
+macedonia	817	join-fight	lost	unpopular	380	121	3	47519	48	43	0
+media	817	v0.1.4	time		480	165	10	149984	61	50	0
+media	817	join	lost	unpaid	132	39	0	0	6	6	0
+media	817	join-fight	lost	unpaid	132	39	0	0	6	6	0
+armenia	817	v0.1.4	lost	conquered	126	0	1	5469	3	2	0
+armenia	817	join	lost	unpaid	82	8	1	5469	2	1	0
+armenia	817	join-fight	lost	unpaid	82	8	1	5469	2	1	0
+bithynia	817	v0.1.4	time		480	158	9	206634	72	62	0
+bithynia	817	join	time		480	280	7	139740	80	73	0
+bithynia	817	join-fight	time		480	239	6	182445	69	61	0
+thracia	817	v0.1.4	time		480	131	10	169829	83	70	0
+thracia	817	join	time		480	271	3	113467	97	89	0
+thracia	817	join-fight	time		480	221	6	111802	110	99	0
+numidia	817	v0.1.4	time		480	44	6	131882	83	74	0
+numidia	817	join	lost	unpopular	179	7	3	87859	9	5	0
+numidia	817	join-fight	lost	unpopular	179	7	3	87859	9	5	0
+ptolemaic	818	v0.1.4	WON		364	334	6	155277	79	72	0
+ptolemaic	818	join	WON		341	334	4	122542	74	69	0
+ptolemaic	818	join-fight	WON		394	334	5	150846	74	68	0
+seleucid	818	v0.1.4	WON		402	334	4	137090	76	70	0
+seleucid	818	join	WON		479	334	6	257466	93	87	0
+seleucid	818	join-fight	WON		477	334	4	208597	92	85	0
+carthage	818	v0.1.4	WON		446	334	8	152043	94	83	0
+carthage	818	join	WON		390	334	8	337998	94	85	0
+carthage	818	join-fight	WON		409	334	6	242479	89	81	0
+rome	818	v0.1.4	lost	unpopular	210	43	5	123325	36	27	0
+rome	818	join	time		480	154	6	113150	70	63	0
+rome	818	join-fight	lost	unpopular	191	39	3	54775	32	25	0
+greece	818	v0.1.4	lost	unpopular	308	137	7	97733	47	36	0
+greece	818	join	time		480	216	6	122898	87	77	0
+greece	818	join-fight	time		480	214	4	77107	82	75	0
+macedonia	818	v0.1.4	lost	unpopular	446	136	11	189274	69	57	0
+macedonia	818	join	time		480	271	4	75257	118	109	0
+macedonia	818	join-fight	time		480	182	5	159714	84	77	0
+media	818	v0.1.4	lost	unpaid	288	33	6	129054	38	32	0
+media	818	join	time		480	166	4	101667	85	81	0
+media	818	join-fight	time		480	154	11	183813	87	69	0
+armenia	818	v0.1.4	lost	unpaid	43	9	2	61469	2	0	0
+armenia	818	join	lost	unpaid	51	9	1	36969	1	0	0
+armenia	818	join-fight	lost	unpaid	51	9	1	36969	1	0	0
+bithynia	818	v0.1.4	lost	unpaid	116	21	2	35086	11	7	0
+bithynia	818	join	time		480	175	9	183063	108	97	0
+bithynia	818	join-fight	time		480	163	6	118030	94	87	0
+thracia	818	v0.1.4	time		480	213	8	119621	111	102	0
+thracia	818	join	time		480	250	11	277769	101	91	0
+thracia	818	join-fight	time		480	250	13	278418	81	66	0
+numidia	818	v0.1.4	lost	unpaid	168	12	1	31877	3	2	0
+numidia	818	join	lost	unpaid	65	7	2	96262	3	0	0
+numidia	818	join-fight	lost	unpaid	78	7	2	93956	4	1	0
+ptolemaic	819	v0.1.4	time		480	277	9	418132	92	81	0
+ptolemaic	819	join	WON		397	334	6	201083	68	60	0
+ptolemaic	819	join-fight	WON		359	334	6	205349	64	56	0
+seleucid	819	v0.1.4	time		480	315	12	389719	83	70	0
+seleucid	819	join	WON		426	334	7	275576	94	83	0
+seleucid	819	join-fight	WON		467	334	7	230023	98	88	0
+carthage	819	v0.1.4	time		480	310	17	438756	104	86	0
+carthage	819	join	time		480	209	17	579632	110	91	0
+carthage	819	join-fight	time		480	186	14	424681	112	92	0
+rome	819	v0.1.4	time		480	232	9	153249	110	96	0
+rome	819	join	time		480	232	7	185865	101	90	0
+rome	819	join-fight	time		480	235	7	132878	122	108	0
+greece	819	v0.1.4	time		480	212	12	196864	116	101	0
+greece	819	join	lost	unpopular	369	207	5	116348	85	80	0
+greece	819	join-fight	time		480	290	11	203269	111	100	0
+macedonia	819	v0.1.4	time		480	119	11	165725	96	81	0
+macedonia	819	join	lost	unpaid	24	19	0	0	2	2	0
+macedonia	819	join-fight	lost	unpaid	24	19	0	0	2	2	0
+media	819	v0.1.4	time		480	197	7	173418	74	66	0
+media	819	join	time		480	275	3	119186	87	84	0
+media	819	join-fight	time		480	131	3	76002	66	61	0
+armenia	819	v0.1.4	lost	unpaid	58	8	1	7396	2	1	0
+armenia	819	join	lost	unpaid	58	8	1	7396	2	1	0
+armenia	819	join-fight	lost	unpaid	58	8	1	7396	2	1	0
+bithynia	819	v0.1.4	lost	unpopular	233	51	5	78898	33	26	0
+bithynia	819	join	time		480	140	5	100335	88	81	0
+bithynia	819	join-fight	lost	unpaid	153	21	1	34006	24	20	0
+thracia	819	v0.1.4	time		480	254	5	94649	83	77	0
+thracia	819	join	time		480	233	4	174653	83	77	0
+thracia	819	join-fight	time		480	262	9	308242	73	61	0
+numidia	819	v0.1.4	lost	conquered	54	0	1	25565	3	1	0
+numidia	819	join	lost	conquered	45	0	1	30611	3	2	0
+numidia	819	join-fight	lost	conquered	45	0	1	30611	3	2	0
+ptolemaic	820	v0.1.4	time		480	322	10	311103	84	71	0
+ptolemaic	820	join	time		480	289	9	385827	105	91	0
+ptolemaic	820	join-fight	time		480	318	8	251697	101	90	0
+seleucid	820	v0.1.4	time		480	286	11	459330	87	75	0
+seleucid	820	join	WON		429	334	8	382335	79	69	0
+seleucid	820	join-fight	WON		435	334	7	224045	71	63	0
+carthage	820	v0.1.4	WON		419	334	10	326248	69	59	0
+carthage	820	join	time		480	327	9	350896	105	96	0
+carthage	820	join-fight	time		480	266	12	276259	103	85	0
+rome	820	v0.1.4	time		480	284	14	338808	94	76	0
+rome	820	join	time		480	246	10	258920	100	89	0
+rome	820	join-fight	lost	unpopular	445	213	9	216813	91	79	0
+greece	820	v0.1.4	time		480	238	9	171900	108	91	0
+greece	820	join	time		480	276	8	114726	112	102	0
+greece	820	join-fight	time		480	249	6	83085	99	90	0
+macedonia	820	v0.1.4	time		480	241	8	234575	115	103	0
+macedonia	820	join	time		480	140	5	163643	78	72	0
+macedonia	820	join-fight	time		480	242	6	170811	102	94	0
+media	820	v0.1.4	time		480	223	6	175743	70	63	0
+media	820	join	lost	unpaid	150	22	6	229169	23	17	0
+media	820	join-fight	lost	unpaid	150	22	6	229169	23	17	0
+armenia	820	v0.1.4	lost	unpaid	33	7	1	27640	2	1	0
+armenia	820	join	lost	unpaid	33	7	1	27640	2	1	0
+armenia	820	join-fight	lost	unpaid	33	7	1	27640	2	1	0
+bithynia	820	v0.1.4	time		480	150	8	125468	107	94	0
+bithynia	820	join	lost	unpopular	263	69	4	61364	42	36	0
+bithynia	820	join-fight	time		480	160	9	253490	87	76	0
+thracia	820	v0.1.4	lost	unpopular	82	7	2	77857	3	0	0
+thracia	820	join	lost	conquered	262	0	4	117690	6	1	0
+thracia	820	join-fight	lost	unpopular	99	8	1	46357	3	0	0
+numidia	820	v0.1.4	lost	conquered	33	0	0	0	0	0	0
+numidia	820	join	lost	conquered	33	0	0	0	0	0	0
+numidia	820	join-fight	lost	conquered	33	0	0	0	0	0	0
+ptolemaic	821	v0.1.4	WON		352	334	1	24210	74	71	0
+ptolemaic	821	join	WON		286	334	3	86775	71	68	0
+ptolemaic	821	join-fight	WON		297	334	3	86775	71	67	0
+seleucid	821	v0.1.4	lost	unpopular	372	232	9	316549	89	77	0
+seleucid	821	join	time		480	323	5	284805	81	72	0
+seleucid	821	join-fight	WON		368	334	4	118484	86	80	0
+carthage	821	v0.1.4	time		480	305	16	396161	120	103	0
+carthage	821	join	time		480	205	15	420959	91	75	0
+carthage	821	join-fight	time		480	194	18	498919	101	82	0
+rome	821	v0.1.4	lost	unpopular	186	94	6	250174	26	17	0
+rome	821	join	lost	unpopular	389	138	9	332873	50	42	0
+rome	821	join-fight	time		480	168	11	341232	97	83	0
+greece	821	v0.1.4	time		480	196	13	227887	119	99	0
+greece	821	join	time		480	294	6	83438	97	88	0
+greece	821	join-fight	time		480	308	10	215161	103	93	0
+macedonia	821	v0.1.4	time		480	231	6	138838	96	86	0
+macedonia	821	join	time		480	225	6	86005	98	92	0
+macedonia	821	join-fight	time		480	271	8	160688	97	88	0
+media	821	v0.1.4	time		480	173	11	264991	93	81	0
+media	821	join	time		480	187	7	177554	66	58	0
+media	821	join-fight	time		480	180	6	128876	50	45	0
+armenia	821	v0.1.4	lost	unpaid	90	8	1	30972	5	4	0
+armenia	821	join	lost	unpaid	225	29	3	88761	17	13	0
+armenia	821	join-fight	lost	unpaid	225	29	3	88761	17	13	0
+bithynia	821	v0.1.4	lost	unpaid	39	11	1	52254	5	4	0
+bithynia	821	join	lost	unpaid	43	13	0	0	4	4	0
+bithynia	821	join-fight	time		480	162	5	103401	87	82	0
+thracia	821	v0.1.4	lost	unpopular	312	158	4	175367	42	37	0
+thracia	821	join	time		480	255	8	204464	107	94	0
+thracia	821	join-fight	time		480	253	8	124501	100	88	0
+numidia	821	v0.1.4	lost	conquered	70	0	2	43612	2	0	0
+numidia	821	join	lost	conquered	42	0	1	40013	1	0	0
+numidia	821	join-fight	lost	conquered	42	0	1	40013	1	0	0
+ptolemaic	822	v0.1.4	lost	unpaid	291	188	3	139924	45	41	0
+ptolemaic	822	join	time		480	328	3	103645	64	61	0
+ptolemaic	822	join-fight	WON		409	334	2	64218	66	64	0
+seleucid	822	v0.1.4	time		480	309	7	127900	102	92	0
+seleucid	822	join	WON		455	334	8	184269	131	119	0
+seleucid	822	join-fight	time		480	276	7	184178	115	104	0
+carthage	822	v0.1.4	time		480	206	14	439689	112	95	0
+carthage	822	join	time		480	297	12	305701	122	109	0
+carthage	822	join-fight	WON		470	334	11	374846	106	90	0
+rome	822	v0.1.4	time		480	270	17	454722	96	77	0
+rome	822	join	time		480	290	13	251257	113	97	0
+rome	822	join-fight	time		480	318	14	283565	106	92	0
+greece	822	v0.1.4	time		480	242	10	131456	125	115	0
+greece	822	join	time		480	293	9	152758	121	112	0
+greece	822	join-fight	time		480	286	12	163431	134	122	0
+macedonia	822	v0.1.4	lost	unpopular	310	20	8	183378	34	24	0
+macedonia	822	join	lost	unpopular	413	11	4	110596	26	18	0
+macedonia	822	join-fight	lost	unpaid	411	10	5	98549	24	17	0
+media	822	v0.1.4	time		480	168	8	195283	69	60	0
+media	822	join	time		480	211	9	205133	69	58	0
+media	822	join-fight	time		480	194	10	229541	98	86	0
+armenia	822	v0.1.4	lost	unpaid	21	7	0	0	0	0	0
+armenia	822	join	lost	unpaid	21	6	0	0	0	0	0
+armenia	822	join-fight	lost	unpaid	21	6	0	0	0	0	0
+bithynia	822	v0.1.4	lost	unpaid	41	10	1	23500	2	1	0
+bithynia	822	join	lost	unpaid	52	10	1	21872	4	3	0
+bithynia	822	join-fight	lost	unpaid	52	10	1	21872	4	3	0
+thracia	822	v0.1.4	lost	unpaid	79	9	1	7000	2	0	0
+thracia	822	join	lost	unpaid	79	9	1	7000	2	0	0
+thracia	822	join-fight	lost	conquered	81	0	3	62405	5	0	0
+numidia	822	v0.1.4	time		480	42	7	163968	56	48	0
+numidia	822	join	time		480	37	7	131966	82	75	0
+numidia	822	join-fight	time		480	62	5	94190	74	67	0
+ptolemaic	823	v0.1.4	WON		426	334	4	211882	80	73	0
+ptolemaic	823	join	WON		448	334	10	330854	81	69	0
+ptolemaic	823	join-fight	lost	unpopular	264	154	3	108268	39	32	0
+seleucid	823	v0.1.4	WON		306	334	8	226803	78	71	0
+seleucid	823	join	WON		409	334	5	191923	67	62	0
+seleucid	823	join-fight	WON		471	334	6	156347	98	90	0
+carthage	823	v0.1.4	WON		380	334	5	145386	83	77	0
+carthage	823	join	WON		404	334	5	111809	80	74	0
+carthage	823	join-fight	WON		428	334	5	140695	93	85	0
+rome	823	v0.1.4	time		480	314	6	140061	84	77	0
+rome	823	join	time		480	221	8	167747	72	63	0
+rome	823	join-fight	time		480	269	6	158251	86	76	0
+greece	823	v0.1.4	time		480	295	12	226484	124	108	0
+greece	823	join	time		480	270	3	75334	135	129	0
+greece	823	join-fight	time		480	311	3	73623	118	113	0
+macedonia	823	v0.1.4	time		480	194	11	235280	102	83	0
+macedonia	823	join	time		480	253	20	368395	109	87	0
+macedonia	823	join-fight	time		480	231	16	411432	100	81	0
+media	823	v0.1.4	time		480	170	12	263312	92	76	0
+media	823	join	lost	unpopular	267	36	6	199628	26	18	0
+media	823	join-fight	time		480	161	10	263921	66	55	0
+armenia	823	v0.1.4	lost	unpaid	102	21	0	0	6	6	0
+armenia	823	join	time		480	148	11	335988	88	74	0
+armenia	823	join-fight	lost	unpaid	60	10	2	49046	3	0	0
+bithynia	823	v0.1.4	lost	unpaid	132	31	4	102441	10	6	0
+bithynia	823	join	lost	unpaid	340	10	11	313804	39	28	0
+bithynia	823	join-fight	lost	unpopular	246	45	8	226191	48	37	0
+thracia	823	v0.1.4	time		480	241	14	255136	108	94	0
+thracia	823	join	time		480	211	5	150371	106	99	0
+thracia	823	join-fight	time		480	225	7	228942	111	99	0
+numidia	823	v0.1.4	lost	unpaid	36	9	0	0	0	0	0
+numidia	823	join	lost	unpaid	36	9	0	0	0	0	0
+numidia	823	join-fight	lost	unpaid	36	9	0	0	0	0	0
+ptolemaic	824	v0.1.4	time		480	320	15	478381	109	91	0
+ptolemaic	824	join	WON		439	334	13	366040	85	69	0
+ptolemaic	824	join-fight	WON		448	334	11	354166	87	72	0
+seleucid	824	v0.1.4	WON		390	334	8	192130	88	79	0
+seleucid	824	join	time		480	326	6	150199	94	86	0
+seleucid	824	join-fight	WON		405	334	9	167462	90	77	0
+carthage	824	v0.1.4	WON		324	334	9	255762	75	66	0
+carthage	824	join	WON		450	334	6	145349	86	81	0
+carthage	824	join-fight	WON		411	334	11	502932	91	79	0
+rome	824	v0.1.4	time		480	311	8	116132	90	81	0
+rome	824	join	lost	unpopular	420	206	4	95142	73	67	0
+rome	824	join-fight	time		480	272	8	202963	93	82	0
+greece	824	v0.1.4	time		480	250	17	366402	99	78	0
+greece	824	join	time		480	318	5	99627	112	103	0
+greece	824	join-fight	time		480	250	6	118121	87	79	0
+macedonia	824	v0.1.4	time		480	148	3	41683	74	66	0
+macedonia	824	join	lost	unpaid	286	20	5	84723	44	35	0
+macedonia	824	join-fight	lost	unpopular	284	23	6	93582	35	28	0
+media	824	v0.1.4	lost	unpopular	264	47	6	225292	45	36	0
+media	824	join	time		480	190	6	156249	81	74	0
+media	824	join-fight	time		480	185	8	211962	74	64	0
+armenia	824	v0.1.4	time		480	190	7	203751	76	68	0
+armenia	824	join	time		480	201	6	144343	81	73	0
+armenia	824	join-fight	lost	unpaid	234	21	4	83623	18	10	0
+bithynia	824	v0.1.4	lost	unpaid	64	14	2	46765	7	5	0
+bithynia	824	join	lost	unpaid	45	14	0	0	4	4	0
+bithynia	824	join-fight	lost	unpaid	45	14	0	0	4	4	0
+thracia	824	v0.1.4	time		480	172	10	231499	96	85	0
+thracia	824	join	time		480	295	8	217049	127	119	0
+thracia	824	join-fight	time		480	240	7	211554	114	103	0
+numidia	824	v0.1.4	time		480	55	4	108235	88	79	0
+numidia	824	join	time		480	37	8	185461	73	63	0
+numidia	824	join-fight	time		480	149	5	160456	89	83	0
+ptolemaic	825	v0.1.4	WON		328	334	3	74254	61	56	0
+ptolemaic	825	join	WON		355	334	5	154801	71	64	0
+ptolemaic	825	join-fight	WON		426	334	7	306471	84	74	0
+seleucid	825	v0.1.4	time		480	286	3	55656	94	88	0
+seleucid	825	join	time		480	294	6	210925	85	79	0
+seleucid	825	join-fight	time		480	327	10	402832	100	88	0
+carthage	825	v0.1.4	WON		346	334	3	115144	70	65	0
+carthage	825	join	WON		361	334	4	84736	69	64	0
+carthage	825	join-fight	time		480	233	14	370195	98	83	0
+rome	825	v0.1.4	time		480	295	9	259107	130	117	0
+rome	825	join	time		480	298	8	126285	131	120	0
+rome	825	join-fight	time		480	250	10	206106	149	132	0
+greece	825	v0.1.4	lost	unpopular	101	58	3	118486	9	6	0
+greece	825	join	time		480	238	12	357279	101	84	0
+greece	825	join-fight	time		480	188	13	286332	111	95	0
+macedonia	825	v0.1.4	time		480	248	10	220571	76	65	0
+macedonia	825	join	lost	unpopular	259	111	2	28198	30	26	0
+macedonia	825	join-fight	time		480	229	7	183673	91	82	0
+media	825	v0.1.4	time		480	173	3	73517	68	62	0
+media	825	join	time		480	215	6	103892	91	83	0
+media	825	join-fight	time		480	185	3	43845	87	81	0
+armenia	825	v0.1.4	lost	unpaid	72	16	1	10500	3	2	0
+armenia	825	join	lost	unpaid	38	8	0	0	1	1	0
+armenia	825	join-fight	lost	unpaid	38	8	0	0	1	1	0
+bithynia	825	v0.1.4	time		480	23	9	223145	70	60	0
+bithynia	825	join	lost	unpopular	222	73	4	82327	29	24	0
+bithynia	825	join-fight	lost	unpopular	222	73	4	82327	29	24	0
+thracia	825	v0.1.4	time		480	232	8	210686	81	71	0
+thracia	825	join	time		480	163	5	59175	91	83	0
+thracia	825	join-fight	time		480	163	5	59175	91	83	0
+numidia	825	v0.1.4	time		480	15	9	275724	38	28	0
+numidia	825	join	lost	unpaid	242	12	3	70916	13	9	0
+numidia	825	join-fight	time		480	42	7	222942	76	68	0
+ptolemaic	826	v0.1.4	WON		425	334	3	106190	77	70	0
+ptolemaic	826	join	WON		428	334	5	122202	79	68	0
+ptolemaic	826	join-fight	time		480	296	5	138604	82	69	0
+seleucid	826	v0.1.4	WON		467	334	7	259345	91	83	0
+seleucid	826	join	time		480	324	6	274156	94	87	0
+seleucid	826	join-fight	time		480	285	10	339965	109	95	0
+carthage	826	v0.1.4	time		480	328	7	249454	106	97	0
+carthage	826	join	time		480	321	8	200273	117	107	0
+carthage	826	join-fight	WON		469	334	8	306137	117	108	0
+rome	826	v0.1.4	time		480	225	7	185182	112	101	0
+rome	826	join	lost	unpopular	346	195	5	142135	59	52	0
+rome	826	join-fight	time		480	311	5	108274	106	98	0
+greece	826	v0.1.4	time		480	234	7	199220	95	86	0
+greece	826	join	time		480	284	10	325090	91	80	0
+greece	826	join-fight	time		480	280	10	191623	96	84	0
+macedonia	826	v0.1.4	lost	unpaid	62	15	0	0	3	1	0
+macedonia	826	join	lost	unpaid	62	15	0	0	3	1	0
+macedonia	826	join-fight	lost	unpaid	42	12	0	0	2	1	0
+media	826	v0.1.4	time		480	181	8	201596	68	57	0
+media	826	join	time		480	199	5	94126	74	63	0
+media	826	join-fight	time		480	295	8	233439	87	74	0
+armenia	826	v0.1.4	lost	unpaid	25	9	0	0	0	0	0
+armenia	826	join	lost	unpaid	25	9	0	0	0	0	0
+armenia	826	join-fight	lost	unpaid	25	9	0	0	0	0	0
+bithynia	826	v0.1.4	lost	unpaid	67	16	2	34795	6	4	0
+bithynia	826	join	lost	unpaid	64	17	1	12795	6	4	0
+bithynia	826	join-fight	lost	unpaid	64	17	1	12795	6	4	0
+thracia	826	v0.1.4	lost	unpopular	269	41	4	108856	14	8	0
+thracia	826	join	lost	unpopular	330	14	7	202333	22	12	0
+thracia	826	join-fight	time		480	111	9	207876	94	83	0
+numidia	826	v0.1.4	lost	conquered	175	0	3	84621	10	5	0
+numidia	826	join	lost	unpaid	114	6	1	47385	3	2	0
+numidia	826	join-fight	lost	unpaid	114	6	1	47385	3	2	0
+ptolemaic	827	v0.1.4	WON		436	334	6	173295	76	68	0
+ptolemaic	827	join	WON		397	334	5	217922	93	86	0
+ptolemaic	827	join-fight	WON		392	334	7	267532	90	80	0
+seleucid	827	v0.1.4	WON		475	334	8	228311	85	76	0
+seleucid	827	join	WON		416	334	3	58923	78	72	0
+seleucid	827	join-fight	WON		373	334	4	64687	81	75	0
+carthage	827	v0.1.4	time		480	212	11	322218	109	93	0
+carthage	827	join	WON		463	334	6	193774	97	90	0
+carthage	827	join-fight	lost	unpopular	166	143	2	15417	37	33	0
+rome	827	v0.1.4	time		480	317	7	162621	99	91	0
+rome	827	join	time		480	251	7	166333	96	88	0
+rome	827	join-fight	time		480	275	9	158776	108	97	0
+greece	827	v0.1.4	time		480	297	13	346170	88	76	0
+greece	827	join	time		480	239	10	182384	117	103	0
+greece	827	join-fight	time		480	247	8	173270	116	106	0
+macedonia	827	v0.1.4	time		480	290	6	191451	108	98	0
+macedonia	827	join	time		480	283	7	157202	100	91	0
+macedonia	827	join-fight	time		480	270	11	213533	103	88	0
+media	827	v0.1.4	lost	unpopular	195	57	4	58881	46	39	0
+media	827	join	time		480	171	3	96673	67	60	0
+media	827	join-fight	time		480	167	5	94041	80	73	0
+armenia	827	v0.1.4	lost	unpaid	72	10	1	13038	2	1	0
+armenia	827	join	lost	unpaid	72	10	1	13038	2	1	0
+armenia	827	join-fight	lost	unpaid	72	10	1	13038	2	1	0
+bithynia	827	v0.1.4	lost	unpaid	60	16	0	0	7	7	0
+bithynia	827	join	lost	unpaid	53	15	0	0	7	7	0
+bithynia	827	join-fight	lost	unpaid	60	16	0	0	9	9	0
+thracia	827	v0.1.4	time		480	264	6	90275	109	97	0
+thracia	827	join	time		480	215	9	246904	72	63	0
+thracia	827	join-fight	time		480	288	6	103589	96	88	0
+numidia	827	v0.1.4	time		480	68	7	148674	103	94	0
+numidia	827	join	lost	unpaid	61	14	3	102314	5	2	0
+numidia	827	join-fight	time		480	26	6	140598	77	66	0
+ptolemaic	828	v0.1.4	WON		471	334	14	465592	104	87	0
+ptolemaic	828	join	time		480	184	6	84545	44	37	0
+ptolemaic	828	join-fight	WON		435	334	5	139040	77	70	0
+seleucid	828	v0.1.4	WON		383	334	4	159304	89	82	0
+seleucid	828	join	stuck		432	315	7	203552	88	80	0
+seleucid	828	join-fight	time		480	327	1	25549	91	86	0
+carthage	828	v0.1.4	time		480	223	13	354024	98	82	0
+carthage	828	join	WON		419	334	8	143330	93	84	0
+carthage	828	join-fight	time		480	327	10	285639	95	83	0
+rome	828	v0.1.4	time		480	251	8	209193	97	86	0
+rome	828	join	time		480	243	10	220699	96	84	0
+rome	828	join-fight	time		480	167	5	122661	93	84	0
+greece	828	v0.1.4	time		480	257	14	504569	105	86	0
+greece	828	join	lost	unpopular	392	164	7	246941	81	74	0
+greece	828	join-fight	time		480	228	9	251606	91	80	0
+macedonia	828	v0.1.4	time		480	251	7	175947	110	100	0
+macedonia	828	join	time		480	229	7	141475	119	111	0
+macedonia	828	join-fight	time		480	273	10	190822	126	114	0
+media	828	v0.1.4	lost	unpopular	170	90	0	0	14	14	0
+media	828	join	lost	unpopular	342	114	13	337810	35	22	0
+media	828	join-fight	time		480	299	14	308104	73	57	0
+armenia	828	v0.1.4	lost	unpopular	253	13	8	213515	8	0	0
+armenia	828	join	lost	unpaid	209	18	4	133769	26	21	0
+armenia	828	join-fight	time		480	188	9	183408	74	63	0
+bithynia	828	v0.1.4	time		480	154	8	232513	75	65	0
+bithynia	828	join	time		480	246	5	90077	92	85	0
+bithynia	828	join-fight	time		480	195	6	62110	98	87	0
+thracia	828	v0.1.4	time		480	261	9	200340	102	92	0
+thracia	828	join	time		480	229	14	357684	83	69	0
+thracia	828	join-fight	lost	unpopular	454	215	12	320606	74	60	0
+numidia	828	v0.1.4	lost	unpaid	60	9	0	0	3	3	0
+numidia	828	join	lost	unpaid	67	8	1	45289	3	2	0
+numidia	828	join-fight	lost	unpopular	189	6	3	74752	5	2	0
+ptolemaic	829	v0.1.4	lost	unpopular	415	226	4	125635	81	74	0
+ptolemaic	829	join	WON		435	334	14	585312	84	66	0
+ptolemaic	829	join-fight	time		480	327	4	162377	71	65	0
+seleucid	829	v0.1.4	time		480	316	7	282799	88	81	0
+seleucid	829	join	WON		375	334	7	199428	76	69	0
+seleucid	829	join-fight	WON		357	334	6	188704	73	66	0
+carthage	829	v0.1.4	time		480	259	17	363280	125	103	0
+carthage	829	join	WON		467	334	15	358421	122	105	0
+carthage	829	join-fight	time		480	217	18	449970	110	87	0
+rome	829	v0.1.4	lost	unpopular	425	136	11	212360	66	52	0
+rome	829	join	time		480	276	15	353836	111	94	0
+rome	829	join-fight	time		480	231	14	317605	112	93	0
+greece	829	v0.1.4	time		480	281	9	207375	100	90	0
+greece	829	join	time		480	291	8	180233	100	92	0
+greece	829	join-fight	time		480	280	6	139981	101	92	0
+macedonia	829	v0.1.4	time		480	247	7	187449	109	102	0
+macedonia	829	join	time		480	287	12	199767	129	115	0
+macedonia	829	join-fight	lost	unpopular	398	205	8	155906	97	86	0
+media	829	v0.1.4	time		480	239	13	347762	92	77	0
+media	829	join	time		480	296	3	35066	79	75	0
+media	829	join-fight	time		480	184	5	223639	80	75	0
+armenia	829	v0.1.4	time		480	164	5	132937	87	79	0
+armenia	829	join	time		480	84	6	190182	62	55	0
+armenia	829	join-fight	time		480	148	10	222863	86	75	0
+bithynia	829	v0.1.4	lost	unpaid	43	15	1	22467	4	3	0
+bithynia	829	join	lost	unpopular	276	24	4	100658	31	25	0
+bithynia	829	join-fight	lost	unpopular	276	24	4	100658	31	25	0
+thracia	829	v0.1.4	time		480	280	5	68791	94	86	0
+thracia	829	join	lost	unpopular	213	67	4	178224	23	19	0
+thracia	829	join-fight	time		480	290	10	207822	102	89	0
+numidia	829	v0.1.4	lost	unpaid	70	13	1	37733	3	2	0
+numidia	829	join	lost	unpaid	95	16	1	37671	6	5	0
+numidia	829	join-fight	time		480	86	5	147583	79	74	0
+ptolemaic	830	v0.1.4	WON		429	334	6	162232	87	81	0
+ptolemaic	830	join	WON		441	334	3	132367	76	73	0
+ptolemaic	830	join-fight	WON		478	334	5	142037	104	96	0
+seleucid	830	v0.1.4	WON		400	334	6	172432	88	80	0
+seleucid	830	join	WON		444	334	6	175145	96	90	0
+seleucid	830	join-fight	WON		339	334	5	135894	83	77	0
+carthage	830	v0.1.4	time		480	275	15	487016	107	92	0
+carthage	830	join	time		480	179	14	361929	80	64	0
+carthage	830	join-fight	time		480	323	9	299884	111	102	0
+rome	830	v0.1.4	time		480	194	10	288653	65	52	0
+rome	830	join	time		480	320	9	173638	146	135	0
+rome	830	join-fight	time		480	320	9	173638	146	135	0
+greece	830	v0.1.4	time		480	220	8	181308	109	96	0
+greece	830	join	time		480	236	9	126804	138	126	0
+greece	830	join-fight	time		480	294	9	167362	142	131	0
+macedonia	830	v0.1.4	time		480	250	13	296067	124	108	0
+macedonia	830	join	time		480	294	6	136395	81	76	0
+macedonia	830	join-fight	time		480	287	8	250777	110	100	0
+media	830	v0.1.4	time		480	185	9	211794	64	54	0
+media	830	join	lost	unpopular	245	107	10	274526	34	22	0
+media	830	join-fight	lost	unpaid	62	23	0	0	7	6	0
+armenia	830	v0.1.4	time		480	185	6	148128	84	78	0
+armenia	830	join	lost	conquered	216	0	3	72811	13	9	0
+armenia	830	join-fight	lost	unpopular	105	8	2	28947	5	1	0
+bithynia	830	v0.1.4	time		480	159	6	196336	87	80	0
+bithynia	830	join	lost	unpaid	203	14	2	56244	41	39	0
+bithynia	830	join-fight	time		480	159	13	296918	83	69	0
+thracia	830	v0.1.4	lost	unpaid	38	10	2	125210	3	1	0
+thracia	830	join	lost	unpaid	38	10	2	125210	3	1	0
+thracia	830	join-fight	lost	unpaid	45	7	3	135912	5	2	0
+numidia	830	v0.1.4	time		480	36	8	216455	68	57	0
+numidia	830	join	time		480	162	7	164345	63	56	0
+numidia	830	join-fight	time		480	34	4	108709	77	73	0
+ptolemaic	831	v0.1.4	WON		473	334	4	187940	87	78	0
+ptolemaic	831	join	time		480	322	6	251580	85	75	0
+ptolemaic	831	join-fight	WON		453	334	5	174287	99	89	0
+seleucid	831	v0.1.4	time		480	257	10	226609	93	80	0
+seleucid	831	join	WON		428	334	7	297485	81	72	0
+seleucid	831	join-fight	time		480	315	12	411909	100	86	0
+carthage	831	v0.1.4	WON		428	334	10	228291	98	85	0
+carthage	831	join	WON		449	334	15	350495	89	73	0
+carthage	831	join-fight	time		480	308	14	413793	103	88	0
+rome	831	v0.1.4	time		480	251	13	336343	102	81	0
+rome	831	join	time		480	308	3	47846	122	117	0
+rome	831	join-fight	time		480	266	4	51487	96	91	0
+greece	831	v0.1.4	time		480	276	9	201643	108	95	0
+greece	831	join	time		480	243	14	271489	132	115	0
+greece	831	join-fight	time		480	235	10	199455	145	130	0
+macedonia	831	v0.1.4	lost	unpaid	36	15	0	0	1	1	0
+macedonia	831	join	lost	unpaid	36	15	0	0	1	1	0
+macedonia	831	join-fight	lost	unpaid	36	15	0	0	1	1	0
+media	831	v0.1.4	time		480	186	8	216422	69	60	0
+media	831	join	time		480	217	6	237262	64	54	0
+media	831	join-fight	time		480	218	4	131129	74	67	0
+armenia	831	v0.1.4	lost	unpaid	41	11	0	0	0	0	0
+armenia	831	join	lost	unpaid	37	10	0	0	0	0	0
+armenia	831	join-fight	lost	unpaid	37	10	0	0	0	0	0
+bithynia	831	v0.1.4	lost	unpaid	15	7	0	0	1	1	0
+bithynia	831	join	lost	unpaid	15	7	0	0	1	1	0
+bithynia	831	join-fight	lost	unpaid	15	7	0	0	1	1	0
+thracia	831	v0.1.4	lost	unpopular	337	14	11	276697	24	10	0
+thracia	831	join	lost	conquered	186	0	8	242942	13	5	0
+thracia	831	join-fight	lost	conquered	186	0	8	242942	13	5	0
+numidia	831	v0.1.4	time		480	31	5	136643	29	23	0
+numidia	831	join	time		480	23	1	24861	28	27	0
+numidia	831	join-fight	lost	conquered	307	0	3	71218	10	7	0
+ptolemaic	832	v0.1.4	WON		364	334	1	21395	61	56	0
+ptolemaic	832	join	WON		453	334	2	56757	60	54	0
+ptolemaic	832	join-fight	time		480	312	6	165010	79	68	0
+seleucid	832	v0.1.4	WON		403	334	7	104460	97	86	0
+seleucid	832	join	WON		459	334	10	314086	111	98	0
+seleucid	832	join-fight	WON		353	334	5	116697	87	82	0
+carthage	832	v0.1.4	time		480	196	14	424465	105	90	0
+carthage	832	join	time		480	215	8	267843	82	73	0
+carthage	832	join-fight	time		480	239	17	444010	112	91	0
+rome	832	v0.1.4	time		480	176	9	144225	127	111	0
+rome	832	join	lost	unpopular	310	152	3	99323	54	49	0
+rome	832	join-fight	time		480	277	3	58358	121	114	0
+greece	832	v0.1.4	time		480	276	4	75340	106	101	0
+greece	832	join	time		480	320	5	94041	102	97	0
+greece	832	join-fight	time		480	287	8	200545	88	79	0
+macedonia	832	v0.1.4	time		480	164	11	196195	116	98	0
+macedonia	832	join	time		480	178	4	105251	107	101	0
+macedonia	832	join-fight	lost	unpopular	426	123	10	205241	84	70	0
+media	832	v0.1.4	time		480	173	4	87276	77	71	0
+media	832	join	time		480	163	9	354737	87	76	0
+media	832	join-fight	time		480	209	6	196153	92	84	0
+armenia	832	v0.1.4	lost	unpaid	28	8	0	0	3	3	0
+armenia	832	join	lost	unpaid	28	8	0	0	3	3	0
+armenia	832	join-fight	lost	unpaid	28	8	0	0	3	3	0
+bithynia	832	v0.1.4	lost	unpaid	21	8	0	0	3	3	0
+bithynia	832	join	lost	conquered	64	0	2	40572	6	4	0
+bithynia	832	join-fight	lost	conquered	64	0	2	40572	6	4	0
+thracia	832	v0.1.4	lost	unpopular	279	27	8	266427	14	6	0
+thracia	832	join	lost	conquered	133	0	6	200928	10	3	0
+thracia	832	join-fight	lost	unpaid	384	30	3	106436	24	20	0
+numidia	832	v0.1.4	lost	conquered	120	0	3	109167	6	3	0
+numidia	832	join	time		480	73	7	201010	77	70	0
+numidia	832	join-fight	time		480	45	6	113608	73	64	0
+ptolemaic	833	v0.1.4	WON		388	334	5	160194	78	69	0
+ptolemaic	833	join	time		480	325	4	101039	71	64	0
+ptolemaic	833	join-fight	time		480	325	4	101039	71	64	0
+seleucid	833	v0.1.4	WON		374	334	2	39709	76	72	0
+seleucid	833	join	WON		405	334	4	148272	97	91	0
+seleucid	833	join-fight	WON		449	334	6	155546	90	81	0
+carthage	833	v0.1.4	WON		322	334	4	71095	80	75	0
+carthage	833	join	time		480	276	17	542278	116	95	0
+carthage	833	join-fight	time		480	285	6	186821	109	100	0
+rome	833	v0.1.4	time		480	291	3	54875	64	59	0
+rome	833	join	lost	unpopular	404	220	3	81084	75	67	0
+rome	833	join-fight	time		480	311	8	154533	94	85	0
+greece	833	v0.1.4	time		480	310	9	228493	108	98	0
+greece	833	join	time		480	207	9	234951	108	98	0
+greece	833	join-fight	time		480	311	5	143122	122	114	0
+macedonia	833	v0.1.4	time		480	212	10	187235	105	90	0
+macedonia	833	join	time		480	243	9	163791	123	110	0
+macedonia	833	join-fight	time		480	242	7	113229	101	86	0
+media	833	v0.1.4	time		480	171	10	246731	81	70	0
+media	833	join	time		480	189	3	61686	91	86	0
+media	833	join-fight	time		480	205	7	196388	81	69	0
+armenia	833	v0.1.4	lost	unpaid	26	7	0	0	0	0	0
+armenia	833	join	time		480	134	7	177127	84	74	0
+armenia	833	join-fight	time		480	80	6	142369	73	63	0
+bithynia	833	v0.1.4	time		480	50	5	112933	80	69	0
+bithynia	833	join	lost	unpaid	58	9	1	32891	3	2	0
+bithynia	833	join-fight	lost	unpaid	58	9	1	32891	3	2	0
+thracia	833	v0.1.4	time		480	39	5	114202	39	33	0
+thracia	833	join	lost	unpaid	148	13	2	56708	16	13	0
+thracia	833	join-fight	time		480	128	9	164476	94	84	0
+numidia	833	v0.1.4	time		480	21	3	117575	75	66	0
+numidia	833	join	lost	unpaid	112	13	2	95727	9	6	0
+numidia	833	join-fight	lost	unpopular	123	7	1	66677	6	4	0
+ptolemaic	834	v0.1.4	WON		349	334	4	146325	82	76	0
+ptolemaic	834	join	WON		335	334	3	67896	71	66	0
+ptolemaic	834	join-fight	WON		358	334	2	47689	72	67	0
+seleucid	834	v0.1.4	WON		371	334	4	108498	78	74	0
+seleucid	834	join	WON		388	334	2	65221	79	73	0
+seleucid	834	join-fight	WON		425	334	9	258849	94	80	0
+carthage	834	v0.1.4	WON		414	334	7	200061	89	79	0
+carthage	834	join	time		480	314	15	608816	102	86	0
+carthage	834	join-fight	time		480	303	16	498345	119	99	0
+rome	834	v0.1.4	time		480	232	12	339177	117	102	0
+rome	834	join	time		480	248	7	308333	97	91	0
+rome	834	join-fight	time		480	234	7	128702	81	67	0
+greece	834	v0.1.4	time		480	247	10	226964	125	115	0
+greece	834	join	time		480	231	11	239097	126	111	0
+greece	834	join-fight	time		480	232	7	204200	115	107	0
+macedonia	834	v0.1.4	lost	unpaid	28	14	0	0	4	4	0
+macedonia	834	join	lost	unpaid	43	7	2	47154	5	3	0
+macedonia	834	join-fight	lost	unpaid	43	7	2	47154	5	3	0
+media	834	v0.1.4	time		480	166	8	285819	76	68	0
+media	834	join	time		480	206	3	69062	79	76	0
+media	834	join-fight	time		480	271	6	161428	94	89	0
+armenia	834	v0.1.4	lost	unpaid	116	14	3	83461	11	8	0
+armenia	834	join	time		480	91	9	169924	107	94	0
+armenia	834	join-fight	time		480	142	4	107699	62	56	0
+bithynia	834	v0.1.4	time		480	123	9	201993	87	74	0
+bithynia	834	join	time		480	45	6	242245	48	40	0
+bithynia	834	join-fight	lost	unpaid	107	18	1	19000	6	3	0
+thracia	834	v0.1.4	time		480	108	10	416307	45	33	0
+thracia	834	join	time		480	128	6	198871	49	43	0
+thracia	834	join-fight	lost	unpaid	190	15	5	144118	10	4	0
+numidia	834	v0.1.4	lost	conquered	119	0	0	0	2	0	0
+numidia	834	join	lost	unpaid	38	9	0	0	1	0	0
+numidia	834	join-fight	lost	unpaid	38	9	0	0	1	0	0
+ptolemaic	835	v0.1.4	time		480	327	6	227934	64	56	0
+ptolemaic	835	join	WON		448	334	3	88067	80	76	0
+ptolemaic	835	join-fight	WON		368	334	2	59201	80	77	0
+seleucid	835	v0.1.4	WON		391	334	5	125316	90	83	0
+seleucid	835	join	WON		449	334	12	425722	107	93	0
+seleucid	835	join-fight	WON		473	334	10	357801	105	93	0
+carthage	835	v0.1.4	time		480	306	19	449316	120	98	0
+carthage	835	join	WON		434	334	10	289950	104	92	0
+carthage	835	join-fight	time		480	236	18	386933	112	93	0
+rome	835	v0.1.4	time		480	139	9	227869	68	56	0
+rome	835	join	time		480	141	12	244941	87	72	0
+rome	835	join-fight	time		480	141	12	244941	87	72	0
+greece	835	v0.1.4	time		480	238	7	233205	101	92	0
+greece	835	join	time		480	225	9	151450	95	84	0
+greece	835	join-fight	time		480	283	4	71606	103	95	0
+macedonia	835	v0.1.4	time		480	210	11	215115	103	92	0
+macedonia	835	join	time		480	252	4	51128	111	105	0
+macedonia	835	join-fight	time		480	270	8	133282	113	105	0
+media	835	v0.1.4	time		480	167	7	135251	88	75	0
+media	835	join	time		480	180	10	139331	85	75	0
+media	835	join-fight	time		480	327	2	39059	61	57	0
+armenia	835	v0.1.4	lost	unpaid	48	10	0	0	2	2	0
+armenia	835	join	lost	unpaid	48	10	0	0	2	2	0
+armenia	835	join-fight	lost	unpaid	153	12	3	54712	15	11	0
+bithynia	835	v0.1.4	lost	unpaid	19	8	0	0	1	1	0
+bithynia	835	join	lost	unpaid	19	8	0	0	1	1	0
+bithynia	835	join-fight	lost	unpaid	19	8	0	0	1	1	0
+thracia	835	v0.1.4	lost	unpopular	177	11	4	170996	5	1	0
+thracia	835	join	lost	unpopular	479	18	9	239562	17	6	0
+thracia	835	join-fight	lost	unpopular	148	10	3	128518	4	0	0
+numidia	835	v0.1.4	time		480	163	5	134773	70	64	0
+numidia	835	join	lost	unpopular	158	8	1	33699	7	5	0
+numidia	835	join-fight	lost	unpopular	158	8	1	33699	7	5	0
+ptolemaic	836	v0.1.4	WON		452	334	10	302642	90	77	0
+ptolemaic	836	join	time		480	269	9	170259	59	49	0
+ptolemaic	836	join-fight	lost	unpopular	306	168	8	157032	34	27	0
+seleucid	836	v0.1.4	time		480	317	4	129041	71	66	0
+seleucid	836	join	WON		450	334	4	78901	97	90	0
+seleucid	836	join-fight	WON		438	334	9	284509	82	71	0
+carthage	836	v0.1.4	time		480	328	13	386622	107	91	0
+carthage	836	join	time		480	273	13	394207	132	113	0
+carthage	836	join-fight	time		480	247	10	369995	98	83	0
+rome	836	v0.1.4	time		480	313	6	80556	113	105	0
+rome	836	join	time		480	292	6	125221	112	103	0
+rome	836	join-fight	time		480	221	9	194050	123	111	0
+greece	836	v0.1.4	time		480	254	5	92954	102	94	0
+greece	836	join	time		480	250	7	146599	127	115	0
+greece	836	join-fight	lost	unpopular	379	126	9	192435	96	84	0
+macedonia	836	v0.1.4	time		480	153	9	167947	108	96	0
+macedonia	836	join	time		480	240	9	239784	92	80	0
+macedonia	836	join-fight	time		480	244	8	207958	95	85	0
+media	836	v0.1.4	lost	unpaid	104	24	2	30004	7	5	0
+media	836	join	time		480	263	3	94353	82	78	0
+media	836	join-fight	time		480	242	3	94353	77	73	0
+armenia	836	v0.1.4	lost	unpaid	62	19	1	29038	4	1	0
+armenia	836	join	lost	unpaid	62	19	1	29038	4	1	0
+armenia	836	join-fight	lost	unpaid	62	19	1	29038	4	1	0
+bithynia	836	v0.1.4	lost	unpaid	162	25	1	17182	28	27	0
+bithynia	836	join	lost	unpopular	223	17	5	176074	41	35	0
+bithynia	836	join-fight	time		480	144	6	141227	95	87	0
+thracia	836	v0.1.4	time		480	42	8	141529	35	23	0
+thracia	836	join	lost	conquered	209	0	4	64925	6	2	0
+thracia	836	join-fight	lost	unpaid	437	8	8	128475	35	25	0
+numidia	836	v0.1.4	time		480	27	4	83992	64	59	0
+numidia	836	join	time		480	177	5	61779	65	59	0
+numidia	836	join-fight	time		480	29	5	91574	45	36	0
+ptolemaic	837	v0.1.4	time		480	327	5	241398	83	73	0
+ptolemaic	837	join	time		480	301	6	140093	91	81	0
+ptolemaic	837	join-fight	WON		474	334	5	95033	90	81	0
+seleucid	837	v0.1.4	WON		449	334	11	394422	92	80	0
+seleucid	837	join	WON		412	334	5	260586	88	83	0
+seleucid	837	join-fight	WON		365	334	5	271767	84	78	0
+carthage	837	v0.1.4	time		480	271	17	431398	103	85	0
+carthage	837	join	time		480	237	12	311772	103	90	0
+carthage	837	join-fight	time		480	245	14	341095	114	99	0
+rome	837	v0.1.4	time		480	276	9	171324	114	105	0
+rome	837	join	time		480	298	12	232811	115	102	0
+rome	837	join-fight	time		480	240	10	216027	106	93	0
+greece	837	v0.1.4	time		480	143	8	229521	54	42	0
+greece	837	join	time		480	223	9	317530	71	56	0
+greece	837	join-fight	time		480	234	9	274401	68	53	0
+macedonia	837	v0.1.4	time		480	242	7	118367	112	99	0
+macedonia	837	join	time		480	230	8	181601	90	82	0
+macedonia	837	join-fight	time		480	268	7	101383	108	100	0
+media	837	v0.1.4	time		480	66	7	71348	117	104	0
+media	837	join	lost	unpopular	340	110	10	216639	53	40	0
+media	837	join-fight	time		480	246	9	161913	93	82	0
+armenia	837	v0.1.4	lost	unpaid	60	6	1	25280	4	3	0
+armenia	837	join	lost	unpaid	60	6	1	25280	4	3	0
+armenia	837	join-fight	lost	unpaid	60	6	1	25280	4	3	0
+bithynia	837	v0.1.4	time		480	85	10	206449	82	69	0
+bithynia	837	join	lost	unpaid	211	13	1	13000	18	16	0
+bithynia	837	join-fight	lost	unpaid	90	24	2	12286	10	8	0
+thracia	837	v0.1.4	time		480	151	10	213184	88	66	0
+thracia	837	join	lost	unpopular	72	23	3	59100	8	4	0
+thracia	837	join-fight	time		480	263	8	221006	86	76	0
+numidia	837	v0.1.4	lost	unpaid	53	11	0	0	1	1	0
+numidia	837	join	lost	unpaid	53	11	0	0	1	1	0
+numidia	837	join-fight	lost	unpaid	53	11	0	0	1	1	0
+ptolemaic	838	v0.1.4	WON		410	334	6	173000	68	61	0
+ptolemaic	838	join	time		480	307	5	103773	78	71	0
+ptolemaic	838	join-fight	time		480	327	4	126943	77	70	0
+seleucid	838	v0.1.4	lost	unpopular	446	262	6	102507	95	89	0
+seleucid	838	join	time		480	327	8	295048	93	82	0
+seleucid	838	join-fight	WON		418	334	6	243911	99	91	0
+carthage	838	v0.1.4	time		480	325	13	318564	101	84	0
+carthage	838	join	WON		448	334	10	223722	120	108	0
+carthage	838	join-fight	time		480	317	12	282612	122	107	0
+rome	838	v0.1.4	time		480	272	8	149967	106	95	0
+rome	838	join	time		480	312	7	151264	103	95	0
+rome	838	join-fight	time		480	320	8	188699	109	98	0
+greece	838	v0.1.4	time		480	280	9	231454	122	110	0
+greece	838	join	time		480	243	9	231290	100	89	0
+greece	838	join-fight	time		480	180	3	58751	93	85	0
+macedonia	838	v0.1.4	time		480	282	6	173692	117	111	0
+macedonia	838	join	lost	unpopular	417	182	3	79329	81	74	0
+macedonia	838	join-fight	time		480	243	10	203869	102	86	0
+media	838	v0.1.4	lost	unpopular	128	53	2	66940	15	12	0
+media	838	join	time		480	255	3	91696	82	79	0
+media	838	join-fight	time		480	289	3	91696	87	83	0
+armenia	838	v0.1.4	time		480	203	3	81977	89	83	0
+armenia	838	join	time		480	217	7	163482	92	85	0
+armenia	838	join-fight	time		480	184	7	173404	90	82	0
+bithynia	838	v0.1.4	lost	unpaid	14	8	0	0	1	1	0
+bithynia	838	join	lost	unpaid	14	8	0	0	1	1	0
+bithynia	838	join-fight	lost	unpaid	14	8	0	0	1	1	0
+thracia	838	v0.1.4	lost	unpopular	184	13	5	150683	12	4	0
+thracia	838	join	lost	conquered	123	0	2	146068	2	0	0
+thracia	838	join-fight	lost	conquered	123	0	2	146068	2	0	0
+numidia	838	v0.1.4	time		480	30	4	75620	28	24	0
+numidia	838	join	time		480	56	3	32172	61	56	0
+numidia	838	join-fight	time		480	29	5	60348	55	47	0
+ptolemaic	839	v0.1.4	time		480	314	10	269819	81	68	0
+ptolemaic	839	join	WON		415	334	5	143890	100	93	0
+ptolemaic	839	join-fight	WON		433	334	5	152071	108	101	0
+seleucid	839	v0.1.4	time		480	297	7	272913	86	75	0
+seleucid	839	join	WON		440	334	8	250699	98	88	0
+seleucid	839	join-fight	time		480	321	7	258228	111	102	0
+carthage	839	v0.1.4	time		480	305	11	299810	102	91	0
+carthage	839	join	time		480	260	13	349931	138	123	0
+carthage	839	join-fight	time		480	285	14	369756	137	122	0
+rome	839	v0.1.4	time		480	134	8	215467	45	34	0
+rome	839	join	time		480	292	8	190151	109	99	0
+rome	839	join-fight	time		480	263	6	141168	109	103	0
+greece	839	v0.1.4	time		480	256	6	197243	108	102	0
+greece	839	join	time		480	244	9	160272	120	109	0
+greece	839	join-fight	time		480	241	14	265482	117	96	0
+macedonia	839	v0.1.4	lost	unpopular	83	16	2	88215	4	1	0
+macedonia	839	join	time		480	248	6	147068	106	98	0
+macedonia	839	join-fight	time		480	252	10	204687	101	90	0
+media	839	v0.1.4	lost	unpaid	191	14	4	113822	16	12	0
+media	839	join	lost	unpaid	178	36	7	158211	22	14	0
+media	839	join-fight	lost	unpopular	173	57	2	45410	34	31	0
+armenia	839	v0.1.4	lost	unpaid	40	6	1	33675	1	0	0
+armenia	839	join	time		480	156	8	205391	87	78	0
+armenia	839	join-fight	time		480	169	12	294600	80	66	0
+bithynia	839	v0.1.4	lost	unpaid	41	9	1	22323	8	6	0
+bithynia	839	join	lost	unpaid	41	9	1	22323	8	6	0
+bithynia	839	join-fight	lost	unpaid	41	9	1	22323	8	6	0
+thracia	839	v0.1.4	time		480	139	5	80249	92	83	0
+thracia	839	join	lost	conquered	180	0	6	149579	10	3	0
+thracia	839	join-fight	lost	unpopular	453	15	8	209719	20	8	0
+numidia	839	v0.1.4	lost	conquered	166	0	3	54388	9	6	0
+numidia	839	join	time		480	10	8	187341	91	83	0
+numidia	839	join-fight	lost	unpaid	119	8	3	61657	7	3	0
+ptolemaic	840	v0.1.4	time		480	315	4	72891	85	77	0
+ptolemaic	840	join	time		480	327	5	197877	75	68	0
+ptolemaic	840	join-fight	time		480	323	8	217868	112	99	0
+seleucid	840	v0.1.4	WON		448	334	9	285561	98	85	0
+seleucid	840	join	WON		451	334	10	380895	102	90	0
+seleucid	840	join-fight	WON		447	334	9	303546	99	89	0
+carthage	840	v0.1.4	WON		425	334	7	126073	105	98	0
+carthage	840	join	time		480	294	5	176993	90	80	0
+carthage	840	join-fight	time		480	255	11	306290	79	64	0
+rome	840	v0.1.4	time		480	308	5	110594	75	69	0
+rome	840	join	time		480	243	5	68881	103	95	0
+rome	840	join-fight	time		480	203	9	115472	122	113	0
+greece	840	v0.1.4	time		480	218	16	363045	104	86	0
+greece	840	join	lost	unpopular	368	200	7	175560	95	85	0
+greece	840	join-fight	time		480	237	8	158102	94	82	0
+macedonia	840	v0.1.4	time		480	149	4	59645	42	35	0
+macedonia	840	join	time		480	285	8	229682	123	114	0
+macedonia	840	join-fight	time		480	257	10	276796	117	106	0
+media	840	v0.1.4	time		480	192	4	160342	73	67	0
+media	840	join	time		480	287	7	160782	85	77	0
+media	840	join-fight	time		480	156	13	201677	92	76	0
+armenia	840	v0.1.4	lost	unpaid	33	8	0	0	0	0	0
+armenia	840	join	lost	unpaid	33	8	0	0	0	0	0
+armenia	840	join-fight	lost	unpaid	33	8	0	0	0	0	0
+bithynia	840	v0.1.4	lost	unpopular	116	11	4	127746	10	6	0
+bithynia	840	join	lost	unpaid	111	21	4	78559	11	7	0
+bithynia	840	join-fight	lost	unpaid	101	11	1	28072	9	7	0
+thracia	840	v0.1.4	lost	unpopular	248	30	4	98509	22	14	0
+thracia	840	join	time		480	216	12	295096	81	68	0
+thracia	840	join-fight	time		480	221	11	285055	78	65	0
+numidia	840	v0.1.4	lost	conquered	66	0	1	44502	2	1	0
+numidia	840	join	lost	conquered	106	0	3	65771	9	6	0
+numidia	840	join-fight	lost	conquered	106	0	3	65771	9	6	0
+ptolemaic	841	v0.1.4	WON		398	334	2	112106	57	54	0
+ptolemaic	841	join	WON		391	334	6	162999	87	79	0
+ptolemaic	841	join-fight	WON		391	334	6	162999	87	79	0
+seleucid	841	v0.1.4	time		480	320	7	211490	101	92	0
+seleucid	841	join	time		480	277	7	201280	98	85	0
+seleucid	841	join-fight	WON		471	334	5	84006	99	93	0
+carthage	841	v0.1.4	WON		476	334	10	304120	86	75	0
+carthage	841	join	time		480	319	5	116586	78	72	0
+carthage	841	join-fight	time		480	248	8	303739	86	76	0
+rome	841	v0.1.4	time		480	255	9	317404	82	71	0
+rome	841	join	time		480	292	8	234851	99	89	0
+rome	841	join-fight	time		480	292	8	234851	99	89	0
+greece	841	v0.1.4	time		480	286	3	106522	132	126	0
+greece	841	join	time		480	317	4	98268	101	97	0
+greece	841	join-fight	lost	unpopular	379	181	5	83880	77	71	0
+macedonia	841	v0.1.4	time		480	184	6	158438	103	96	0
+macedonia	841	join	lost	unpopular	385	142	8	168613	83	73	0
+macedonia	841	join-fight	time		480	248	7	156278	106	98	0
+media	841	v0.1.4	time		480	186	5	165889	76	67	0
+media	841	join	time		480	55	2	46046	36	31	0
+media	841	join-fight	time		480	175	4	77231	72	65	0
+armenia	841	v0.1.4	time		480	171	4	70177	74	68	0
+armenia	841	join	time		480	188	6	166885	78	72	0
+armenia	841	join-fight	time		480	188	6	166885	78	72	0
+bithynia	841	v0.1.4	lost	unpaid	58	13	2	84311	7	5	0
+bithynia	841	join	time		480	151	6	169888	75	69	0
+bithynia	841	join-fight	time		480	31	8	198431	63	54	0
+thracia	841	v0.1.4	time		480	308	0	0	102	100	0
+thracia	841	join	time		480	217	5	162684	112	104	0
+thracia	841	join-fight	time		480	217	5	162684	112	104	0
+numidia	841	v0.1.4	lost	unpaid	53	6	0	0	2	0	0
+numidia	841	join	lost	unpaid	53	6	0	0	2	0	0
+numidia	841	join-fight	lost	unpaid	53	6	0	0	2	0	0
+ptolemaic	842	v0.1.4	time		480	326	8	251595	95	86	0
+ptolemaic	842	join	lost	unpopular	300	175	7	272763	51	43	0
+ptolemaic	842	join-fight	lost	unpopular	300	175	7	272763	51	43	0
+seleucid	842	v0.1.4	time		480	276	10	401009	110	98	0
+seleucid	842	join	lost	unpaid	339	183	4	147192	51	46	0
+seleucid	842	join-fight	WON		433	334	9	341244	84	72	0
+carthage	842	v0.1.4	time		480	188	11	241547	64	48	0
+carthage	842	join	WON		474	334	15	284464	89	72	0
+carthage	842	join-fight	time		480	286	10	157914	88	75	0
+rome	842	v0.1.4	time		480	223	5	60210	124	111	0
+rome	842	join	time		480	239	15	233593	107	90	0
+rome	842	join-fight	lost	unpopular	379	131	5	123304	82	73	0
+greece	842	v0.1.4	time		480	279	9	162858	110	100	0
+greece	842	join	time		480	253	5	155522	85	75	0
+greece	842	join-fight	time		480	241	6	162070	102	88	0
+macedonia	842	v0.1.4	lost	unpopular	184	49	3	62585	18	15	0
+macedonia	842	join	lost	unpopular	151	48	4	127048	12	8	0
+macedonia	842	join-fight	lost	unpopular	151	48	4	127048	12	8	0
+media	842	v0.1.4	time		480	212	9	162162	87	77	0
+media	842	join	time		480	249	7	183652	67	59	0
+media	842	join-fight	time		480	254	9	234295	73	63	0
+armenia	842	v0.1.4	lost	unpaid	150	21	3	60339	7	4	0
+armenia	842	join	lost	unpaid	150	21	3	60339	7	4	0
+armenia	842	join-fight	lost	unpaid	149	19	5	199314	8	3	0
+bithynia	842	v0.1.4	time		480	240	7	251076	82	73	0
+bithynia	842	join	time		480	223	9	157050	83	71	0
+bithynia	842	join-fight	lost	unpaid	54	13	0	0	3	3	0
+thracia	842	v0.1.4	lost	conquered	215	0	4	107737	21	15	0
+thracia	842	join	lost	unpaid	168	12	5	147260	13	8	0
+thracia	842	join-fight	time		480	58	14	254804	68	51	0
+numidia	842	v0.1.4	lost	unpaid	32	10	1	24291	1	0	0
+numidia	842	join	lost	unpaid	32	10	1	24291	1	0	0
+numidia	842	join-fight	lost	unpaid	32	10	1	24291	1	0	0
+ptolemaic	843	v0.1.4	WON		459	334	6	232273	99	91	0
+ptolemaic	843	join	WON		432	334	6	248223	117	107	0
+ptolemaic	843	join-fight	WON		428	334	5	198436	86	77	0
+seleucid	843	v0.1.4	WON		375	334	5	208755	75	68	0
+seleucid	843	join	WON		474	334	8	270838	98	92	0
+seleucid	843	join-fight	time		480	328	8	387738	99	91	0
+carthage	843	v0.1.4	lost	unpopular	141	61	8	323327	35	25	0
+carthage	843	join	time		480	297	13	329247	94	77	0
+carthage	843	join-fight	time		480	287	15	597943	106	88	0
+rome	843	v0.1.4	time		480	216	10	142920	107	95	0
+rome	843	join	time		480	295	7	108149	109	104	0
+rome	843	join-fight	time		480	246	8	146359	93	81	0
+greece	843	v0.1.4	time		480	270	9	193999	125	114	0
+greece	843	join	time		480	281	10	224746	113	102	0
+greece	843	join-fight	time		480	287	13	317523	114	99	0
+macedonia	843	v0.1.4	time		480	241	6	151905	103	94	0
+macedonia	843	join	lost	unpopular	142	46	3	99423	13	8	0
+macedonia	843	join-fight	lost	unpopular	142	46	3	99423	13	8	0
+media	843	v0.1.4	time		480	259	6	182244	76	68	0
+media	843	join	time		480	199	6	175700	65	55	0
+media	843	join-fight	time		480	142	8	152665	95	85	0
+armenia	843	v0.1.4	time		480	172	6	188651	66	59	0
+armenia	843	join	lost	unpaid	311	23	3	95521	19	15	0
+armenia	843	join-fight	time		480	38	9	411376	39	28	0
+bithynia	843	v0.1.4	time		480	182	8	243783	91	81	0
+bithynia	843	join	time		480	168	9	261405	80	70	0
+bithynia	843	join-fight	time		480	192	6	165897	106	99	0
+thracia	843	v0.1.4	time		480	250	10	275706	100	84	0
+thracia	843	join	time		480	205	4	137296	98	92	0
+thracia	843	join-fight	time		480	171	8	186337	106	96	0
+numidia	843	v0.1.4	lost	conquered	64	0	1	22030	4	1	0
+numidia	843	join	time		480	28	9	199190	26	16	0
+numidia	843	join-fight	time		480	38	7	104702	55	47	0
+ptolemaic	844	v0.1.4	WON		424	334	7	227684	88	79	0
+ptolemaic	844	join	WON		438	334	5	157736	94	85	0
+ptolemaic	844	join-fight	WON		409	334	5	112980	91	82	0
+seleucid	844	v0.1.4	time		480	319	14	427748	123	105	0
+seleucid	844	join	time		480	325	10	262005	99	88	0
+seleucid	844	join-fight	time		480	304	11	312585	105	93	0
+carthage	844	v0.1.4	WON		304	334	4	159130	63	58	0
+carthage	844	join	time		480	320	2	57651	93	91	0
+carthage	844	join-fight	WON		331	334	0	0	64	64	0
+rome	844	v0.1.4	time		480	281	6	94336	117	107	0
+rome	844	join	time		480	238	10	246040	87	73	0
+rome	844	join-fight	time		480	260	5	95218	118	107	0
+greece	844	v0.1.4	time		480	239	11	232052	98	84	0
+greece	844	join	time		480	150	13	334190	108	91	0
+greece	844	join-fight	lost	unpopular	330	136	6	121184	58	48	0
+macedonia	844	v0.1.4	time		480	247	8	137295	119	110	0
+macedonia	844	join	time		480	239	10	133841	128	113	0
+macedonia	844	join-fight	lost	unpopular	188	121	3	55611	24	20	0
+media	844	v0.1.4	lost	unpopular	218	26	5	226746	24	17	0
+media	844	join	time		480	53	7	131187	78	68	0
+media	844	join-fight	lost	unpaid	83	18	2	42468	9	7	0
+armenia	844	v0.1.4	lost	unpaid	18	8	0	0	0	0	0
+armenia	844	join	lost	unpaid	18	8	0	0	0	0	0
+armenia	844	join-fight	lost	unpaid	18	8	0	0	0	0	0
+bithynia	844	v0.1.4	time		480	181	10	250089	109	97	0
+bithynia	844	join	time		480	177	9	162802	107	99	0
+bithynia	844	join-fight	time		480	175	9	164969	108	100	0
+thracia	844	v0.1.4	lost	unpopular	110	26	4	184550	5	0	0
+thracia	844	join	lost	unpopular	110	26	4	184550	5	0	0
+thracia	844	join-fight	lost	unpopular	110	26	4	184550	5	0	0
+numidia	844	v0.1.4	lost	unpaid	117	7	2	63565	2	0	0
+numidia	844	join	time		480	48	5	162719	52	46	0
+numidia	844	join-fight	time		480	36	8	144362	58	50	0
+ptolemaic	845	v0.1.4	WON		345	334	5	205926	70	63	0
+ptolemaic	845	join	WON		420	334	4	93946	79	73	0
+ptolemaic	845	join-fight	WON		433	334	5	135278	87	80	0
+seleucid	845	v0.1.4	WON		385	334	2	81334	88	84	0
+seleucid	845	join	time		480	268	14	522993	118	104	0
+seleucid	845	join-fight	WON		474	334	6	139185	92	83	0
+carthage	845	v0.1.4	WON		456	334	11	329614	102	89	0
+carthage	845	join	time		480	208	14	404927	82	65	0
+carthage	845	join-fight	time		480	215	17	460486	101	80	0
+rome	845	v0.1.4	time		480	278	7	190918	99	90	0
+rome	845	join	time		480	224	6	106899	127	117	0
+rome	845	join-fight	time		480	249	13	216256	126	105	0
+greece	845	v0.1.4	time		480	235	6	188802	115	106	0
+greece	845	join	time		480	272	6	206044	115	108	0
+greece	845	join-fight	time		480	302	8	277751	81	72	0
+macedonia	845	v0.1.4	time		480	148	6	124990	72	67	0
+macedonia	845	join	time		480	228	12	296282	98	84	0
+macedonia	845	join-fight	time		480	266	9	237815	86	76	0
+media	845	v0.1.4	time		480	154	15	329282	83	66	0
+media	845	join	lost	unpopular	261	40	8	279271	25	16	0
+media	845	join-fight	time		480	70	8	231805	78	67	0
+armenia	845	v0.1.4	time		480	192	6	95378	92	86	0
+armenia	845	join	time		480	211	4	107957	83	79	0
+armenia	845	join-fight	time		480	179	4	58079	81	75	0
+bithynia	845	v0.1.4	lost	unpaid	18	9	0	0	1	1	0
+bithynia	845	join	lost	unpaid	18	9	0	0	1	1	0
+bithynia	845	join-fight	lost	unpaid	18	9	0	0	1	1	0
+thracia	845	v0.1.4	time		480	244	6	126361	131	122	0
+thracia	845	join	time		480	253	8	186165	86	77	0
+thracia	845	join-fight	lost	unpopular	161	44	3	104509	15	10	0
+numidia	845	v0.1.4	lost	unpaid	47	14	0	0	1	1	0
+numidia	845	join	lost	unpaid	48	14	0	0	1	1	0
+numidia	845	join-fight	lost	unpaid	48	14	0	0	1	1	0
+ptolemaic	846	v0.1.4	time		480	267	11	337929	92	79	0
+ptolemaic	846	join	time		480	310	13	485068	91	78	0
+ptolemaic	846	join-fight	WON		411	334	9	317325	69	60	0
+seleucid	846	v0.1.4	WON		472	334	2	40309	102	97	0
+seleucid	846	join	WON		455	334	6	238436	103	95	0
+seleucid	846	join-fight	WON		428	334	7	346393	86	76	0
+carthage	846	v0.1.4	time		480	270	12	386559	110	96	0
+carthage	846	join	time		480	291	10	209392	117	105	0
+carthage	846	join-fight	WON		430	334	3	41503	104	99	0
+rome	846	v0.1.4	time		480	142	9	241845	85	71	0
+rome	846	join	time		480	204	9	193762	106	95	0
+rome	846	join-fight	time		480	188	5	121418	98	91	0
+greece	846	v0.1.4	time		480	275	5	124206	111	102	0
+greece	846	join	time		480	296	7	160023	103	97	0
+greece	846	join-fight	time		480	301	10	167143	104	95	0
+macedonia	846	v0.1.4	time		480	279	8	257580	112	103	0
+macedonia	846	join	time		480	210	9	285928	95	87	0
+macedonia	846	join-fight	time		480	240	10	297567	103	91	0
+media	846	v0.1.4	lost	unpopular	184	71	6	181911	18	12	0
+media	846	join	lost	unpaid	113	18	1	47191	8	7	0
+media	846	join-fight	lost	unpaid	113	18	1	47191	8	7	0
+armenia	846	v0.1.4	time		480	192	7	202289	63	56	0
+armenia	846	join	lost	unpaid	25	8	0	0	0	0	0
+armenia	846	join-fight	lost	unpaid	25	8	0	0	0	0	0
+bithynia	846	v0.1.4	lost	unpaid	19	8	1	24266	3	2	0
+bithynia	846	join	lost	unpaid	19	8	1	24266	3	2	0
+bithynia	846	join-fight	lost	unpaid	19	8	1	24266	3	2	0
+thracia	846	v0.1.4	time		480	262	8	210424	102	92	0
+thracia	846	join	time		480	207	10	228253	116	98	0
+thracia	846	join-fight	time		480	188	9	203966	87	69	0
+numidia	846	v0.1.4	lost	conquered	44	0	1	34405	2	1	0
+numidia	846	join	lost	conquered	48	0	1	33217	2	1	0
+numidia	846	join-fight	lost	conquered	48	0	1	33217	2	1	0
+ptolemaic	847	v0.1.4	time		480	325	8	257749	100	91	0
+ptolemaic	847	join	WON		324	334	4	261687	88	84	0
+ptolemaic	847	join-fight	WON		324	334	4	261687	88	84	0
+seleucid	847	v0.1.4	WON		386	334	3	165876	79	75	0
+seleucid	847	join	WON		403	334	8	252096	86	79	0
+seleucid	847	join-fight	WON		362	334	10	255680	86	76	0
+carthage	847	v0.1.4	time		480	305	10	303573	99	89	0
+carthage	847	join	lost	unpopular	451	188	9	193954	115	105	0
+carthage	847	join-fight	time		480	269	11	307194	110	99	0
+rome	847	v0.1.4	time		480	238	4	51100	124	115	0
+rome	847	join	time		480	282	5	96874	96	91	0
+rome	847	join-fight	time		480	277	4	76868	109	105	0
+greece	847	v0.1.4	time		480	229	9	316100	102	90	0
+greece	847	join	time		480	249	10	337553	98	87	0
+greece	847	join-fight	time		480	260	9	232171	93	80	0
+macedonia	847	v0.1.4	time		480	324	4	47852	77	73	0
+macedonia	847	join	time		480	265	5	116726	110	104	0
+macedonia	847	join-fight	time		480	283	8	220137	107	95	0
+media	847	v0.1.4	time		480	189	8	194016	86	77	0
+media	847	join	time		480	160	5	68991	97	89	0
+media	847	join-fight	time		480	160	5	68991	97	89	0
+armenia	847	v0.1.4	time		480	143	12	325854	86	68	0
+armenia	847	join	time		480	189	7	140892	77	68	0
+armenia	847	join-fight	time		480	189	6	110825	78	69	0
+bithynia	847	v0.1.4	time		480	118	9	199353	95	82	0
+bithynia	847	join	lost	unpaid	224	18	6	131310	27	20	0
+bithynia	847	join-fight	lost	unpopular	324	38	5	188447	31	25	0
+thracia	847	v0.1.4	lost	unpopular	335	20	3	127587	18	12	0
+thracia	847	join	lost	unpopular	191	7	5	234702	9	4	0
+thracia	847	join-fight	lost	unpopular	191	7	5	234702	9	4	0
+numidia	847	v0.1.4	lost	conquered	103	0	2	55184	3	1	0
+numidia	847	join	lost	unpaid	51	8	0	0	1	1	0
+numidia	847	join-fight	lost	unpaid	51	8	0	0	1	1	0
+ptolemaic	848	v0.1.4	WON		386	334	6	214174	60	53	0
+ptolemaic	848	join	WON		359	334	7	218460	75	67	0
+ptolemaic	848	join-fight	WON		359	334	7	218460	75	67	0
+seleucid	848	v0.1.4	time		480	222	6	183323	98	87	0
+seleucid	848	join	time		480	325	9	289206	98	88	0
+seleucid	848	join-fight	time		480	327	6	147406	129	118	0
+carthage	848	v0.1.4	time		480	227	14	385108	99	84	0
+carthage	848	join	time		480	198	12	261442	101	86	0
+carthage	848	join-fight	time		480	265	10	297927	92	80	0
+rome	848	v0.1.4	time		480	142	8	105290	84	67	0
+rome	848	join	time		480	258	5	37648	127	120	0
+rome	848	join-fight	time		480	259	9	113047	114	102	0
+greece	848	v0.1.4	time		480	255	9	250259	91	79	0
+greece	848	join	time		480	145	9	254262	54	44	0
+greece	848	join-fight	time		480	145	9	254262	54	44	0
+macedonia	848	v0.1.4	lost	unpaid	156	32	1	37544	12	10	0
+macedonia	848	join	time		480	243	4	101696	83	78	0
+macedonia	848	join-fight	time		480	243	4	101696	83	78	0
+media	848	v0.1.4	time		480	229	8	286652	91	83	0
+media	848	join	time		480	175	6	160924	71	63	0
+media	848	join-fight	lost	unpaid	327	18	4	111875	41	36	0
+armenia	848	v0.1.4	time		480	194	7	191491	67	60	0
+armenia	848	join	time		480	185	7	206893	61	54	0
+armenia	848	join-fight	lost	unpopular	194	24	6	145064	24	16	0
+bithynia	848	v0.1.4	time		480	173	7	189352	73	63	0
+bithynia	848	join	lost	unpaid	76	22	1	13159	9	8	0
+bithynia	848	join-fight	lost	unpaid	76	22	1	13159	9	8	0
+thracia	848	v0.1.4	time		480	278	7	147941	94	87	0
+thracia	848	join	lost	unpopular	169	58	3	40785	20	16	0
+thracia	848	join-fight	lost	unpopular	169	58	3	40785	20	16	0
+numidia	848	v0.1.4	lost	unpaid	39	11	1	9767	2	1	0
+numidia	848	join	lost	unpaid	39	11	1	9767	2	1	0
+numidia	848	join-fight	lost	unpaid	39	11	1	9767	2	1	0
+ptolemaic	849	v0.1.4	WON		434	334	4	140160	85	76	0
+ptolemaic	849	join	WON		364	334	3	80304	72	68	0
+ptolemaic	849	join-fight	WON		361	334	3	114557	75	71	0
+seleucid	849	v0.1.4	time		480	327	7	244657	85	74	0
+seleucid	849	join	time		480	286	14	445845	91	77	0
+seleucid	849	join-fight	time		480	299	4	81824	77	69	0
+carthage	849	v0.1.4	time		480	276	15	441492	102	85	0
+carthage	849	join	time		480	176	13	397233	92	78	0
+carthage	849	join-fight	time		480	221	16	314041	119	102	0
+rome	849	v0.1.4	time		480	224	8	166832	120	110	0
+rome	849	join	time		480	275	4	224228	103	96	0
+rome	849	join-fight	time		480	186	7	135182	104	93	0
+greece	849	v0.1.4	time		480	190	9	207107	121	107	0
+greece	849	join	time		480	250	14	350084	92	76	0
+greece	849	join-fight	time		480	292	4	53942	95	89	0
+macedonia	849	v0.1.4	lost	unpaid	156	13	1	14899	22	16	0
+macedonia	849	join	lost	unpaid	173	9	5	71442	29	23	0
+macedonia	849	join-fight	lost	unpaid	179	7	6	116884	29	21	0
+media	849	v0.1.4	time		480	159	6	120979	78	70	0
+media	849	join	time		480	178	5	155662	86	79	0
+media	849	join-fight	time		480	178	5	155662	86	79	0
+armenia	849	v0.1.4	lost	unpaid	42	8	0	0	2	2	0
+armenia	849	join	lost	unpaid	42	8	0	0	2	2	0
+armenia	849	join-fight	lost	unpaid	42	8	0	0	2	2	0
+bithynia	849	v0.1.4	time		480	236	9	109382	102	90	0
+bithynia	849	join	time		480	197	4	120848	88	83	0
+bithynia	849	join-fight	time		480	236	1	49147	81	79	0
+thracia	849	v0.1.4	lost	unpopular	439	132	9	155945	76	66	0
+thracia	849	join	time		480	276	8	177197	93	84	0
+thracia	849	join-fight	time		480	236	11	273509	97	85	0
+numidia	849	v0.1.4	lost	unpaid	33	8	1	34607	1	0	0
+numidia	849	join	lost	unpaid	33	8	1	34607	1	0	0
+numidia	849	join-fight	lost	unpaid	33	8	1	34607	1	0	0
+ptolemaic	850	v0.1.4	time		480	328	8	244413	82	72	0
+ptolemaic	850	join	WON		418	334	5	216999	66	59	0
+ptolemaic	850	join-fight	WON		385	334	4	160858	66	60	0
+seleucid	850	v0.1.4	time		480	318	7	316462	103	95	0
+seleucid	850	join	WON		442	334	3	116982	85	81	0
+seleucid	850	join-fight	time		480	299	4	124251	117	110	0
+carthage	850	v0.1.4	time		480	238	14	327551	120	104	0
+carthage	850	join	time		480	224	11	431862	125	113	0
+carthage	850	join-fight	time		480	281	8	237000	122	112	0
+rome	850	v0.1.4	lost	unpopular	177	129	5	110174	41	27	0
+rome	850	join	time		480	293	10	290616	108	97	0
+rome	850	join-fight	lost	unpopular	354	193	7	231028	58	50	0
+greece	850	v0.1.4	time		480	321	7	169643	92	86	0
+greece	850	join	time		480	289	4	91257	94	89	0
+greece	850	join-fight	time		480	276	6	165597	109	102	0
+macedonia	850	v0.1.4	lost	unpaid	33	8	0	0	2	2	0
+macedonia	850	join	lost	unpaid	33	8	0	0	2	2	0
+macedonia	850	join-fight	lost	unpaid	33	8	0	0	2	2	0
+media	850	v0.1.4	time		480	188	5	93026	93	86	0
+media	850	join	time		480	92	9	167514	111	99	0
+media	850	join-fight	time		480	192	10	264508	77	65	0
+armenia	850	v0.1.4	time		480	197	11	178579	114	99	0
+armenia	850	join	time		480	161	4	123120	69	65	0
+armenia	850	join-fight	time		480	155	4	175342	93	89	0
+bithynia	850	v0.1.4	lost	conquered	44	0	0	0	4	3	0
+bithynia	850	join	time		480	260	3	86459	96	91	0
+bithynia	850	join-fight	time		480	229	4	58425	101	91	0
+thracia	850	v0.1.4	lost	unpaid	99	28	2	85166	4	2	0
+thracia	850	join	lost	unpaid	228	8	3	63552	6	3	0
+thracia	850	join-fight	time		480	84	10	353464	51	37	0
+numidia	850	v0.1.4	lost	conquered	101	0	3	43324	8	5	0
+numidia	850	join	lost	conquered	113	0	1	32206	5	4	0
+numidia	850	join-fight	lost	conquered	113	0	1	32206	5	4	0
+ptolemaic	851	v0.1.4	time		480	290	4	225551	83	77	0
+ptolemaic	851	join	time		480	325	8	338832	85	76	0
+ptolemaic	851	join-fight	WON		415	334	7	280247	77	69	0
+seleucid	851	v0.1.4	time		480	308	5	167572	70	63	0
+seleucid	851	join	time		480	307	6	117490	106	95	0
+seleucid	851	join-fight	time		480	312	8	362319	93	80	0
+carthage	851	v0.1.4	WON		338	334	12	239074	74	61	0
+carthage	851	join	lost	unpopular	352	202	12	435607	53	40	0
+carthage	851	join-fight	time		480	318	12	314789	101	88	0
+rome	851	v0.1.4	time		480	252	11	148147	116	101	0
+rome	851	join	lost	unpopular	405	128	7	244254	52	42	0
+rome	851	join-fight	time		480	207	13	252406	110	92	0
+greece	851	v0.1.4	time		480	245	3	99977	98	91	0
+greece	851	join	time		480	261	9	182491	103	93	0
+greece	851	join-fight	time		480	203	11	214997	123	110	0
+macedonia	851	v0.1.4	time		480	294	8	247831	102	93	0
+macedonia	851	join	WON		461	334	0	0	103	101	0
+macedonia	851	join-fight	time		480	282	4	74508	119	114	0
+media	851	v0.1.4	lost	unpaid	216	12	3	64671	22	16	0
+media	851	join	time		480	210	5	134632	80	73	0
+media	851	join-fight	time		480	201	5	110903	73	63	0
+armenia	851	v0.1.4	lost	unpaid	108	8	3	88615	3	0	0
+armenia	851	join	lost	unpaid	62	11	1	50897	1	0	0
+armenia	851	join-fight	lost	unpaid	62	11	1	50897	1	0	0
+bithynia	851	v0.1.4	lost	unpaid	55	13	2	78206	6	4	0
+bithynia	851	join	lost	unpaid	55	13	2	78206	6	4	0
+bithynia	851	join-fight	lost	unpaid	55	13	2	78206	6	4	0
+thracia	851	v0.1.4	lost	unpaid	337	20	7	270475	16	8	0
+thracia	851	join	lost	unpaid	337	20	7	270475	16	8	0
+thracia	851	join-fight	lost	unpaid	337	20	7	270475	16	8	0
+numidia	851	v0.1.4	lost	conquered	87	0	0	0	6	6	0
+numidia	851	join	lost	unpaid	54	6	0	0	2	2	0
+numidia	851	join-fight	lost	unpaid	54	6	0	0	2	2	0
+ptolemaic	852	v0.1.4	WON		397	334	2	85460	72	69	0
+ptolemaic	852	join	lost	unpopular	404	193	5	251410	73	67	0
+ptolemaic	852	join-fight	WON		384	334	5	219485	77	70	0
+seleucid	852	v0.1.4	time		480	328	9	250436	94	84	0
+seleucid	852	join	WON		402	334	6	237786	81	72	0
+seleucid	852	join-fight	WON		476	334	8	277554	93	83	0
+carthage	852	v0.1.4	WON		404	334	6	104904	88	80	0
+carthage	852	join	time		480	318	10	216492	95	83	0
+carthage	852	join-fight	time		480	191	15	471384	95	79	0
+rome	852	v0.1.4	time		480	217	10	208014	115	98	0
+rome	852	join	time		480	281	5	92592	118	110	0
+rome	852	join-fight	time		480	279	6	170216	89	80	0
+greece	852	v0.1.4	time		480	294	7	220545	103	95	0
+greece	852	join	time		480	308	5	72473	111	104	0
+greece	852	join-fight	time		480	278	6	189701	129	121	0
+macedonia	852	v0.1.4	time		480	216	6	158678	114	104	0
+macedonia	852	join	time		480	243	5	166602	94	87	0
+macedonia	852	join-fight	time		480	226	11	299162	85	72	0
+media	852	v0.1.4	time		480	229	4	110273	97	88	0
+media	852	join	time		480	235	6	164799	84	78	0
+media	852	join-fight	time		480	185	8	159549	73	62	0
+armenia	852	v0.1.4	lost	unpaid	139	23	3	89353	12	8	0
+armenia	852	join	time		480	149	9	238164	90	76	0
+armenia	852	join-fight	lost	unpaid	50	9	1	11978	5	3	0
+bithynia	852	v0.1.4	time		480	175	5	105062	89	84	0
+bithynia	852	join	time		480	169	3	110797	102	95	0
+bithynia	852	join-fight	time		480	173	7	123488	76	69	0
+thracia	852	v0.1.4	lost	unpopular	115	9	4	96613	11	3	0
+thracia	852	join	lost	unpopular	275	17	2	59040	24	19	0
+thracia	852	join-fight	lost	unpopular	307	29	5	156208	20	12	0
+numidia	852	v0.1.4	lost	conquered	135	0	2	52320	7	5	0
+numidia	852	join	lost	unpopular	144	11	3	86372	7	4	0
+numidia	852	join-fight	lost	unpopular	144	11	3	86372	7	4	0
+ptolemaic	853	v0.1.4	WON		348	334	3	126071	62	58	0
+ptolemaic	853	join	lost	unpopular	227	155	7	313424	40	32	0
+ptolemaic	853	join-fight	time		480	328	7	229505	73	62	0
+seleucid	853	v0.1.4	WON		392	334	4	175847	92	87	0
+seleucid	853	join	time		480	316	13	420616	85	71	0
+seleucid	853	join-fight	time		480	326	9	225394	80	70	0
+carthage	853	v0.1.4	time		480	294	12	270536	101	88	0
+carthage	853	join	time		480	277	12	266480	99	84	0
+carthage	853	join-fight	time		480	213	15	441145	97	79	0
+rome	853	v0.1.4	time		480	269	9	119012	116	108	0
+rome	853	join	time		480	246	10	199020	102	88	0
+rome	853	join-fight	time		480	236	10	161233	110	96	0
+greece	853	v0.1.4	lost	unpopular	301	139	8	143481	54	44	0
+greece	853	join	time		480	241	12	277968	95	81	0
+greece	853	join-fight	time		480	241	12	277968	95	81	0
+macedonia	853	v0.1.4	time		480	226	9	150711	89	76	0
+macedonia	853	join	time		480	257	6	168226	90	85	0
+macedonia	853	join-fight	time		480	262	12	281035	90	75	0
+media	853	v0.1.4	time		480	267	8	329429	79	67	0
+media	853	join	time		480	182	6	169181	62	56	0
+media	853	join-fight	time		480	247	5	153487	68	60	0
+armenia	853	v0.1.4	lost	conquered	66	0	2	34842	4	2	0
+armenia	853	join	lost	conquered	66	0	2	34842	4	2	0
+armenia	853	join-fight	time		480	67	7	180466	74	56	0
+bithynia	853	v0.1.4	lost	conquered	304	0	4	60042	43	35	0
+bithynia	853	join	time		480	160	4	70020	95	88	0
+bithynia	853	join-fight	time		480	166	5	91204	93	85	0
+thracia	853	v0.1.4	lost	unpopular	462	214	7	125613	82	71	0
+thracia	853	join	time		480	216	5	141059	98	89	0
+thracia	853	join-fight	time		480	295	4	77076	99	87	0
+numidia	853	v0.1.4	lost	unpaid	37	13	0	0	0	0	0
+numidia	853	join	lost	unpaid	38	13	0	0	0	0	0
+numidia	853	join-fight	lost	unpaid	38	13	0	0	0	0	0
+ptolemaic	854	v0.1.4	WON		387	334	3	108968	72	66	0
+ptolemaic	854	join	time		480	319	4	164529	95	89	0
+ptolemaic	854	join-fight	WON		333	334	1	49993	70	64	0
+seleucid	854	v0.1.4	WON		371	334	5	153524	85	78	0
+seleucid	854	join	time		480	288	9	331330	101	88	0
+seleucid	854	join-fight	WON		414	334	3	122079	82	78	0
+carthage	854	v0.1.4	time		480	257	16	400498	105	88	0
+carthage	854	join	time		480	215	14	446581	97	82	0
+carthage	854	join-fight	time		480	198	18	686559	90	72	0
+rome	854	v0.1.4	time		480	170	8	105095	89	77	0
+rome	854	join	time		480	273	8	197800	102	90	0
+rome	854	join-fight	time		480	296	9	180002	100	87	0
+greece	854	v0.1.4	time		480	266	7	193150	111	103	0
+greece	854	join	time		480	295	13	377188	118	105	0
+greece	854	join-fight	time		480	245	10	302622	140	127	0
+macedonia	854	v0.1.4	lost	unpaid	40	14	3	51822	12	8	0
+macedonia	854	join	lost	unpaid	40	14	3	51822	12	8	0
+macedonia	854	join-fight	lost	conquered	203	0	6	129844	20	12	0
+media	854	v0.1.4	time		480	270	7	204927	64	54	0
+media	854	join	time		480	215	9	310124	68	58	0
+media	854	join-fight	time		480	220	4	103134	70	63	0
+armenia	854	v0.1.4	time		480	102	9	182504	81	68	0
+armenia	854	join	lost	unpaid	55	10	1	29477	1	0	0
+armenia	854	join-fight	lost	unpaid	55	10	1	29477	1	0	0
+bithynia	854	v0.1.4	lost	unpaid	15	8	0	0	1	1	0
+bithynia	854	join	lost	unpaid	15	8	0	0	1	1	0
+bithynia	854	join-fight	lost	unpaid	15	8	0	0	1	1	0
+thracia	854	v0.1.4	time		480	43	10	325378	26	15	0
+thracia	854	join	time		480	133	4	119962	62	52	0
+thracia	854	join-fight	lost	conquered	119	0	1	39269	6	2	0
+numidia	854	v0.1.4	time		480	100	2	30593	73	66	0
+numidia	854	join	time		480	26	3	78041	73	66	0
+numidia	854	join-fight	lost	unpaid	54	12	0	0	4	3	0
+ptolemaic	855	v0.1.4	time		480	303	5	144687	86	78	0
+ptolemaic	855	join	WON		474	334	6	213272	82	75	0
+ptolemaic	855	join-fight	WON		331	334	4	92189	74	68	0
+seleucid	855	v0.1.4	time		480	280	7	317641	108	96	0
+seleucid	855	join	time		480	317	7	227608	83	74	0
+seleucid	855	join-fight	time		480	327	6	134348	82	73	0
+carthage	855	v0.1.4	time		480	191	15	453492	89	71	0
+carthage	855	join	time		480	291	17	462197	100	82	0
+carthage	855	join-fight	WON		406	334	9	299553	87	77	0
+rome	855	v0.1.4	time		480	270	7	136017	117	104	0
+rome	855	join	time		480	146	6	151083	76	67	0
+rome	855	join-fight	time		480	142	7	103535	76	67	0
+greece	855	v0.1.4	time		480	277	4	145657	106	95	0
+greece	855	join	time		480	245	8	172549	96	84	0
+greece	855	join-fight	time		480	243	6	144370	106	98	0
+macedonia	855	v0.1.4	time		480	181	9	206273	63	49	0
+macedonia	855	join	time		480	210	6	140539	82	70	0
+macedonia	855	join-fight	time		480	246	10	279143	97	83	0
+media	855	v0.1.4	time		480	170	4	122881	75	70	0
+media	855	join	time		480	160	6	98726	85	78	0
+media	855	join-fight	time		480	160	6	98726	85	78	0
+armenia	855	v0.1.4	time		480	62	6	167062	42	32	0
+armenia	855	join	lost	unpaid	140	14	2	79102	4	2	0
+armenia	855	join-fight	time		480	174	6	107054	75	69	0
+bithynia	855	v0.1.4	time		480	218	10	237862	83	71	0
+bithynia	855	join	time		480	163	8	144710	84	74	0
+bithynia	855	join-fight	lost	unpaid	131	8	1	14769	8	6	0
+thracia	855	v0.1.4	lost	unpopular	118	6	5	110526	7	1	0
+thracia	855	join	lost	unpopular	118	6	5	110526	7	1	0
+thracia	855	join-fight	lost	unpopular	118	6	5	110526	7	1	0
+numidia	855	v0.1.4	lost	unpaid	42	12	0	0	0	0	0
+numidia	855	join	lost	unpaid	47	11	0	0	1	1	0
+numidia	855	join-fight	lost	unpaid	47	11	0	0	1	1	0
+ptolemaic	856	v0.1.4	WON		365	334	3	91358	71	67	0
+ptolemaic	856	join	WON		468	334	6	368703	84	75	0
+ptolemaic	856	join-fight	WON		448	334	8	353283	93	83	0
+seleucid	856	v0.1.4	time		480	328	9	338430	79	68	0
+seleucid	856	join	WON		372	334	2	114803	77	75	0
+seleucid	856	join-fight	time		480	320	13	491609	108	91	0
+carthage	856	v0.1.4	time		480	176	16	425318	142	120	0
+carthage	856	join	time		480	174	14	258704	123	105	0
+carthage	856	join-fight	time		480	225	12	277699	94	79	0
+rome	856	v0.1.4	time		480	231	9	171485	129	119	0
+rome	856	join	time		480	272	9	269439	126	110	0
+rome	856	join-fight	time		480	307	6	143112	111	103	0
+greece	856	v0.1.4	time		480	267	8	183894	78	70	0
+greece	856	join	time		480	235	6	171015	97	88	0
+greece	856	join-fight	time		480	245	5	114577	93	83	0
+macedonia	856	v0.1.4	time		480	258	9	160281	102	88	0
+macedonia	856	join	lost	unpopular	422	128	4	80568	84	77	0
+macedonia	856	join-fight	lost	unpopular	426	132	4	80568	86	79	0
+media	856	v0.1.4	time		480	177	10	262023	73	62	0
+media	856	join	time		480	222	11	263325	95	83	0
+media	856	join-fight	time		480	193	9	197851	90	81	0
+armenia	856	v0.1.4	time		480	278	4	83655	81	77	0
+armenia	856	join	time		480	277	4	75008	96	91	0
+armenia	856	join-fight	time		480	283	5	148123	89	82	0
+bithynia	856	v0.1.4	time		480	157	10	276493	101	89	0
+bithynia	856	join	time		480	132	5	70199	110	101	0
+bithynia	856	join-fight	lost	unpaid	152	21	2	49040	17	14	0
+thracia	856	v0.1.4	lost	unpopular	451	116	6	91938	52	45	0
+thracia	856	join	time		480	135	6	157861	51	43	0
+thracia	856	join-fight	time		480	176	6	123552	61	52	0
+numidia	856	v0.1.4	lost	conquered	72	0	2	80566	4	2	0
+numidia	856	join	lost	conquered	73	0	3	102205	3	0	0
+numidia	856	join-fight	lost	conquered	73	0	3	102205	3	0	0
+ptolemaic	857	v0.1.4	WON		433	334	4	178728	73	67	0
+ptolemaic	857	join	time		480	323	10	358571	79	67	0
+ptolemaic	857	join-fight	time		480	299	8	446174	112	102	0
+seleucid	857	v0.1.4	WON		429	334	7	227565	89	79	0
+seleucid	857	join	WON		402	334	7	277153	90	82	0
+seleucid	857	join-fight	WON		450	334	4	189931	102	96	0
+carthage	857	v0.1.4	time		480	298	12	259501	121	109	0
+carthage	857	join	time		480	312	12	425462	95	82	0
+carthage	857	join-fight	time		480	186	10	384368	78	65	0
+rome	857	v0.1.4	lost	unpopular	184	54	4	113493	37	32	0
+rome	857	join	time		480	275	11	269524	103	89	0
+rome	857	join-fight	lost	unpopular	371	161	7	141036	86	74	0
+greece	857	v0.1.4	time		480	282	14	311479	119	105	0
+greece	857	join	time		480	272	10	256943	116	105	0
+greece	857	join-fight	time		480	306	9	213939	115	103	0
+macedonia	857	v0.1.4	time		480	207	6	104029	95	86	0
+macedonia	857	join	lost	unpaid	126	13	1	35165	4	1	0
+macedonia	857	join-fight	lost	unpopular	185	15	6	106579	13	5	0
+media	857	v0.1.4	time		480	187	4	43925	71	66	0
+media	857	join	time		480	171	9	255426	78	66	0
+media	857	join-fight	time		480	180	7	192861	87	78	0
+armenia	857	v0.1.4	lost	unpaid	24	10	0	0	1	1	0
+armenia	857	join	lost	unpaid	24	10	0	0	1	1	0
+armenia	857	join-fight	lost	unpaid	24	10	0	0	1	1	0
+bithynia	857	v0.1.4	time		480	176	2	21008	108	105	0
+bithynia	857	join	time		480	138	10	201964	113	101	0
+bithynia	857	join-fight	time		480	140	8	179827	113	102	0
+thracia	857	v0.1.4	lost	unpaid	51	19	0	0	2	2	0
+thracia	857	join	time		480	207	4	108209	92	86	0
+thracia	857	join-fight	time		480	267	4	120501	84	79	0
+numidia	857	v0.1.4	lost	unpaid	213	12	2	84194	6	4	0
+numidia	857	join	time		480	35	3	88730	51	48	0
+numidia	857	join-fight	time		480	13	5	67707	38	29	0
+ptolemaic	858	v0.1.4	time		480	312	2	37365	77	73	0
+ptolemaic	858	join	time		480	327	2	62872	88	82	0
+ptolemaic	858	join-fight	time		480	327	2	43884	90	85	0
+seleucid	858	v0.1.4	time		480	321	6	159813	105	93	0
+seleucid	858	join	WON		355	334	3	138524	79	75	0
+seleucid	858	join-fight	WON		383	334	7	199370	81	72	0
+carthage	858	v0.1.4	time		480	287	6	188907	104	94	0
+carthage	858	join	WON		360	334	6	170038	72	66	0
+carthage	858	join-fight	WON		466	334	11	368619	88	77	0
+rome	858	v0.1.4	time		480	254	9	163316	91	81	0
+rome	858	join	time		480	257	6	173959	102	94	0
+rome	858	join-fight	time		480	225	8	211103	98	88	0
+greece	858	v0.1.4	time		480	261	12	291350	105	90	0
+greece	858	join	time		480	257	11	226322	99	87	0
+greece	858	join-fight	time		480	233	5	121571	94	85	0
+macedonia	858	v0.1.4	time		480	181	7	104049	96	88	0
+macedonia	858	join	time		480	286	5	80285	91	86	0
+macedonia	858	join-fight	time		480	283	6	119520	86	79	0
+media	858	v0.1.4	lost	unpaid	90	18	1	14408	6	4	0
+media	858	join	lost	unpaid	77	20	1	14408	5	4	0
+media	858	join-fight	lost	unpaid	72	19	1	14408	5	3	0
+armenia	858	v0.1.4	lost	unpaid	34	8	1	43414	3	2	0
+armenia	858	join	lost	unpaid	192	18	0	0	6	6	0
+armenia	858	join-fight	time		480	173	1	15136	104	102	0
+bithynia	858	v0.1.4	time		480	56	10	301015	79	66	0
+bithynia	858	join	lost	unpopular	161	18	1	32222	15	13	0
+bithynia	858	join-fight	lost	unpaid	94	19	2	68631	10	8	0
+thracia	858	v0.1.4	time		480	226	9	173732	88	77	0
+thracia	858	join	time		480	279	6	125649	92	84	0
+thracia	858	join-fight	time		480	268	9	211655	100	89	0
+numidia	858	v0.1.4	lost	unpaid	31	12	1	21208	1	0	0
+numidia	858	join	lost	unpaid	31	12	1	21208	1	0	0
+numidia	858	join-fight	lost	unpaid	31	12	1	21208	1	0	0
+ptolemaic	859	v0.1.4	WON		448	334	6	234466	87	77	0
+ptolemaic	859	join	WON		387	334	4	172520	77	70	0
+ptolemaic	859	join-fight	WON		363	334	3	160052	75	69	0
+seleucid	859	v0.1.4	WON		449	334	10	314514	106	93	0
+seleucid	859	join	time		480	297	8	263456	102	94	0
+seleucid	859	join-fight	time		480	310	7	160835	110	101	0
+carthage	859	v0.1.4	lost	unpopular	326	180	10	301381	60	47	0
+carthage	859	join	WON		479	334	7	146624	119	110	0
+carthage	859	join-fight	time		480	294	12	247236	118	104	0
+rome	859	v0.1.4	time		480	236	9	217320	144	126	0
+rome	859	join	time		480	252	5	168773	72	67	0
+rome	859	join-fight	time		480	240	6	149822	87	80	0
+greece	859	v0.1.4	time		480	279	10	184439	106	93	0
+greece	859	join	time		480	212	3	90716	125	118	0
+greece	859	join-fight	lost	unpopular	475	210	8	158333	85	69	0
+macedonia	859	v0.1.4	time		480	287	7	159642	129	119	0
+macedonia	859	join	time		480	235	9	185074	94	86	0
+macedonia	859	join-fight	lost	unpopular	456	127	7	215720	78	69	0
+media	859	v0.1.4	time		480	178	4	124809	66	61	0
+media	859	join	lost	unpaid	360	29	2	93766	26	24	0
+media	859	join-fight	lost	unpaid	228	41	2	50483	17	14	0
+armenia	859	v0.1.4	lost	unpaid	39	8	0	0	0	0	0
+armenia	859	join	lost	unpaid	39	8	0	0	0	0	0
+armenia	859	join-fight	lost	unpaid	39	8	0	0	0	0	0
+bithynia	859	v0.1.4	lost	unpaid	41	11	1	17067	4	3	0
+bithynia	859	join	lost	unpaid	19	10	0	0	1	1	0
+bithynia	859	join-fight	lost	unpaid	19	10	0	0	1	1	0
+thracia	859	v0.1.4	lost	unpopular	132	42	4	101497	7	1	0
+thracia	859	join	lost	unpopular	132	42	4	101497	7	1	0
+thracia	859	join-fight	lost	unpopular	132	42	4	101497	7	1	0
+numidia	859	v0.1.4	lost	conquered	236	0	4	98034	7	3	0
+numidia	859	join	lost	conquered	221	0	5	115642	9	4	0
+numidia	859	join-fight	lost	conquered	157	0	4	100793	7	3	0
+ptolemaic	860	v0.1.4	time		480	319	6	263925	69	60	0
+ptolemaic	860	join	WON		356	334	1	76347	77	75	0
+ptolemaic	860	join-fight	WON		338	334	2	85812	78	75	0
+seleucid	860	v0.1.4	WON		443	334	13	467162	90	73	0
+seleucid	860	join	time		480	321	10	356187	102	90	0
+seleucid	860	join-fight	WON		446	334	9	174132	98	88	0
+carthage	860	v0.1.4	time		480	219	2	53969	93	88	0
+carthage	860	join	time		480	311	11	430991	115	104	0
+carthage	860	join-fight	WON		429	334	10	344660	84	73	0
+rome	860	v0.1.4	lost	unpopular	424	222	3	66517	86	80	0
+rome	860	join	time		480	171	10	244757	110	95	0
+rome	860	join-fight	time		480	229	13	278342	115	97	0
+greece	860	v0.1.4	time		480	254	16	294841	96	73	0
+greece	860	join	time		480	229	10	279717	96	85	0
+greece	860	join-fight	time		480	277	10	278521	115	104	0
+macedonia	860	v0.1.4	lost	unpopular	415	200	6	146647	89	83	0
+macedonia	860	join	lost	unpopular	434	129	10	396622	54	42	0
+macedonia	860	join-fight	time		480	293	3	82798	83	78	0
+media	860	v0.1.4	time		480	300	5	129944	69	65	0
+media	860	join	time		480	237	4	221904	60	56	0
+media	860	join-fight	time		480	198	9	285059	72	63	0
+armenia	860	v0.1.4	lost	unpaid	72	7	2	42885	4	2	0
+armenia	860	join	lost	unpopular	261	77	4	107946	33	26	0
+armenia	860	join-fight	time		480	146	5	144473	74	67	0
+bithynia	860	v0.1.4	lost	unpopular	229	95	5	206558	42	35	0
+bithynia	860	join	time		480	300	4	40449	93	88	0
+bithynia	860	join-fight	time		480	284	6	122951	96	89	0
+thracia	860	v0.1.4	lost	unpaid	69	8	2	59000	3	0	0
+thracia	860	join	lost	unpaid	69	8	2	59000	3	0	0
+thracia	860	join-fight	lost	unpaid	69	8	2	59000	3	0	0
+numidia	860	v0.1.4	lost	unpaid	154	9	1	49279	8	6	0
+numidia	860	join	lost	unpaid	40	12	0	0	0	0	0
+numidia	860	join-fight	lost	unpaid	40	12	0	0	0	0	0

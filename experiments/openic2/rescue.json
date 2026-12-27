@@ -1,0 +1,23 @@
+{
+  "question": "Should an army of the strategist that is in danger join another army, and fight when it is cornered?",
+  "behaviour": "An army that an enemy within 11 squares would probably destroy stays where it is and is caught.",
+  "prediction": "Fewer armies are destroyed in 100 turns, and the campaigns go no worse.",
+  "counterexample": "An army that is not in danger marches as before.",
+  "note": "Played on 2026-12-27, before OpenIC2 used the lab. The plan was [written down before the first game](https://github.com/diegoami/OpenIC2/blob/66f0706/docs/rescue.md), with a stricter rule than the lab's: the 99% interval for destroyed armies below nothing, cities not lower, wins and lost seats not clearly worse. Both arms met it. The wins were not replayed. The game of `join` that did not finish hit a division by zero of the original, corrected since. `join-fight` is in OpenIC2 from [f7dd73a](https://github.com/diegoami/OpenIC2/commit/f7dd73a), see [the report there](https://github.com/diegoami/OpenIC2/blob/f7dd73a/docs/rescue.md).",
+  "control": "v0.1.4",
+  "candidate": "join-fight",
+  "arms": {
+    "v0.1.4": {"engine": "66f07061483948f3876303809de0463abc511d65"},
+    "join": {"engine": "66f07061483948f3876303809de0463abc511d65", "options": ["--rescue", "m"]},
+    "join-fight": {"engine": "66f07061483948f3876303809de0463abc511d65", "options": ["--rescue", "mc"]}
+  },
+  "options": ["--fixes", "all"],
+  "nationOptions": {
+    "ptolemaic": ["--arm", "purse"],
+    "seleucid": ["--arm", "purse"],
+    "carthage": ["--arm", "purse"]
+  },
+  "nations": ["ptolemaic", "seleucid", "carthage", "rome", "greece", "macedonia", "media", "armenia", "bithynia", "thracia", "numidia"],
+  "seeds": [801, 860],
+  "replay": false
+}
