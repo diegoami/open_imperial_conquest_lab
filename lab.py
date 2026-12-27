@@ -1,0 +1,102 @@
+"""Reproducible paired campaigns. Standard library only."""
+import argparse, concurrent.futures, hashlib, json, os, pathlib, re, subprocess, tempfile
+from pathlib import Path
+from collections import Counter
+
+game=Path('work/game').resolve()
+def digest(path):
+ return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def load(file):
+ spec=json.loads(file.read_text())
+ if not re.fullmatch('[a-f0-9]{40}',spec['engine']): raise ValueError('Pin a full game SHA')
+ if not spec['seeds'] or not all(re.fullmatch('[a-z]+',n) for n in spec['seeds']): raise ValueError('Bad nations')
+ seeds=sum(spec['seeds'].values(),[])
+ if len(set(map(len,spec['seeds'].values())))!=1 or not seeds or len(set(seeds))!=len(seeds) or not all(type(s)==int and 0<s<2**31 for s in seeds): raise ValueError('Need balanced, unique positive seeds')
+ if spec['arms']!=['stock','local','guard'] or spec['control']!='local':raise ValueError('Unsupported design')
+ if spec['information']!='player' or spec['general']!='focus-v3' or spec['computer'] not in ('map','formula') or spec['repeat'] not in ('on','off'):raise ValueError('Invalid profile')
+ return spec
+
+def plan(spec,phase):
+ for n,seeds in spec['seeds'].items():
+  for s in (seeds[:1] if phase=='pilot' else seeds[1:]):
+   for a in (spec['arms'] if phase=='pilot' else ['local','guard']):
+    yield n,s,a
+
+def collect(log):
+ ends={}; attacks=Counter(); fights=[]; metrics=Counter()
+ for line in log.read_text().splitlines():
+  k,t,u,*v=line.split(',')
+  if k=='end':
+   ends[u]=v;attacks[u]=0
+  elif k=='decision':metrics['-'.join(v)]+=1
+  elif k=='desert':metrics['deserters']+=int(v[0])
+  elif k=='outside':metrics['remoteRequests']+=1
+  elif k=='field':
+   foe,initiative,loss,dead=v
+   metrics['battles']+=1;metrics['fieldMen']+=int(loss)
+   if initiative=='True':
+    metrics['lostAttacking']+=int(dead=='True')
+    continue
+   attacks[u]+=1
+   tile,danger,action,prior=ends.get(u,('','','',''))
+   match=next((x.split(':')[1:] for x in prior.split('|') if x.startswith(foe+':')),['']*4)
+   fights.append([t,u,foe,attacks[u],dead,loss,tile,danger,action,*match])
+   metrics['caught']+=int(dead=='True')
+  else:raise ValueError(line)
+ return dict(metrics),fights
+
+def run(cell,spec,root,stamp):
+ n,s,a=cell
+ dest=root/f'{n}-{s}-{a}'
+ if (dest/'result.json').exists():
+  if json.loads((dest/'result.json').read_text())['stamp']!=stamp: raise ValueError('Incompatible resume')
+  return
+ with tempfile.TemporaryDirectory(dir=root) as tmp:
+  p=Path(tmp).resolve()
+  def invoke(name,verify):
+   out=p/(name+'.jsonl')
+   cmd=['dotnet','rendered/lab/IC2.Experiments.dll','observe-strategist','--scenario',spec['scenario'],'--seat',n,'--seed',str(s),'--information',spec['information'],'--battles',spec['general'],'--computer-battles',spec['computer'],'--repeat-turn',spec['repeat'],'--out',str(out)]
+   if verify:cmd+=['--verify-orders',str(p/'win.orders')]
+   with (p/(name+'.log')).open('w') as err:
+    rc=subprocess.run(cmd,cwd=game,env=dict(os.environ,LAB_NATION=n,LAB_ARM=a),stderr=err,stdout=subprocess.PIPE,text=True,timeout=900)
+   if rc.returncode:raise RuntimeError(cell,rc.stdout[-400:],(p/(name+'.log')).read_text()[-1200:])
+   lines=out.read_text().splitlines()
+   return json.loads(lines[0]),json.loads(lines[-1])
+  h,v=invoke('primary',False)
+  if (h['nation'],h['seed'],h['strategist'],h['information'],h['battleInformation'],h['computerBattles'],h['repeatTurn'],h['battles'])!=(n,s,'3','player','player',spec['computer'],spec['repeat']=='on',spec['general']):raise ValueError(h)
+  m,b=collect(p/'primary.log')
+  if m.get('battles',0)!=v['fieldBattles']:raise ValueError(cell)
+  steps=0
+  if v['winner']==n:
+   if invoke('verify',True)!=(h,v):raise ValueError('Replay changed outcome')
+   head,*orders,end=map(json.loads,(p/'win.orders').read_text().splitlines())
+   if head!=h or end!=v or orders[-1]['hash']!=v['finalStateHash']:raise ValueError('Bad journal')
+   steps=len(orders)
+  r=dict(nation=n,seed=s,arm=a,stamp=stamp,source=h['engine']['sourceHash'],verifiedSteps=steps,**v,metrics=m)
+  (p/'result.json').write_text(json.dumps(r)+'\n')
+  (p/'defences.json').write_text(json.dumps(b))
+  p.rename(dest)
+  print(n,s,a,v['cities'],steps,m,flush=True)
+
+def main():
+ parser=argparse.ArgumentParser()
+ parser.add_argument('action',choices=['plan','run','report'])
+ parser.add_argument('--experiment',type=Path,default=Path('experiments/frontier.json'))
+ parser.add_argument('--phase',choices=['pilot','confirm'],default='pilot')
+ parser.add_argument('--output',type=Path,default=Path('work/pilot'))
+ parser.add_argument('--jobs',type=int,default=4)
+ args=parser.parse_args()
+ spec=load(args.experiment)
+ cells=list(plan(spec,args.phase))
+ if not cells:raise ValueError('Empty phase')
+ stamp=dict(plan=digest(args.experiment),engine=spec['engine'],adapter=digest(Path('adapter/Frontier.cs')),hooks=digest(Path('adapter/prepare.py')),phase=args.phase)
+ if args.action=='plan':
+  print(json.dumps(stamp));print(*cells,sep='\n');return
+ if args.action=='report':
+  from report import report
+  report(args.output,cells,stamp);return
+ args.output.mkdir(exist_ok=True,parents=True)
+ with concurrent.futures.ThreadPoolExecutor(args.jobs) as pool:
+  list(pool.map(lambda c:run(c,spec,args.output,stamp),cells))
+if __name__=='__main__':main()

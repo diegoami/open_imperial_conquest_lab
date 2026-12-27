@@ -1,0 +1,46 @@
+"""Install the instrumented adapter in an exported game tree only."""
+from pathlib import Path
+import shutil
+import sys
+root=Path(sys.argv[1])
+if (root/'.git').exists(): raise ValueError('Use a disposable archive')
+def edit(file,old,new):
+ p=root/file
+ s=p.read_text()
+ if s.count(old)!=1: raise ValueError((file,old))
+ p.write_text(s.replace(old,new))
+d='src/IC2.Strategist/'
+shutil.copyfile(Path(__file__).with_name('Frontier.cs'),root/d/'Frontier.cs')
+edit(d+'Strategist.cs','        _held = [.. Homes','        ObserveDefence();\n        _held = [.. Homes')
+edit(d+'Strategist.cs','        var outcome = _seat.Order(verb, json);','''        if (verb == "transfer-money" && json["via_fleet_id"] == null &&
+            json["unit_id"] is JsonNode id && !TownInReach(id.ToString()))
+        {
+            Console.Error.WriteLine($"outside,{_turn},{id},{json["amount"]}");
+            if (_profile != "stock") return false;
+        }
+        var outcome = _seat.Order(verb, json);''')
+edit(d+'Recruiters.cs','                GoRound(army);','                if (!Interrupt(army,"hire")) GoRound(army);')
+edit(d+'Ferries.cs','            _boarding.Add(army.Id);','''            if (Interrupt(army,"ferry")) return;
+            _boarding.Add(army.Id);''')
+edit(d+'March.cs','        var safe = ready.Where','''        int removed = ready.RemoveAll(x => ProjectedDanger(army,town,x.Key));
+        if (removed > 0 && ready.Count == 0)
+        {
+            Console.Error.WriteLine($"decision,{_turn},{army.Id},siege,veto");
+            return false;
+        }
+        var safe = ready.Where''')
+edit('src/IC2.Engine/Economy/QuarterlyEconomySystem.cs','            var billed = MercenaryDesertion.BillArmy(army, ruleset);','''            var billed = MercenaryDesertion.BillArmy(army, ruleset);
+            if (billed.DesertedUnitCount > 0 && army.Nation == Environment.GetEnvironmentVariable("LAB_NATION"))
+                Console.Error.WriteLine($"desert,{state.Calendar.TurnIndex},{army.Id},{army.TotalTroops-(billed.Army?.TotalTroops??0)}");''')
+edit('tools/Experiments/ObserverStrategistRun.cs','            var turn = session.Submit("observer-step");','''            var turn = session.Submit("observer-step");
+            foreach (var b in turn.ObserverBattles)
+            {
+                var r = b.Report;
+                bool won = r.WinnerNationId == nation;
+                if (!won && r.LoserNationId != nation) continue;
+                var own = won ? r.WinnerArmyId : r.LoserArmyId;
+                var enemy = won ? r.LoserArmyId : r.WinnerArmyId;
+                int before = b.AtAttack.ArmyById(own)!.TotalTroops;
+                int after = b.After.ArmyById(own)?.TotalTroops ?? 0;
+                Console.Error.WriteLine($"field,{round},{own},{enemy},{state.ActiveNationId==nation},{before-after},{after==0}");
+            }''')
