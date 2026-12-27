@@ -3,6 +3,7 @@
 import argparse, concurrent.futures, hashlib, json, os, re, subprocess, tempfile
 from pathlib import Path
 from collections import Counter
+from profiles import profiles
 
 game = Path("work/game").resolve()
 
@@ -11,8 +12,22 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def unique_keys(pairs):
+    values = dict(pairs)
+    if len(values) != len(pairs):
+        raise ValueError("Duplicate JSON key")
+    return values
+
+
 def load(file):
-    spec = json.loads(file.read_text())
+    spec = json.loads(file.read_text(), object_pairs_hook=unique_keys)
+    fields = set(
+        "engine scenario information general computer repeat control arms prediction gate seeds candidate profiles openic2 evidence counterexample".split()
+    )
+    if set(spec) - fields:
+        raise ValueError(f"Unknown settings: {sorted(set(spec)-fields)}")
+    if "profiles" in spec and "candidate" not in spec:
+        raise ValueError("Name the candidate for confirmation")
     if not re.fullmatch("[a-f0-9]{40}", spec["engine"]):
         raise ValueError("Pin a full game SHA")
     if not spec["seeds"] or not all(re.fullmatch("[a-z]+", n) for n in spec["seeds"]):
@@ -27,8 +42,7 @@ def load(file):
         raise ValueError("Need balanced, unique positive seeds")
     if spec["scenario"] != "classical-mediterranean":
         raise ValueError("Unsupported scenario")
-    if spec["arms"] != ["stock", "local", "guard"] or spec["control"] != "local":
-        raise ValueError("Unsupported design")
+    profiles(spec)
     if (
         spec["information"] != "player"
         or spec["general"] != "focus-v3"
@@ -42,7 +56,11 @@ def load(file):
 def plan(spec, phase):
     for n, seeds in spec["seeds"].items():
         for s in (seeds[:1] if phase == "pilot" else seeds[1:]):
-            for a in (spec["arms"] if phase == "pilot" else ["local", "guard"]):
+            for a in (
+                spec["arms"]
+                if phase == "pilot"
+                else [spec["control"], spec.get("candidate", "guard")]
+            ):
                 yield n, s, a
 
 
@@ -86,6 +104,7 @@ def collect(log):
 
 def run(cell, spec, root, stamp):
     n, s, a = cell
+    policy = profiles(spec)[a]
     dest = root / f"{n}-{s}-{a}"
     if (dest / "result.json").exists():
         if json.loads((dest / "result.json").read_text())["stamp"] != stamp:
@@ -123,7 +142,11 @@ def run(cell, spec, root, stamp):
                 rc = subprocess.run(
                     cmd,
                     cwd=game,
-                    env=dict(os.environ, LAB_NATION=n, LAB_ARM=a),
+                    env=dict(
+                        os.environ,
+                        LAB_NATION=n,
+                        LAB_POLICY=json.dumps(policy, sort_keys=True),
+                    ),
                     stderr=err,
                     stdout=subprocess.PIPE,
                     text=True,
@@ -137,6 +160,8 @@ def run(cell, spec, root, stamp):
             return json.loads(lines[0]), json.loads(lines[-1])
 
         h, v = invoke("primary", False)
+        if json.loads(h["labPolicy"]) != policy:
+            raise ValueError("Incorrect policy receipt")
         if h["scenario"] != spec["scenario"] or h["mapPeace"] != "auto":
             raise ValueError(h)
         if (
@@ -176,6 +201,7 @@ def run(cell, spec, root, stamp):
             nation=n,
             seed=s,
             arm=a,
+            policy=policy,
             stamp=stamp,
             source=h["engine"]["sourceHash"],
             verifiedSteps=steps,
@@ -202,6 +228,7 @@ def main():
         args.output = Path("work") / args.phase
     spec = load(args.experiment)
     from report import FRONTIER_PLAN
+
     if "gate" in spec and digest(args.experiment) != FRONTIER_PLAN:
         raise ValueError("Remove the historical gate from new plans. RULES.md applies.")
     cells = list(plan(spec, args.phase))
@@ -213,9 +240,12 @@ def main():
         adapter=digest(Path("adapter/Frontier.cs")),
         hooks=digest(Path("adapter/prepare.py")),
         phase=args.phase,
+        control=spec["control"],
+        candidate=spec.get("candidate", "guard"),
     )
     if args.action == "plan":
         print(json.dumps(stamp))
+        print(json.dumps(profiles(spec), indent=2))
         print(*cells, sep="\n")
         return
     if args.action == "report":
@@ -229,7 +259,9 @@ def main():
         pilot = args.output.parent / "pilot"
         verdict = report(pilot, list(plan(spec, "pilot")), dict(stamp, phase="pilot"))
         if not verdict["passed"]:
-            raise ValueError("Pilot did not clear the campaign check. Confirmation seeds remain reserved.")
+            raise ValueError(
+                "Pilot did not clear the campaign check. Confirmation seeds remain reserved."
+            )
     receipt = json.loads((game / "receipt.json").read_text())
     if receipt != {k: stamp[k] for k in ("engine", "adapter", "hooks")}:
         raise ValueError("Rebuild game for this experiment")

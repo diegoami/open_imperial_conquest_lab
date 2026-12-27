@@ -9,7 +9,10 @@ from openic2 import REV, ARMS
 def export(plan, lab, trial, dest):
     spec = load(plan)
     out = []
-    for engine, file, arms in [("OIC", lab, spec["arms"]), ("OpenIC2", trial, ARMS)]:
+    for engine, file, arms in [
+        ("OIC", lab, spec["arms"]),
+        ("OpenIC2", trial, spec.get("openic2", ARMS)),
+    ]:
         cells = {(n, seeds[0], a) for n, seeds in spec["seeds"].items() for a in arms}
         for line in file.read_text().splitlines():
             r = json.loads(line)

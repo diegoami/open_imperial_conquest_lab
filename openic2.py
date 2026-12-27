@@ -54,6 +54,7 @@ def main():
         or spec["scenario"] != "classical-mediterranean"
     ):
         raise ValueError("Unsupported OpenIC2 rules")
+    arms = spec.get("openic2", ARMS)
     data = Path(os.environ["OPENIC2_DATA"]).resolve(strict=True)
     if Path("work/open/revision").read_text().strip() != REV:
         raise ValueError("Wrong OpenIC2 commit")
@@ -61,7 +62,7 @@ def main():
     rows = []
     for n, seeds in spec["seeds"].items():
         s = seeds[0]
-        for a in ARMS:
+        for a in arms:
             path = args.output / f"{n}-{s}-{a}.json"
             if not path.exists():
                 cmd = [
@@ -118,7 +119,7 @@ def main():
         "",
         f"Pinned [OpenIC2](https://github.com/diegoami/OpenIC2/tree/{REV}) with all fixes. Each cell gives outcome and cities. Purse funds mercenaries at town visits. These are native OpenIC2 arms.",
         "",
-        "| Nation | Seed | Baseline | Purse |",
+        f"| Nation | Seed | {arms[0].capitalize()} | {arms[1].capitalize()} |",
         "|---|---:|---|---|",
     ]
     for x, y in zip(rows[::2], rows[1::2]):
@@ -130,7 +131,7 @@ def main():
         "| Arm | Wins | Near | Lost | Mean cities | Verified wins |",
         "|---|---:|---:|---:|---:|---:|",
     ]
-    for a in ARMS:
+    for a in arms:
         rr = [r for r in rows if r["arm"] == a]
         lines.append(
             f"| {a} | {sum(r['outcome']=='WON' for r in rr)} | {sum(r['outcome']=='time' and 300<=r['cities']<=333 for r in rr)} | {sum(r['outcome']=='lost' for r in rr)} | {sum(r['cities'] for r in rr)/len(rr):.2f} | {sum(r['verifiedTurns']>0 for r in rr)} |"

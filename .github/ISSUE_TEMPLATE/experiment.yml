@@ -28,3 +28,8 @@ body:
     id: nation
     attributes:
       label: Nations of particular interest
+  - type: textarea
+    id: profiles
+    attributes:
+      label: Behaviour profiles to compare
+      description: Optional. Name a committed JSON plan or describe the control, candidate and switches. See PROFILES.md.

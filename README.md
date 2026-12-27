@@ -4,6 +4,8 @@ Headless, paired campaign trials for [Open Imperial Conquest](https://github.com
 
 [Trial definition](experiments/frontier.json) · [OpenIC2 handoff](OPENIC2.md) · [How to read the measurements](METHODS.md)
 
+[Configure alternative behaviours](PROFILES.md) · [Runnable JSON example](experiments/smoke.json)
+
 ## Propose an experiment
 
 [Open an experiment issue](https://github.com/diegoami/open_imperial_conquest_lab/issues/new?template=experiment.yml) · [Decision rule](RULES.md) · [Session instructions](AGENTS.md)

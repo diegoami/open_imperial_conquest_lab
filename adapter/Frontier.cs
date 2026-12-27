@@ -2,7 +2,13 @@ namespace IC2.Experiments;
 
 public sealed partial class Strategist
 {
-    private readonly string _profile = Environment.GetEnvironmentVariable("LAB_ARM") ?? "stock";
+    private sealed record Policy(bool localPayments, bool siegeProjection,
+        bool protectRecruiters, bool protectFerries, bool immediateJoin,
+        bool counterattack, double siegeSurvival, double siegeRetention, double counterWin);
+
+    private readonly Policy _policy = System.Text.Json.JsonSerializer.Deserialize<Policy>(
+        Environment.GetEnvironmentVariable("LAB_POLICY") ?? throw new InvalidOperationException("Missing lab policy"))
+        ?? throw new InvalidOperationException("Invalid lab policy");
 
     // The Strategist issues direct transfers only. The fleet purse is a different source.
     private bool TownInReach(string id)
@@ -14,7 +20,7 @@ public sealed partial class Strategist
 
     private bool ProjectedDanger(Stack army, CityFact town, int tile)
     {
-        if (_profile != "guard" || town.Id == _gather) return false;
+        if (!_policy.siegeProjection || town.Id == _gather) return false;
         // Approximate the original 1..15% attrition from the two visible strengths.
         var ratio = Math.Clamp(6.0 * town.Defence / Math.Max(1, army.Siege), 1, 15);
         var now = Roster(army);
@@ -25,11 +31,12 @@ public sealed partial class Strategist
             && Risk(FocusForecast.Estimate(projected,Roster(e),false,UseFocusV3)));
     }
 
-    private static bool Risk(FocusForecast odds) => odds.Win < 0.55 || odds.OwnRetained < 0.25;
+    private bool Risk(FocusForecast odds) => odds.Win < _policy.siegeSurvival || odds.OwnRetained < _policy.siegeRetention;
 
     private bool Interrupt(Stack army, string role)
     {
-        if (_profile != "guard" || !Threatened(army.Tile,army)) return false;
+        bool enabled = role == "hire" ? _policy.protectRecruiters : _policy.protectFerries;
+        if (!enabled || !Threatened(army.Tile,army)) return false;
         var reach = Reach(army);
         void Finish(string reason)
         {
@@ -40,7 +47,7 @@ public sealed partial class Strategist
             Tally(army,reason);
             Console.Error.WriteLine($"decision,{_turn},{army.Id},{role},{reason}");
         }
-        foreach (var mate in Mine.Where(b => b.Id != army.Id && !_reserved.Contains(b.Id)
+        foreach (var mate in Mine.Where(b => _policy.immediateJoin && b.Id != army.Id && !_reserved.Contains(b.Id)
             && !_recruiters.Contains(b.Id) && b.Moves == 0 && b.Units + army.Units <= 20
             && b.Troops + army.Troops <= settings.StackMen && !Threatened(b.Tile,b))
             .OrderByDescending(b => b.Troops).ThenBy(b => b.Id,StringComparer.Ordinal))
@@ -79,7 +86,7 @@ public sealed partial class Strategist
         foreach (var e in enemies.OrderByDescending(e => Forecast(army,e,true).OwnRetained))
         {
             var odds = Forecast(army,e,true);
-            if (odds.OwnRetained <= hold || odds.Win < 0.35) break;
+            if (!_policy.counterattack || odds.OwnRetained <= hold || odds.Win < _policy.counterWin) break;
             var step = reach.Where(x => x.Value < army.Moves && _map.Distance(x.Key,e.Tile)==1)
                 .OrderBy(x=>x.Value).ThenBy(x=>x.Key).Select(x=>x.Key).FirstOrDefault(-1);
             if (step < 0) continue;

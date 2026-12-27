@@ -1,0 +1,52 @@
+# Configuring behaviour experiments
+
+Use [smoke.json](experiments/smoke.json) to check the plumbing on a known Media opening. This pilot has no confirmation seeds. For a real comparison, save a new JSON file in `experiments/`. Use the same game and build for every arm. Choose meaningful names. The runner resolves each name to switches and thresholds before loading a campaign. The game has no new player settings.
+
+For example, replace the control, candidate, arms and profiles in the sample with the following fields to test two mission changes separately. Keep the same payment rule in every arm.
+
+```json
+{
+  "control": "town-only",
+  "candidate": "protect-hiring",
+  "arms": ["town-only", "protect-hiring", "protect-boarding", "both-missions"],
+  "profiles": {
+    "town-only": {"localPayments": true},
+    "protect-hiring": {"localPayments": true, "protectRecruiters": true},
+    "protect-boarding": {"localPayments": true, "protectFerries": true},
+    "both-missions": {
+      "localPayments": true, "protectFerries": true, "protectRecruiters": true,
+      "immediateJoin": true, "counterattack": true, "counterWin": 0.45
+    }
+  },
+  "openic2": ["baseline", "purse"]
+}
+```
+
+All arms enter the pilot on the first seed for each nation. Only the named candidate and control use the remaining seeds, after the pilot passes. Pick the candidate before play. The comparison table includes the exploratory alternatives. Keep a balanced list of unique positive integer seeds per nation. Record the prediction, evidence and counterexample in the plan. Follow [RULES.md](RULES.md).
+
+| OIC option | Default | Effect |
+|---|---|---|
+| localPayments | false | Require an eligible adjacent town for direct treasury transfers. |
+| siegeProjection | false | Check the projected post-siege force on immediate attack squares. |
+| siegeSurvival | 0.55 | Minimum forecast defensive victory chance for siege projection. |
+| siegeRetention | 0.25 | Minimum expected fraction retained for siege projection. |
+| protectRecruiters | false | Interrupt a threatened hiring party before its normal route. |
+| protectFerries | false | Interrupt a threatened land army before its ferry assignment. |
+| immediateJoin | true | Allow an interrupted party to join a compatible spent army immediately. |
+| counterattack | true | Allow a trapped interrupted party to try a counterattack. |
+| counterWin | 0.35 | Minimum chance for that counterattack, which must also improve expected retention. |
+
+Use JSON booleans and numeric probabilities between 0 and 1. Omitted keys use [the defaults](profiles.py). No profile inherits from the control. Thresholds affect their named behaviours only. The strategy code lives in [Frontier.cs](adapter/Frontier.cs). Add a new decision there and register its option in profiles.py. Rebuild for a code change. Changing only the JSON requires no rebuild for the same pinned revision.
+
+The independent OpenIC2 adapter takes exactly two native arms from `baseline`, `purse`, `caution`, `roles`, `both`, `specialists`, `combined`, `zero` and `one`. It calls the pinned OpenIC2.Trial executable. The OIC switches do not alter OpenIC2. Never pool scores between engines.
+
+## Commands
+
+```sh
+python lab.py plan --experiment experiments/smoke.json
+python build.py ../imperial_conquest_2 --experiment experiments/smoke.json
+python lab.py run --experiment experiments/smoke.json --output work/smoke/pilot
+python lab.py report --experiment experiments/smoke.json --output work/smoke/pilot
+```
+
+For experiments with fresh confirmation seeds use the same commands for run and report with `--phase confirm --output work/NAME/confirm` alongside `work/NAME/pilot`. The output path must be fresh when a configuration changes. Resume checks the plan and code digests. The resolved policy travels with each primary and replay header and each OIC result. Historical Frontier records predate profile receipts.

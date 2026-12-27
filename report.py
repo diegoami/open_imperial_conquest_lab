@@ -97,7 +97,15 @@ def report(root, cells, stamp):
         raise ValueError("Mixed engine sources")
     confirm = stamp["phase"] == "confirm"
     historical = stamp.get("plan") == FRONTIER_PLAN
-    verdict = pair(rows, "local", "guard", confirm, historical=historical)
+    control, candidate = stamp.get("control", "local"), stamp.get("candidate", "guard")
+    verdict = pair(rows, control, candidate, confirm, historical=historical)
+    if not historical:
+        verdict.update(control=control, candidate=candidate)
+        if not confirm:
+            verdict["comparisons"] = {
+                a: pair(rows, control, a)
+                for a in sorted({r["arm"] for r in rows} - {control})
+            }
     out = root / "tables"
     out.mkdir(exist_ok=True)
     (out / "results.jsonl").write_text(
@@ -112,7 +120,7 @@ def report(root, cells, stamp):
         w.writerows(battles)
     arms = list(dict.fromkeys(r["arm"] for r in rows))
     lines = [
-        "# Frontier " + stamp["phase"],
+        ("# Frontier " if historical else "# Campaign ") + stamp["phase"],
         "",
         f"Game {stamp['engine']} · {len(rows)} campaigns · {sum(r['verifiedSteps']>0 for r in rows)} wins verified over {sum(r['verifiedSteps'] for r in rows):,} replay steps.",
         "",
@@ -142,7 +150,7 @@ def report(root, cells, stamp):
     lines.extend(
         [
             "",
-            "## Guard against local",
+            f"## {candidate.capitalize()} against {control}",
             "",
             f"{verdict['pairs']} pairs, {verdict['wonBoth']} wins in both, {verdict['gained']} gained, {verdict['lost']} given up and {verdict['neither']} wins in neither. Mean city difference {verdict['cityDelta']:+.2f}. Gate {'passed' if verdict['passed'] else 'failed'}.",
         ]

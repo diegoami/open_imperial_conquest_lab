@@ -27,6 +27,7 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest -v
       - run: python lab.py plan
+      - run: python lab.py plan --experiment experiments/smoke.json
   trial:
     needs: verify
     if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'

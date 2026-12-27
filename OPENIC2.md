@@ -1,6 +1,6 @@
 # Sharing trials with OpenIC2
 
-Use the lab directly from either project. No changes are needed in OpenIC2. The [first suite](experiments/frontier.json) gives one pilot opening per nation and three reserved confirmation openings. For independent exploration, use new seeds. The OpenIC2 adapter runs **only the pilot**.
+See [configuration options](PROFILES.md) for native OpenIC2 trial arms. Use the lab directly from either project. No changes are needed in OpenIC2. The [first suite](experiments/frontier.json) gives one pilot opening per nation and three reserved confirmation openings. For independent exploration, use new seeds. The OpenIC2 adapter runs **only the pilot**.
 
 ## Local run
 

@@ -193,3 +193,40 @@ class LabTests(unittest.TestCase):
         self.assertIn("fewer wins", report.pair(rows, "local", "guard")["review"])
         with self.assertRaisesRegex(ValueError, "Duplicate"):
             report.pair(rows + [rows[0]], "local", "guard")
+
+    def test_named_profiles_and_confirmation(self):
+        spec = dict(
+            self.spec,
+            arms=["basic", "only-ferry", "all"],
+            control="basic",
+            candidate="only-ferry",
+            profiles={
+                "basic": {},
+                "only-ferry": {"protectFerries": True, "counterWin": 0.44},
+                "all": {"protectRecruiters": True, "protectFerries": True},
+            },
+            openic2=["baseline", "roles"],
+        )
+        spec.pop("gate")
+        path = self.root / "spec"
+        path.write_text(json.dumps(spec))
+        normalized = lab.profiles(lab.load(path))
+        self.assertTrue(normalized["only-ferry"]["protectFerries"])
+        self.assertFalse(normalized["only-ferry"]["protectRecruiters"])
+        self.assertEqual(normalized["only-ferry"]["counterWin"], 0.44)
+        self.assertEqual(
+            {a for n, s, a in lab.plan(spec, "confirm")}, {"basic", "only-ferry"}
+        )
+        for options in (
+            {"typo": 1},
+            {"counterWin": -0.1},
+            {"protectFerries": 1},
+            {"siegeRetention": True},
+        ):
+            spec["profiles"]["basic"] = options
+            path.write_text(json.dumps(spec))
+            with self.assertRaises(ValueError):
+                lab.load(path)
+        path.write_text('{"engine":1,"engine":2}')
+        with self.assertRaisesRegex(ValueError, "Duplicate"):
+            lab.load(path)
