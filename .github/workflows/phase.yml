@@ -1,0 +1,89 @@
+name: Run a campaign phase
+on:
+  workflow_call:
+    inputs:
+      plan: {required: true, type: string}
+      phase: {required: true, type: string}
+      matrix: {required: true, type: string}
+      revision: {required: true, type: string}
+    outputs:
+      passed:
+        value: ${{ jobs.collect.outputs.passed }}
+permissions:
+  contents: read
+env:
+  PLAN: ${{ inputs.plan }}
+  PHASE: ${{ inputs.phase }}
+jobs:
+  campaigns:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: ${{ fromJSON(inputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '10.0.x'
+      - uses: actions/checkout@v6
+        with:
+          repository: diegoami/imperial_conquest_2
+          path: work/source
+          ref: ${{ inputs.revision }}
+          persist-credentials: false
+      - if: inputs.phase == 'confirm'
+        uses: actions/download-artifact@v5
+        with:
+          pattern: cells-pilot-*
+          merge-multiple: true
+          path: work/pilot
+      - run: python build.py work/source --experiment "$PLAN"
+      - name: Play campaigns and verify winners
+        run: |
+          python lab.py run --experiment "$PLAN" --phase "$PHASE" \
+            --shard ${{ matrix.shard }} --shards ${{ strategy.job-total }} --jobs 2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cells-${{ inputs.phase }}-${{ matrix.shard }}
+          path: work/${{ inputs.phase }}/
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 30
+  collect:
+    needs: campaigns
+    runs-on: ubuntu-latest
+    outputs:
+      passed: ${{ steps.report.outputs.passed }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v5
+        with:
+          pattern: cells-${{ inputs.phase }}-*
+          merge-multiple: true
+          path: work/${{ inputs.phase }}
+      - id: report
+        run: |
+          python lab.py report --experiment "$PLAN" --phase "$PHASE" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "passed=$(jq -r .passed work/$PHASE/tables/decision.json)" >> "$GITHUB_OUTPUT"
+          cp "$PLAN" "work/$PHASE/tables/experiment.json"
+          echo "$GITHUB_SHA" > "work/$PHASE/tables/lab-commit.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tables-${{ inputs.phase }}
+          path: work/${{ inputs.phase }}/tables/
+          overwrite: true
+          if-no-files-found: error

@@ -4,8 +4,12 @@ on:
     inputs:
       experiment:
         description: Committed trial definition
-        default: experiments/frontier.json
+        default: experiments/smoke.json
         required: true
+      shards:
+        description: Parallel campaign groups (1 to 16)
+        type: number
+        default: 4
       confirm:
         description: Run confirmation only if the pilot passes
         type: boolean
@@ -18,63 +22,83 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    outputs:
+      plan: ${{ steps.resolve.outputs.plan }}
+      revision: ${{ steps.resolve.outputs.revision }}
+      pilot: ${{ steps.resolve.outputs.pilot }}
+      confirm: ${{ steps.resolve.outputs.confirm }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python -m unittest -v
-      - run: python lab.py plan
-      - run: python lab.py plan --experiment experiments/smoke.json
-  trial:
+      - run: |
+          for plan in experiments/*.json; do
+            python lab.py plan --experiment "$plan"
+          done
+      - id: resolve
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          BEFORE: ${{ github.event.before }}
+          PLAN: ${{ inputs.experiment }}
+          SHARDS: ${{ inputs.shards }}
+        run: python ci_plan.py
+  pilot:
     needs: verify
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    if: needs.verify.outputs.plan != ''
+    uses: ./.github/workflows/phase.yml
+    with:
+      phase: pilot
+      plan: ${{ needs.verify.outputs.plan }}
+      matrix: ${{ needs.verify.outputs.pilot }}
+      revision: ${{ needs.verify.outputs.revision }}
+  confirm:
+    needs: [verify, pilot]
+    if: >-
+      needs.pilot.outputs.passed == 'true' && needs.verify.outputs.confirm != '[]' &&
+      (inputs.confirm || (github.event_name == 'push' && startsWith(needs.verify.outputs.plan, 'experiments/issue-')))
+    uses: ./.github/workflows/phase.yml
+    with:
+      phase: confirm
+      plan: ${{ needs.verify.outputs.plan }}
+      matrix: ${{ needs.verify.outputs.confirm }}
+      revision: ${{ needs.verify.outputs.revision }}
+  publish:
+    needs: [verify, pilot, confirm]
+    if: >-
+      always() && needs.pilot.result == 'success' &&
+      (needs.confirm.result == 'success' || needs.confirm.result == 'skipped')
     runs-on: ubuntu-latest
-    timeout-minutes: 150
-    env:
-      PLAN: ${{ inputs.experiment }}
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
-          persist-credentials: false
-      - uses: actions/setup-python@v5
+          ref: results
+      - uses: actions/download-artifact@v5
         with:
-          python-version: '3.12'
-      - uses: actions/setup-dotnet@v4
-        with:
-          dotnet-version: '10.0.x'
-      - name: Validate experiment and resolve game commit
-        id: spec
+          pattern: tables-*
+          path: ${{ runner.temp }}/reports
+      - name: Append verified summaries
+        env:
+          PLAN: ${{ needs.verify.outputs.plan }}
         run: |
-          [[ "$PLAN" =~ ^experiments/[a-z0-9-]+\.json$ ]]
-          python lab.py plan --experiment "$PLAN"
-          echo "revision=$(jq -r .engine "$PLAN")" >> "$GITHUB_OUTPUT"
-      - uses: actions/checkout@v4
-        with:
-          repository: diegoami/imperial_conquest_2
-          path: work/source
-          ref: ${{ steps.spec.outputs.revision }}
-          persist-credentials: false
-      - name: Build and compare pilot
-        run: |
-          python build.py work/source --experiment "$PLAN"
-          python lab.py run --experiment "$PLAN" --jobs 2
-          python lab.py report --experiment "$PLAN" >> "$GITHUB_STEP_SUMMARY"
-      - name: Confirm if eligible
-        if: inputs.confirm
-        run: |
-          if jq -e .passed work/pilot/tables/decision.json; then
-            python lab.py run --experiment "$PLAN" --phase confirm --jobs 2
-            python lab.py report --experiment "$PLAN" --phase confirm >> "$GITHUB_STEP_SUMMARY"
-          fi
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: campaigns-${{ github.run_id }}-${{ github.run_attempt }}
-          path: |
-            work/pilot/
-            work/confirm/
-            experiments/
-          retention-days: 30
+          target="runs/$(basename "$PLAN" .json)/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          test ! -e "$target"
+          mkdir -p "$target"
+          for phase in pilot confirm; do
+            src="$RUNNER_TEMP/reports/tables-$phase"
+            if [[ "$phase" == confirm && "${{ needs.confirm.result }}" == skipped ]]; then continue; fi
+            mkdir "$target/$phase"
+            cp "$src"/{README.md,results.jsonl,defences.csv,decision.json,experiment.json,lab-commit.txt} "$target/$phase/"
+          done
+          git config user.name github-actions
+          git config user.email github-actions[bot]@users.noreply.github.com
+          git add "$target"
+          git commit -m "Record $target at $GITHUB_SHA"
+          git push origin HEAD:results || (git pull --rebase origin results && git push origin HEAD:results)
+          echo "[Permanent results]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/tree/results/$target)" >> "$GITHUB_STEP_SUMMARY"

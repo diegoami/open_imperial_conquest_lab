@@ -1,0 +1,66 @@
+"""Resolve a reviewed plan from main, never from free-form issue content."""
+
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+
+from lab import load, plan
+
+
+def choose(paths):
+    issues = [
+        p for p in paths if re.fullmatch(r"experiments/issue-[1-9][0-9]*\.json", p)
+    ]
+    if len(issues) > 1:
+        raise ValueError("Merge one new issue plan per push. Dispatch each manually.")
+    if issues:
+        return issues[0]
+    if any(
+        p.startswith(
+            ("adapter/", ".github/workflows/compare", ".github/workflows/phase")
+        )
+        or p
+        in {
+            "experiments/smoke.json",
+            "lab.py",
+            "profiles.py",
+            "build.py",
+            "report.py",
+            "ci_plan.py",
+        }
+        for p in paths
+    ):
+        return "experiments/smoke.json"
+    return ""
+
+
+def main():
+    request = os.environ.get("PLAN", "")
+    if not request:
+        before = os.environ["BEFORE"]
+        after = os.environ["GITHUB_SHA"]
+        paths = subprocess.check_output(
+            ["git", "diff", "--name-only", "--diff-filter=AM", before, after], text=True
+        ).splitlines()
+        request = choose(paths)
+    if not request:
+        return
+    if not re.fullmatch(r"experiments/[a-z0-9-]+\.json", request):
+        raise ValueError("Expected experiments/name.json")
+    spec = load(Path(request))
+    shards = int(os.environ.get("SHARDS") or 4)
+    if not 1 <= shards <= 16:
+        raise ValueError("Choose 1 to 16 shards")
+    with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+        print("plan=" + request, file=out)
+        print("revision=" + spec["engine"], file=out)
+        for phase in ("pilot", "confirm"):
+            count = len(list(plan(spec, phase)))
+            size = min(count, shards)
+            print(phase + "=" + json.dumps(list(range(size))), file=out)
+
+
+if __name__ == "__main__":
+    main()

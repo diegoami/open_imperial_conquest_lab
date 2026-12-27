@@ -64,6 +64,12 @@ def plan(spec, phase):
                 yield n, s, a
 
 
+def partition(cells, index, count):
+    if not 0 <= index < count <= len(cells):
+        raise ValueError("Invalid or empty shard")
+    return cells[index::count]
+
+
 def collect(log):
     ends = {}
     attacks = Counter()
@@ -223,6 +229,8 @@ def main():
     parser.add_argument("--phase", choices=["pilot", "confirm"], default="pilot")
     parser.add_argument("--output", type=Path, default=None)
     parser.add_argument("--jobs", type=int, default=4)
+    parser.add_argument("--shard", type=int, default=0)
+    parser.add_argument("--shards", type=int, default=1)
     args = parser.parse_args()
     if args.output is None:
         args.output = Path("work") / args.phase
@@ -234,6 +242,9 @@ def main():
     cells = list(plan(spec, args.phase))
     if not cells:
         raise ValueError("Empty phase")
+    if args.action == "report" and (args.shards != 1 or args.shard != 0):
+        raise ValueError("Only report complete grids")
+    cells = partition(cells, args.shard, args.shards)
     stamp = dict(
         plan=digest(args.experiment),
         engine=spec["engine"],
