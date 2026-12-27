@@ -95,7 +95,7 @@ def report(root, cells, stamp):
         )
     if len({r["source"] for r in rows}) != 1:
         raise ValueError("Mixed engine sources")
-    confirm = stamp["phase"] == "confirm"
+    confirm = stamp["phase"] in ("confirm", "fixed")
     historical = stamp.get("plan") == FRONTIER_PLAN
     control, candidate = stamp.get("control", "local"), stamp.get("candidate", "guard")
     verdict = pair(rows, control, candidate, confirm, historical=historical)
