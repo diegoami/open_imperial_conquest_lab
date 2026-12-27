@@ -25,6 +25,7 @@ jobs:
     outputs:
       plan: ${{ steps.resolve.outputs.plan }}
       revision: ${{ steps.resolve.outputs.revision }}
+      first: ${{ steps.resolve.outputs.first }}
       pilot: ${{ steps.resolve.outputs.pilot }}
       confirm: ${{ steps.resolve.outputs.confirm }}
     steps:
@@ -52,7 +53,7 @@ jobs:
     if: needs.verify.outputs.plan != ''
     uses: ./.github/workflows/phase.yml
     with:
-      phase: pilot
+      phase: ${{ needs.verify.outputs.first }}
       plan: ${{ needs.verify.outputs.plan }}
       matrix: ${{ needs.verify.outputs.pilot }}
       revision: ${{ needs.verify.outputs.revision }}
@@ -81,8 +82,8 @@ jobs:
           ref: results
       - uses: actions/download-artifact@v5
         with:
-          name: tables-pilot
-          path: ${{ runner.temp }}/reports/tables-pilot
+          name: tables-${{ needs.verify.outputs.first }}
+          path: ${{ runner.temp }}/reports/tables-${{ needs.verify.outputs.first }}
       - if: needs.confirm.result == 'success'
         uses: actions/download-artifact@v5
         with:
@@ -95,7 +96,7 @@ jobs:
           target="runs/$(basename "$PLAN" .json)/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
           test ! -e "$target"
           mkdir -p "$target"
-          for phase in pilot confirm; do
+          for phase in "${{ needs.verify.outputs.first }}" confirm; do
             src="$RUNNER_TEMP/reports/tables-$phase"
             if [[ "$phase" == confirm && "${{ needs.confirm.result }}" == skipped ]]; then continue; fi
             mkdir "$target/$phase"

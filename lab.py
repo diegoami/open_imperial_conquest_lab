@@ -22,7 +22,7 @@ def unique_keys(pairs):
 def load(file):
     spec = json.loads(file.read_text(), object_pairs_hook=unique_keys)
     fields = set(
-        "engine scenario information general computer repeat control arms prediction gate seeds candidate profiles openic2 evidence counterexample".split()
+        "engine scenario information general computer repeat control arms prediction gate seeds candidate profiles openic2 evidence counterexample fixed".split()
     )
     if set(spec) - fields:
         raise ValueError(f"Unknown settings: {sorted(set(spec)-fields)}")
@@ -53,9 +53,16 @@ def load(file):
     return spec
 
 
+def first_phase(spec):
+    return "fixed" if spec.get("fixed") else "pilot"
+
+
 def plan(spec, phase):
+    """A fixed trial plays control and candidate on every seed. No small pilot decides whether it goes on."""
+    if bool(spec.get("fixed")) != (phase == "fixed"):
+        raise ValueError("Use --phase fixed for plans that say fixed, and only for those")
     for n, seeds in spec["seeds"].items():
-        for s in (seeds[:1] if phase == "pilot" else seeds[1:]):
+        for s in ({"pilot": seeds[:1], "confirm": seeds[1:], "fixed": seeds}[phase]):
             for a in (
                 spec["arms"]
                 if phase == "pilot"
@@ -226,15 +233,16 @@ def main():
     parser.add_argument(
         "--experiment", type=Path, default=Path("experiments/frontier.json")
     )
-    parser.add_argument("--phase", choices=["pilot", "confirm"], default="pilot")
+    parser.add_argument("--phase", choices=["pilot", "confirm", "fixed"])
     parser.add_argument("--output", type=Path, default=None)
     parser.add_argument("--jobs", type=int, default=4)
     parser.add_argument("--shard", type=int, default=0)
     parser.add_argument("--shards", type=int, default=1)
     args = parser.parse_args()
+    spec = load(args.experiment)
+    args.phase = args.phase or first_phase(spec)
     if args.output is None:
         args.output = Path("work") / args.phase
-    spec = load(args.experiment)
     from report import FRONTIER_PLAN
 
     if "gate" in spec and digest(args.experiment) != FRONTIER_PLAN:

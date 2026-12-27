@@ -16,6 +16,15 @@ class LabTests(unittest.TestCase):
         self.assertEqual((len(pilot), len(hold)), (18, 36))
         self.assertFalse({x[1] for x in pilot} & {x[1] for x in hold})
 
+    def test_fixed_trial_plays_every_seed(self):
+        spec = lab.load(Path("experiments/guard-large.json"))
+        cells = list(lab.plan(spec, "fixed"))
+        self.assertEqual((len(cells), len(set(cells))), (480, 480))
+        self.assertFalse({c[1] for c in cells} & set(sum(self.spec["seeds"].values(), [])))
+        for phase, plan in (("pilot", spec), ("confirm", spec), ("fixed", self.spec)):
+            with self.assertRaises(ValueError):
+                list(lab.plan(plan, phase))
+
     def test_repeated_seed(self):
         path = self.root / "spec"
         self.spec["seeds"]["rome"] = self.spec["seeds"]["media"]

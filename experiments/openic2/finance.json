@@ -1,0 +1,57 @@
+{
+  "question": "Should the strategist keep enough credit to lose its three largest towns, and hold its tax rate steady?",
+  "behaviour": "A small nation borrows most of its credit in the first turns. The debt limit falls with every lost town, so its leader is deposed for the debt soon after losing one.",
+  "prediction": "Fewer seats fall to debt and fewer seats are lost in all, with at least as many wins and cities.",
+  "counterexample": "A nation at the largest debt anyone may have, whose wealth allows far more, loses no credit with a town and borrows as before.",
+  "note": "The candidate is the best of eight variants in development games with six small nations (seeds 1001 to 1010, the best three also 1011 to 1030). In 180 pairs it lost 78 seats against 96, 11 against 65 of them to debt and 46 against 18 to conquest, and held 10 cities more, with a standard error of 8. Being the best of several flatters it, so only the games below count. Besides the lab's campaign check, the change goes into OpenIC2 only if no nation with a win in the control loses more seats and wins fewer games.",
+  "control": "v0.1.5-dev",
+  "candidate": "reserve3-steady",
+  "arms": {
+    "v0.1.5-dev": {
+      "engine": "934b2f28c5422304aafa988301bb29e7576283b8"
+    },
+    "reserve3-steady": {
+      "engine": "934b2f28c5422304aafa988301bb29e7576283b8",
+      "options": [
+        "--reserve",
+        "3",
+        "--steady-tax"
+      ]
+    }
+  },
+  "options": [
+    "--fixes",
+    "all"
+  ],
+  "nationOptions": {
+    "ptolemaic": [
+      "--arm",
+      "purse"
+    ],
+    "seleucid": [
+      "--arm",
+      "purse"
+    ],
+    "carthage": [
+      "--arm",
+      "purse"
+    ]
+  },
+  "nations": [
+    "ptolemaic",
+    "seleucid",
+    "carthage",
+    "rome",
+    "greece",
+    "macedonia",
+    "media",
+    "armenia",
+    "bithynia",
+    "thracia",
+    "numidia"
+  ],
+  "seeds": [
+    2001,
+    2060
+  ]
+}

@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 import subprocess
 
-from lab import load, plan
+from lab import first_phase, load, plan
 
 
 def choose(paths):
@@ -56,10 +56,13 @@ def main():
     with open(os.environ["GITHUB_OUTPUT"], "a") as out:
         print("plan=" + request, file=out)
         print("revision=" + spec["engine"], file=out)
-        for phase in ("pilot", "confirm"):
-            count = len(list(plan(spec, phase)))
+        first = first_phase(spec)
+        print("first=" + first, file=out)
+        for phase, name in ((first, "pilot"), ("confirm", "confirm")):
+            # A fixed trial has one phase and no confirmation.
+            count = 0 if first == "fixed" and name == "confirm" else len(list(plan(spec, phase)))
             size = min(count, shards)
-            print(phase + "=" + json.dumps(list(range(size))), file=out)
+            print(name + "=" + json.dumps(list(range(size))), file=out)
 
 
 if __name__ == "__main__":
