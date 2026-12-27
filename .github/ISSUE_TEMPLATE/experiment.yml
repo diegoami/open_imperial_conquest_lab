@@ -1,0 +1,30 @@
+name: Experiment
+description: Investigate an AI decision on paired campaign seeds
+title: "[Experiment] "
+body:
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - Open Imperial Conquest
+        - OpenIC2
+        - Both engines, reported separately
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: What decision should change?
+      description: Describe the situation and what a human would do. Include a seed or turn if known. Keep original files and saves private.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What would demonstrate improvement?
+      description: Include an opposite case where the current choice is right and any regression to watch for.
+  - type: input
+    id: nation
+    attributes:
+      label: Nations of particular interest

@@ -20,9 +20,15 @@ def stats(rows):
     )
 
 
-def pair(rows, control, variant, confirm=False):
+# Only this exact published plan keeps the original superiority requirement.
+FRONTIER_PLAN = "fbcea795ef73963ba0a3109d4f91aaa4fda0e405e2e64893fa15295ed32d1cb1"
+
+
+def pair(rows, control, variant, confirm=False, *, historical=False):
     left = {(r["nation"], r["seed"]): r for r in rows if r["arm"] == control}
     right = {(r["nation"], r["seed"]): r for r in rows if r["arm"] == variant}
+    if len(left) + len(right) != sum(r["arm"] in (control, variant) for r in rows):
+        raise ValueError("Duplicate observations")
     if left.keys() != right.keys() or not left:
         raise ValueError("Unpaired observations")
     diffs = [right[k]["cities"] - x["cities"] for k, x in left.items()]
@@ -37,12 +43,28 @@ def pair(rows, control, variant, confirm=False):
         if len(diffs) > 1
         else None
     )
-    passed = (
+    historical_pass = (
         (b[0] > a[0] and b[2] <= a[2] and lower is not None and lower > 0)
         if confirm
         else (b[0] >= a[0] and b[2] <= a[2] and delta > 0)
     )
+    flags = []
+    if b[0] < a[0]:
+        flags.append("fewer wins")
+    if b[2] > a[2]:
+        flags.append("more lost seats")
+    if delta < 0:
+        flags.append("lower mean cities")
     return dict(
+        **(
+            {}
+            if historical
+            else {
+                "policy": "non-regression",
+                "review": flags,
+                "behaviourReviewRequired": True,
+            }
+        ),
         pairs=len(diffs),
         wonBoth=flips[True, True],
         gained=flips[False, True],
@@ -50,7 +72,7 @@ def pair(rows, control, variant, confirm=False):
         neither=flips[False, False],
         cityDelta=delta,
         lower=lower if confirm else None,
-        passed=passed,
+        passed=historical_pass if historical else not flags,
     )
 
 
@@ -74,7 +96,8 @@ def report(root, cells, stamp):
     if len({r["source"] for r in rows}) != 1:
         raise ValueError("Mixed engine sources")
     confirm = stamp["phase"] == "confirm"
-    verdict = pair(rows, "local", "guard", confirm)
+    historical = stamp.get("plan") == FRONTIER_PLAN
+    verdict = pair(rows, "local", "guard", confirm, historical=historical)
     out = root / "tables"
     out.mkdir(exist_ok=True)
     (out / "results.jsonl").write_text(
@@ -124,7 +147,14 @@ def report(root, cells, stamp):
             f"{verdict['pairs']} pairs, {verdict['wonBoth']} wins in both, {verdict['gained']} gained, {verdict['lost']} given up and {verdict['neither']} wins in neither. Mean city difference {verdict['cityDelta']:+.2f}. Gate {'passed' if verdict['passed'] else 'failed'}.",
         ]
     )
-    if confirm:
+    if not historical:
+        if verdict["review"]:
+            lines.append("Review needed for " + ", ".join(verdict["review"]) + ".")
+        else:
+            lines.append(
+                "No observed aggregate regression. Review behaviour evidence and nation results before recommending adoption."
+            )
+    if confirm and verdict["lower"] is not None:
         lines.append(f"Lower bound {verdict['lower']:.2f} cities.")
     lines.extend(
         [

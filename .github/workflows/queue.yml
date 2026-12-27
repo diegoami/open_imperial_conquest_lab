@@ -1,0 +1,24 @@
+name: Queue experiment
+on:
+  issues:
+    types: [opened, labeled]
+permissions:
+  issues: write
+jobs:
+  enqueue:
+    if: >-
+      github.event.sender.login == github.repository_owner &&
+      (github.event.action == 'opened' || github.event.label.name == 'experiment')
+    runs-on: ubuntu-latest
+    concurrency: experiment-issue-${{ github.event.issue.number }}
+    steps:
+      - name: Queue a new request once
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/issues/$ISSUE"
+          if gh api "$endpoint" | jq -e '.state == "open" and ([.labels[].name | startswith("experiment:")] | any | not)' >/dev/null; then
+            gh api --method POST "$endpoint/labels" -f 'labels[]=experiment:queued' --silent
+          fi

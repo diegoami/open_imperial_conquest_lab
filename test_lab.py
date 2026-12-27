@@ -101,7 +101,7 @@ class LabTests(unittest.TestCase):
             (folder / "result.json").write_text(json.dumps(r))
             (folder / "defences.json").write_text("[]")
         with contextlib.redirect_stdout(io.StringIO()):
-            self.assertFalse(report.report(self.root, cells, stamp)["passed"])
+            self.assertTrue(report.report(self.root, cells, stamp)["passed"])
         r.update(winner="media", cities=334)
         (folder / "result.json").write_text(json.dumps(r))
         with self.assertRaisesRegex(ValueError, "Unverified"):
@@ -157,3 +157,39 @@ class LabTests(unittest.TestCase):
         b.write_text(b.read_text().replace(stamp["plan"], "other"))
         with self.assertRaisesRegex(ValueError, "Mismatched"):
             compare.export(spec, a, b, self.root)
+
+    def test_behaviour_can_qualify_on_tied_outcomes(self):
+        rows = [
+            dict(
+                nation="media",
+                seed=i,
+                arm=a,
+                cities=110,
+                winner=None,
+                ending="time",
+                victoryStatus="Expired",
+                metrics={},
+            )
+            for i in range(2)
+            for a in ("local", "guard")
+        ]
+        for confirm in [False, True]:
+            verdict = report.pair(rows, "local", "guard", confirm)
+            self.assertTrue(verdict["passed"])
+            self.assertTrue(verdict["behaviourReviewRequired"])
+            self.assertFalse(
+                report.pair(rows, "local", "guard", confirm, historical=True)["passed"]
+            )
+        rows[1]["cities"] += 20
+        rows[3]["cities"] -= 19
+        verdict = report.pair(rows, "local", "guard", True)
+        self.assertLess(verdict["lower"], 0)
+        self.assertTrue(verdict["passed"])
+        rows[3]["cities"] -= 2
+        self.assertEqual(
+            report.pair(rows, "local", "guard")["review"], ["lower mean cities"]
+        )
+        rows[0]["winner"] = "media"
+        self.assertIn("fewer wins", report.pair(rows, "local", "guard")["review"])
+        with self.assertRaisesRegex(ValueError, "Duplicate"):
+            report.pair(rows + [rows[0]], "local", "guard")

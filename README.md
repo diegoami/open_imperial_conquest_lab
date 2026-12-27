@@ -4,6 +4,14 @@ Headless, paired campaign trials for [Open Imperial Conquest](https://github.com
 
 [Trial definition](experiments/frontier.json) · [OpenIC2 handoff](OPENIC2.md) · [How to read the measurements](METHODS.md)
 
+## Propose an experiment
+
+[Open an experiment issue](https://github.com/diegoami/open_imperial_conquest_lab/issues/new?template=experiment.yml) · [Decision rule](RULES.md) · [Session instructions](AGENTS.md)
+
+Better human-like decisions qualify on equal campaign results. Demonstrate the behaviour and check for regressions. The first Frontier pilot below retains its historical decision rule.
+
+Issues opened by the repository owner enter the queue automatically. For other authors, the owner applies the **experiment** label. A separate Codex task checks the queue hourly and works on one experiment at a time. [View the queue](https://github.com/diegoami/open_imperial_conquest_lab/issues?q=is%3Aissue+is%3Aopen+label%3Aexperiment%3Aqueued). This task is configured in the owner's account and does not transfer to forks.
+
 ## First shared pilot
 
 [Open Imperial Conquest tables and calibration](results/frontier/oic/README.md) · [OpenIC2 tables](results/frontier/openic2/README.md) · [30 campaigns as CSV](docs/campaigns.csv) · [Findings](METHODS.md#first-pilot-findings)
@@ -37,7 +45,7 @@ Find the tables under `work/pilot/tables`. Completed cells are separate director
 
 Only after a passing pilot, use `python lab.py run --phase confirm` then `python lab.py report --phase confirm`. The runner checks the completed pilot before playing the independent seeds. No automatic promotion to either game.
 
-For a new experiment, copy the JSON under `experiments/`, replace the seeds and prediction, and commit before running. Pass the same `--experiment experiments/name.json` to each command. Use a fresh output directory for each trial, with sibling `pilot` and `confirm` directories. If you change source or hooks, move the previous export aside before rebuilding. Historical results stay in versioned directories. Never add game data, saves, raw builds or decompiler output.
+For a new experiment, copy the JSON under `experiments/`, remove the old gate field, replace the seeds and prediction, specify the observable behaviour and counterexample, and commit before running. Pass the same `--experiment experiments/name.json` to each command. Use a fresh output directory for each trial, with sibling `pilot` and `confirm` directories. If you change source or hooks, move the previous export aside before rebuilding. Historical results stay in versioned directories. Never add game data, saves, raw builds or decompiler output.
 
 ## Compare the two projects
 

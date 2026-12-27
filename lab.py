@@ -201,6 +201,9 @@ def main():
     if args.output is None:
         args.output = Path("work") / args.phase
     spec = load(args.experiment)
+    from report import FRONTIER_PLAN
+    if "gate" in spec and digest(args.experiment) != FRONTIER_PLAN:
+        raise ValueError("Remove the historical gate from new plans. RULES.md applies.")
     cells = list(plan(spec, args.phase))
     if not cells:
         raise ValueError("Empty phase")
@@ -226,7 +229,7 @@ def main():
         pilot = args.output.parent / "pilot"
         verdict = report(pilot, list(plan(spec, "pilot")), dict(stamp, phase="pilot"))
         if not verdict["passed"]:
-            raise ValueError("Pilot failed. Confirmation seeds remain reserved.")
+            raise ValueError("Pilot did not clear the campaign check. Confirmation seeds remain reserved.")
     receipt = json.loads((game / "receipt.json").read_text())
     if receipt != {k: stamp[k] for k in ("engine", "adapter", "hooks")}:
         raise ValueError("Rebuild game for this experiment")

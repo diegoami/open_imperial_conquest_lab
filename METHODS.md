@@ -17,7 +17,9 @@ The observer collects position, danger, action, and defensive win estimates for 
 
 Caught counts defensive field destructions. The field loss column covers men lost in attacking and defending armies, including survivors. Desertion comes from quarterly billing. There is no assumption that a vanished army died in combat. Loss totals are sensitive to campaign duration and army size.
 
-## Decision rule
+## Original Frontier decision rule
+
+This section records the historical plan only. [RULES.md](RULES.md) governs new experiments.
 
 The pilot uses six matched starts. Guard must equal or beat local on wins and lost seats and strictly beat it on mean final cities. If it passes, the second stage uses three additional independent openings per nation. It requires strictly more wins, no more lost seats and a paired mean difference in cities minus 2.11 sample standard errors above zero. The first six games per arm are exploratory. A gate failure leaves the remaining seeds unused. Changing the design, sample size or interval requires a new plan and matching analysis code.
 
