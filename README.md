@@ -28,7 +28,9 @@ Six nations, one pilot seed each. All three victories verified by replay. The mo
 | OpenIC2 | Baseline | 0 | 2 | 1 | 244.00 |
 | OpenIC2 | Purse | 1 | 1 | 1 | 231.17 |
 
-[Paired campaigns](https://github.com/diegoami/open_imperial_conquest_lab/actions/workflows/compare.yml) runs tests on changes. Use **Run workflow** on main to launch a headless OIC pilot and optionally confirm if it passes. Each attempt has its own 30-day artifact with journals, logs and reports. Keep permanent summaries in a new results directory. OpenIC2 runs locally because it needs your game data.
+## [Campaigns on GitHub Actions](CI.md)
+
+Push a reviewed `experiments/issue-N.json` plan to main to run the pilot and eligible confirmation games on CI. [Manual dispatch](https://github.com/diegoami/open_imperial_conquest_lab/actions/workflows/compare.yml) also accepts committed plans. [Permanent tables](https://github.com/diegoami/open_imperial_conquest_lab/tree/results/runs) are separate from 30-day raw artifacts. Public CI audits OpenIC2 archives. Its data-dependent games need the private workflow.
 
 ## Run locally
 

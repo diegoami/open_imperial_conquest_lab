@@ -239,3 +239,21 @@ class LabTests(unittest.TestCase):
         path.write_text('{"engine":1,"engine":2}')
         with self.assertRaisesRegex(ValueError, "Duplicate"):
             lab.load(path)
+
+    def test_shards_cover_each_game_once(self):
+        for phase in ["pilot", "confirm"]:
+            cells = list(lab.plan(self.spec, phase))
+            split = [lab.partition(cells, i, 4) for i in range(4)]
+            self.assertCountEqual(sum(split, []), cells)
+            with self.assertRaises(ValueError):
+                lab.partition(cells, 4, 4)
+
+    def test_ci_selects_reviewed_issue_or_smoke(self):
+        from ci_plan import choose
+
+        plan = "experiments/issue-12.json"
+        self.assertEqual(choose(["lab.py", plan]), plan)
+        self.assertEqual(choose(["adapter/Frontier.cs"]), "experiments/smoke.json")
+        self.assertEqual(choose(["README.md", "experiments/other.json"]), "")
+        with self.assertRaises(ValueError):
+            choose([plan, "experiments/issue-34.json"])
