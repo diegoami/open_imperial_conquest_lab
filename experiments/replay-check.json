@@ -1,0 +1,35 @@
+{
+  "engine": "5d153a74391c5d6099d90db4b591c0542db7ad42",
+  "scenario": "classical-mediterranean",
+  "information": "player",
+  "general": "focus-v3",
+  "computer": "formula",
+  "repeat": "on",
+  "control": "local",
+  "arms": [
+    "local",
+    "guard"
+  ],
+  "prediction": "Reproduce two published Ptolemaic campaigns including a replayed victory. Infrastructure check only.",
+  "seeds": {
+    "ptolemaic": [
+      1109417983
+    ]
+  },
+  "candidate": "guard",
+  "profiles": {
+    "local": {
+      "localPayments": true
+    },
+    "guard": {
+      "localPayments": true,
+      "protectFerries": true,
+      "protectRecruiters": true,
+      "siegeProjection": true
+    }
+  },
+  "openic2": [
+    "baseline",
+    "purse"
+  ]
+}
