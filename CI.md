@@ -20,6 +20,8 @@ gh workflow run compare.yml --ref main -f experiment=experiments/replay-check.js
 gh run list --workflow compare.yml --event workflow_dispatch
 ```
 
+A plan with `"fixed": true` plays control and candidate on every seed in one phase and has no confirmation. Its report goes to `fixed/`. Dispatch it with 16 shards.
+
 Set `confirm=true` to run a passing pilot and its reserved phase. The default manual plan is a two-game smoke check. Changes to the adapter, game runner, CI planner or comparison workflows on main also trigger that smoke check. Neither infrastructure check is evidence for a new policy. Merging several issue plans in one push is refused. Dispatch each separately instead.
 
 ## OpenIC2

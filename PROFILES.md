@@ -49,6 +49,6 @@ python lab.py run --experiment experiments/smoke.json --output work/smoke/pilot
 python lab.py report --experiment experiments/smoke.json --output work/smoke/pilot
 ```
 
-For a question that needs many games, add `"fixed": true` to the plan and use `--phase fixed`. Control and candidate then play every seed, and no pilot decides whether to go on. Six pairs leave a standard error of 30 to 40 cities. Choose the number of games before play and do not stop early. See [guard-large.json](experiments/guard-large.json).
+For a question that needs many games, add `"fixed": true` to the plan and use `--phase fixed`, or dispatch it on [CI](CI.md) with 16 shards. Control and candidate then play every seed, and no pilot decides whether to go on. Six pairs leave a standard error of 30 to 40 cities. Choose the number of games before play and do not stop early. See [guard-large.json](experiments/guard-large.json).
 
 For experiments with fresh confirmation seeds use the same commands for run and report with `--phase confirm --output work/NAME/confirm` alongside `work/NAME/pilot`. The output path must be fresh when a configuration changes. Resume checks the plan and code digests. The resolved policy travels with each primary and replay header and each OIC result. Historical Frontier records predate profile receipts.
