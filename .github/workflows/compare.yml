@@ -81,8 +81,13 @@ jobs:
           ref: results
       - uses: actions/download-artifact@v5
         with:
-          pattern: tables-*
-          path: ${{ runner.temp }}/reports
+          name: tables-pilot
+          path: ${{ runner.temp }}/reports/tables-pilot
+      - if: needs.confirm.result == 'success'
+        uses: actions/download-artifact@v5
+        with:
+          name: tables-confirm
+          path: ${{ runner.temp }}/reports/tables-confirm
       - name: Append verified summaries
         env:
           PLAN: ${{ needs.verify.outputs.plan }}
