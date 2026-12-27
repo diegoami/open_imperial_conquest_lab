@@ -1,0 +1,30 @@
+{
+  "policy": "non-regression",
+  "review": [],
+  "behaviourReviewRequired": true,
+  "pairs": 1,
+  "wonBoth": 0,
+  "gained": 1,
+  "lost": 0,
+  "neither": 0,
+  "cityDelta": 33,
+  "lower": null,
+  "passed": true,
+  "control": "local",
+  "candidate": "guard",
+  "comparisons": {
+    "guard": {
+      "policy": "non-regression",
+      "review": [],
+      "behaviourReviewRequired": true,
+      "pairs": 1,
+      "wonBoth": 0,
+      "gained": 1,
+      "lost": 0,
+      "neither": 0,
+      "cityDelta": 33,
+      "lower": null,
+      "passed": true
+    }
+  }
+}
