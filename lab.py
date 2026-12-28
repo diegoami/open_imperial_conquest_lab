@@ -103,6 +103,10 @@ def collect(log):
             metrics["hired-" + u] += 1
         elif k == "mobilized":
             metrics["mobilizedTroops"] += int(v[0])
+        elif k == "field-recruit":
+            _target, gain = v
+            metrics["fieldRecruitForecasts"] += 1
+            metrics["fieldRecruitWinGainBp"] += int(gain)
         elif k == "pay":
             disposition, amount = v
             metrics[f"earlyPay-{disposition}"] += 1
@@ -226,6 +230,11 @@ def run(cell, spec, root, stamp):
         ):
             raise ValueError(h)
         m, b = collect(p / "primary.log")
+        if policy["observeFieldOverride"]:
+            eligible = m.get("field-recruit-eligible", 0)
+            attempted = m.get("field-recruit-accepted", 0) + m.get("field-recruit-refused", 0)
+            if eligible != m.get("fieldRecruitForecasts", 0) or attempted != (eligible if policy["fieldStrengthOverride"] else 0):
+                raise ValueError(f"Field override trial is missing decision receipts: {cell}")
         if policy["budgetAwareRecruitment"] and policy["observeRecruitment"]:
             for kind in ("heavy_infantry", "light_infantry", "archers", "light_cavalry", "heavy_cavalry"):
                 accepted = sum(m.get(f"standing-budget-{band}-{kind}", 0) for band in ("tight", "moderate", "surplus"))
