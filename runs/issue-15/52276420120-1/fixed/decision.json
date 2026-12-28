@@ -1,0 +1,56 @@
+{
+  "policy": "non-regression",
+  "review": [],
+  "behaviourReviewRequired": true,
+  "pairs": 440,
+  "wonBoth": 15,
+  "gained": 48,
+  "lost": 15,
+  "neither": 362,
+  "cityDelta": 10.76590909090909,
+  "lower": 2.3727141449175306,
+  "passed": true,
+  "control": "guard",
+  "candidate": "pay",
+  "comparisons": {
+    "pay": {
+      "policy": "non-regression",
+      "review": [],
+      "behaviourReviewRequired": true,
+      "pairs": 440,
+      "wonBoth": 15,
+      "gained": 48,
+      "lost": 15,
+      "neither": 362,
+      "cityDelta": 10.76590909090909,
+      "lower": null,
+      "passed": true
+    },
+    "pay-recovery": {
+      "policy": "non-regression",
+      "review": [],
+      "behaviourReviewRequired": true,
+      "pairs": 440,
+      "wonBoth": 22,
+      "gained": 56,
+      "lost": 8,
+      "neither": 354,
+      "cityDelta": 13.097727272727273,
+      "lower": null,
+      "passed": true
+    },
+    "recovery": {
+      "policy": "non-regression",
+      "review": [],
+      "behaviourReviewRequired": true,
+      "pairs": 440,
+      "wonBoth": 14,
+      "gained": 33,
+      "lost": 16,
+      "neither": 377,
+      "cityDelta": 5.838636363636364,
+      "lower": null,
+      "passed": true
+    }
+  }
+}
