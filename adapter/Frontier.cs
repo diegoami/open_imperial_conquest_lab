@@ -6,7 +6,7 @@ public sealed partial class Strategist
         bool protectRecruiters, bool protectFerries, bool immediateJoin,
         bool counterattack, double siegeSurvival, double siegeRetention, double counterWin,
         bool heavyInfantrySchedule, bool observeRecruitment, bool recoverFieldArmies, bool observeRecovery,
-        string archerReplacement, bool budgetAwareRecruitment);
+        string archerReplacement, bool budgetAwareRecruitment, bool earlyPayments, bool observeMercenaryPay);
 
     private readonly Policy _policy = System.Text.Json.JsonSerializer.Deserialize<Policy>(
         Environment.GetEnvironmentVariable("LAB_POLICY") ?? throw new InvalidOperationException("Missing lab policy"))
@@ -134,8 +134,31 @@ public sealed partial class Strategist
     private bool TownInReach(string id)
     {
         var force = _seat.Reads.Force(_seat.Token,id);
-        return force != null && _map.Near(_map.At(force.X,force.Y))
+        return force != null && TownInReach(_map.At(force.X, force.Y));
+    }
+
+    private bool TownInReach(int tile) => _map.Near(tile)
             .Any(t => _townAt.TryGetValue(t,out var c) && (c.Owner == Me || !Hostile(c.Owner)));
+
+    private static int MercenaryQuarterlyPay(IEnumerable<IC2.Host.Observation.UnitView> units) => units
+        .Where(unit => unit.Mercenary).Sum(unit => unit.Troops / 200 * Kinds[unit.UnitTypeId].Pay * unit.Quality / 5);
+
+    private void PayOnTownVisits()
+    {
+        if (!_policy.earlyPayments && !_policy.observeMercenaryPay) return;
+        foreach (var army in Mine)
+        {
+            if (army.Money >= 1000 || !TownInReach(army.Tile)) continue;
+            int due = MercenaryQuarterlyPay(Roster(army).Units);
+            int amount = Math.Min(1000, due + 20) - army.Money;
+            if (due <= 0 || amount <= 0) continue;
+
+            if (_policy.observeMercenaryPay) Console.Error.WriteLine($"pay,{_turn},{army.Id},needed,{amount}");
+            if (!_policy.earlyPayments) continue;
+            bool accepted = Order("transfer-money", ("unit_id", army.Id), ("amount", amount));
+            if (_policy.observeMercenaryPay)
+                Console.Error.WriteLine($"pay,{_turn},{army.Id},{(accepted ? "accepted" : "refused")},{amount}");
+        }
     }
 
     private bool ProjectedDanger(Stack army, CityFact town, int tile)

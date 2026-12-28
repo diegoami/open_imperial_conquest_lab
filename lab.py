@@ -103,6 +103,10 @@ def collect(log):
             metrics["hired-" + u] += 1
         elif k == "mobilized":
             metrics["mobilizedTroops"] += int(v[0])
+        elif k == "pay":
+            disposition, amount = v
+            metrics[f"earlyPay-{disposition}"] += 1
+            metrics[f"earlyPayTalents-{disposition}"] += int(amount)
         elif k == "roster":
             for name, value in zip(
                 ("rosterSlots", "rosterHeavySlots", "rosterArcherSlots", "rosterTroops", "rosterHeavyTroops", "rosterArcherTroops"),
@@ -227,6 +231,10 @@ def run(cell, spec, root, stamp):
                 accepted = sum(m.get(f"standing-budget-{band}-{kind}", 0) for band in ("tight", "moderate", "surplus"))
                 if accepted != m.get(f"trained-{kind}", 0):
                     raise ValueError(f"Budget-aware recruitment is missing an order receipt: {cell}, {kind}")
+        if policy["observeMercenaryPay"]:
+            accepted = m.get("earlyPay-accepted", 0) + m.get("earlyPay-refused", 0)
+            if accepted != (m.get("earlyPay-needed", 0) if policy["earlyPayments"] else 0):
+                raise ValueError(f"Early pay trial is missing transfer dispositions: {cell}")
         replacement = policy["archerReplacement"]
         if replacement != "off" and policy["observeRecruitment"]:
             replaced = m.get(f"standing-replaced-{replacement}", 0)

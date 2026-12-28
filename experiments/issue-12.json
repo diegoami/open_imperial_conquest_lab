@@ -6,15 +6,18 @@
   "computer": "formula",
   "repeat": "on",
   "fixed": true,
-  "control": "guard",
-  "candidate": "budget-aware",
-  "evidence": "The native schedule uses rich and poor batches with further thresholds later. A low-income nation can wait for heavy infantry even when another standard battalion fits the budget. The adaptive arm reads current treasury and the player balance sheet and reprices each order as bills accumulate.",
-  "prediction": "Surplus supports more heavy infantry, and an affordable alternative takes its place when the heavy order exceeds the budget. Preserve siege strength and keep field destruction, debt eliminations and campaign outcomes at least as good as current Guard. Compare with fixed heavy-heavy-archer in development.",
+  "control": "early-guard",
+  "candidate": "early-budget-aware",
+  "evidence": "The native schedule uses rich and poor batches with further thresholds later. A low-income nation can wait for heavy infantry even when another standard battalion fits the budget. The adaptive arm reads current treasury and the player balance sheet and reprices each order as bills accumulate. Issue 15 early pay passed the campaign check, so the primary budget-aware comparison holds early pay on. The development matrix compares all three schedules with early and quarter-end-only pay, at the same recovery setting.",
+  "prediction": "Surplus supports more heavy infantry, and an affordable alternative takes its place when the heavy order exceeds the budget. Preserve siege strength and keep field destruction, debt eliminations and campaign outcomes at least as good as current Guard. Compare with fixed heavy-heavy-archer in development. Estimate whether the fixed two-heavy schedule gains the same wins at both payment timings.",
   "counterexample": "Retain available cash for projected shortfalls. Do not recruit when no order is affordable. Keep the standard battalion sizes, recruitment towns, mercenaries, recovery and Guard. The engine retains the global mobilization cap.",
   "arms": [
     "guard",
     "budget-aware",
-    "fixed-heavy-heavy-archer"
+    "fixed-heavy-heavy-archer",
+    "early-guard",
+    "early-budget-aware",
+    "early-fixed-heavy-heavy-archer"
   ],
   "profiles": {
     "guard": {
@@ -22,7 +25,8 @@
       "siegeProjection": true,
       "protectRecruiters": true,
       "protectFerries": true,
-      "observeRecruitment": true
+      "observeRecruitment": true,
+      "observeMercenaryPay": true
     },
     "budget-aware": {
       "localPayments": true,
@@ -30,7 +34,8 @@
       "protectRecruiters": true,
       "protectFerries": true,
       "observeRecruitment": true,
-      "budgetAwareRecruitment": true
+      "budgetAwareRecruitment": true,
+      "observeMercenaryPay": true
     },
     "fixed-heavy-heavy-archer": {
       "localPayments": true,
@@ -38,7 +43,37 @@
       "protectRecruiters": true,
       "protectFerries": true,
       "observeRecruitment": true,
-      "heavyInfantrySchedule": true
+      "heavyInfantrySchedule": true,
+      "observeMercenaryPay": true
+    },
+    "early-guard": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeRecruitment": true,
+      "observeMercenaryPay": true,
+      "earlyPayments": true
+    },
+    "early-budget-aware": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeRecruitment": true,
+      "budgetAwareRecruitment": true,
+      "observeMercenaryPay": true,
+      "earlyPayments": true
+    },
+    "early-fixed-heavy-heavy-archer": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeRecruitment": true,
+      "heavyInfantrySchedule": true,
+      "observeMercenaryPay": true,
+      "earlyPayments": true
     }
   },
   "seeds": {
