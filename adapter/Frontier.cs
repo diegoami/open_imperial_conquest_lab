@@ -6,7 +6,8 @@ public sealed partial class Strategist
         bool protectRecruiters, bool protectFerries, bool immediateJoin,
         bool counterattack, double siegeSurvival, double siegeRetention, double counterWin,
         bool heavyInfantrySchedule, bool observeRecruitment, bool recoverFieldArmies, bool observeRecovery,
-        string archerReplacement, bool budgetAwareRecruitment, bool earlyPayments, bool observeMercenaryPay);
+        string archerReplacement, bool budgetAwareRecruitment, bool earlyPayments, bool observeMercenaryPay,
+        bool fieldStrengthOverride, bool observeFieldOverride);
 
     private readonly Policy _policy = System.Text.Json.JsonSerializer.Deserialize<Policy>(
         Environment.GetEnvironmentVariable("LAB_POLICY") ?? throw new InvalidOperationException("Missing lab policy"))
@@ -37,6 +38,7 @@ public sealed partial class Strategist
     {
         if (budget < order.BudgetCost(ahead)) return false;
         if (order.Kind != "archers") return SubmitStandingOrder(city, order);
+        if (TryFieldOverride(city, ref order, budget, ahead)) return true;
 
         var type = _policy.archerReplacement;
         bool replace = type is not (null or "off") && _archerSlots % 4 == 3;
@@ -64,6 +66,87 @@ public sealed partial class Strategist
         StandingEvent("archer-slot");
         if (replace) StandingEvent("archer-fallback");
         return true;
+    }
+
+    private int _fieldReviewedTurn = -1;
+
+    private bool TryFieldOverride(string city, ref StandingOrder order, int budget, int ahead)
+    {
+        if ((!_policy.fieldStrengthOverride && !_policy.observeFieldOverride) || !FocusPlanning
+            || _fieldReviewedTurn == _turn) return false;
+        _fieldReviewedTurn = _turn;
+        FieldOverrideEvent("considered");
+
+        var heavy = new StandingOrder("heavy_infantry", Kinds["heavy_infantry"].Size);
+        if (heavy.BudgetCost(ahead) > budget)
+        {
+            FieldOverrideEvent("heavy-unaffordable");
+            return false;
+        }
+
+        var enemies = _armies.Values.Where(enemy => Hostile(enemy.Nation)).ToArray();
+        if (enemies.Length == 0)
+        {
+            FieldOverrideEvent("no-visible-hostiles");
+            return false;
+        }
+
+        int[] fromTown = _map.MarchTo(Tile(_cities[city]));
+        var siegeReady = Mine.Where(army => army.Troops > 0 && army.Units < 20 && army.Troops + heavy.Troops <= settings.StackMen
+            && fromTown[army.Tile] <= 60 && _goals.TryGetValue(army.Id, out var goal)
+            && _cities.TryGetValue(goal, out var target) && Hostile(target.Owner)
+            && army.Siege >= target.Defence * settings.SiegeMargin)
+            .OrderBy(army => fromTown[army.Tile]).ThenBy(army => army.Id, StringComparer.Ordinal).ToList();
+        if (siegeReady.Count == 0)
+        {
+            FieldOverrideEvent("no-siege-ready-army");
+            return false;
+        }
+
+        bool endangered = false;
+        foreach (var army in siegeReady)
+        {
+            string goal = _goals[army.Id];
+            int targetTile = Tile(_cities[goal]);
+            var threats = enemies.Where(enemy => _map.Distance(army.Tile, enemy.Tile) <= settings.AvoidTiles
+                || _map.Distance(targetTile, enemy.Tile) <= settings.AvoidTiles).ToArray();
+            if (!threats.Any(enemy => Dangerous(army, enemy))) continue;
+            endangered = true;
+            var roster = Roster(army);
+            var bows = WithRecruit(roster, order);
+            var foot = WithRecruit(roster, heavy);
+            var archerOdds = threats.Select(enemy => FocusForecast.Estimate(bows, Roster(enemy), false, UseFocusV3)).ToArray();
+            var heavyOdds = threats.Select(enemy => FocusForecast.Estimate(foot, Roster(enemy), false, UseFocusV3)).ToArray();
+            double gain = heavyOdds.Min(odds => odds.Win) - archerOdds.Min(odds => odds.Win);
+            if (gain < 0.10 || heavyOdds.Min(odds => odds.OwnRetained) < archerOdds.Min(odds => odds.OwnRetained)) continue;
+
+            FieldOverrideEvent("eligible");
+            if (_policy.observeFieldOverride)
+                Console.Error.WriteLine($"field-recruit,{_turn},{army.Id},{goal},{(int)Math.Round(gain * 10_000)}");
+            if (!_policy.fieldStrengthOverride) return false;
+            if (!SubmitStandingOrder(city, heavy))
+            {
+                FieldOverrideEvent("refused");
+                return false;
+            }
+            order = heavy;
+            _archerSlots++;
+            StandingEvent("archer-slot");
+            FieldOverrideEvent("accepted");
+            return true;
+        }
+
+        FieldOverrideEvent(endangered ? "forecast-gain-too-small" : "no-dangerous-nearby-army");
+        return false;
+    }
+
+    // Both hypothetical battalions use the human seat's earliest mobilization quality.
+    private static IC2.Host.Observation.ForceView WithRecruit(IC2.Host.Observation.ForceView roster, StandingOrder order) =>
+        roster with { Units = [.. roster.Units, new(order.Kind, order.Troops, 4, null, false)] };
+
+    private void FieldOverrideEvent(string action)
+    {
+        if (_policy.observeFieldOverride) Console.Error.WriteLine($"decision,{_turn},standing,field-recruit,{action}");
     }
 
     private readonly Queue<string> _recentBudgetOrders = new();

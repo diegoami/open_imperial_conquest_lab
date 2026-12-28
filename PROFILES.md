@@ -37,6 +37,8 @@ All arms enter the pilot on the first seed for each nation. Only the named candi
 | heavyInfantrySchedule | false | Train two heavy infantry battalions and one archer battalion in that order. Wait when the next order cannot be afforded. |
 | archerReplacement | off | Replace every fourth affordable scheduled archer with `heavy`, `light-6000`, `light-8000`, `light-10000`, `light-12000` or `light-15000`. Count successful orders and fall back to archers if the replacement cannot be ordered. |
 | budgetAwareRecruitment | false | Rank all standard battalion types by strength, current budget, projected pay, training mix and estimated mobilization burden. Use this on a separate arm from the fixed recruitment policies. |
+| fieldStrengthOverride | false | Replace a scheduled archer with a standard heavy infantry battalion when the same budget allows it and the field forecast favours heavy infantry for a threatened army that can already take its target. |
+| observeFieldOverride | false | Record evaluation outcomes and projected field benefit. Apply to both arms of a field-strength trial. |
 | observeRecruitment | false | Count standing recruit orders, hiring and observed army composition. Apply it to both arms of a recruiting trial. |
 | recoverFieldArmies | false | Let an exposed field army make an immediate safe merge or move beside an owned town for standard hiring. |
 | observeRecovery | false | Count threatened field armies, available recovery options, completed recoveries and subsequent mission activity. Apply it to both arms of a recovery trial. |
