@@ -22,7 +22,7 @@ def unique_keys(pairs):
 def load(file):
     spec = json.loads(file.read_text(), object_pairs_hook=unique_keys)
     fields = set(
-        "engine scenario information general computer repeat control arms prediction gate seeds candidate profiles openic2 evidence counterexample fixed".split()
+        "engine scenario information general computer repeat control arms prediction gate seeds candidate profiles openic2 evidence counterexample fixed pilotSeeds".split()
     )
     if set(spec) - fields:
         raise ValueError(f"Unknown settings: {sorted(set(spec)-fields)}")
@@ -40,6 +40,10 @@ def load(file):
         or not all(type(s) == int and 0 < s < 2**31 for s in seeds)
     ):
         raise ValueError("Need balanced, unique positive seeds")
+    if "pilotSeeds" in spec:
+        count = spec["pilotSeeds"]
+        if spec.get("fixed") or type(count) != int or not 1 <= count < len(next(iter(spec["seeds"].values()))):
+            raise ValueError("Reserve at least one seed per nation after development")
     if spec["scenario"] != "classical-mediterranean":
         raise ValueError("Unsupported scenario")
     profiles(spec)
@@ -61,8 +65,9 @@ def plan(spec, phase):
     """A fixed trial plays every listed arm on every seed. No small pilot decides whether it goes on."""
     if bool(spec.get("fixed")) != (phase == "fixed"):
         raise ValueError("Use --phase fixed for plans that say fixed, and only for those")
+    split = spec.get("pilotSeeds", 1)
     for n, seeds in spec["seeds"].items():
-        for s in ({"pilot": seeds[:1], "confirm": seeds[1:], "fixed": seeds}[phase]):
+        for s in ({"pilot": seeds[:split], "confirm": seeds[split:], "fixed": seeds}[phase]):
             for a in (
                 spec["arms"]
                 if phase in ("pilot", "fixed")
@@ -91,6 +96,8 @@ def collect(log):
             metrics["fall-" + u] += 1
         elif k == "town":
             metrics[u] += 1
+        elif k == "measure":
+            metrics[u] += int(v[0])
         elif k == "training":
             troops, cost = map(int, v)
             metrics["trained-" + u] += 1
@@ -116,6 +123,7 @@ def collect(log):
             foe, initiative, loss, dead = v
             metrics["battles"] += 1
             metrics["fieldMen"] += int(loss)
+            metrics["attackingMenLost" if initiative == "True" else "defendingMenLost"] += int(loss)
             if initiative == "True":
                 metrics["lostAttacking"] += int(dead == "True")
                 continue
@@ -217,6 +225,11 @@ def run(cell, spec, root, stamp):
         ):
             raise ValueError(h)
         m, b = collect(p / "primary.log")
+        if size := policy["fourthArcher"]:
+            if m.get("replacementMen", 0) != (6000 if size == -1 else size) * m.get("replaced", 0):
+                raise ValueError("Wrong replacement headcount")
+            if m.get("opportunities", 0) != sum(m.get(k, 0) for k in ("budget", "refused", "replaced")):
+                raise ValueError("Unaccounted substitution")
         if policy["heavyInfantrySchedule"]:
             counts = {k: v for k, v in m.items() if k.startswith("trained-")}
             heavy = counts.get("trained-heavy_infantry", 0)
