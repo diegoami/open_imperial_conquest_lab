@@ -1,0 +1,18 @@
+{
+  "policy": "non-regression",
+  "review": [
+    "more lost seats",
+    "lower mean cities"
+  ],
+  "behaviourReviewRequired": true,
+  "pairs": 440,
+  "wonBoth": 53,
+  "gained": 23,
+  "lost": 21,
+  "neither": 343,
+  "cityDelta": -5.427272727272728,
+  "lower": -10.306138464289461,
+  "passed": false,
+  "control": "early-guard",
+  "candidate": "field-override"
+}
