@@ -58,14 +58,14 @@ def first_phase(spec):
 
 
 def plan(spec, phase):
-    """A fixed trial plays control and candidate on every seed. No small pilot decides whether it goes on."""
+    """A fixed trial plays every listed arm on every seed. No small pilot decides whether it goes on."""
     if bool(spec.get("fixed")) != (phase == "fixed"):
         raise ValueError("Use --phase fixed for plans that say fixed, and only for those")
     for n, seeds in spec["seeds"].items():
         for s in ({"pilot": seeds[:1], "confirm": seeds[1:], "fixed": seeds}[phase]):
             for a in (
                 spec["arms"]
-                if phase == "pilot"
+                if phase in ("pilot", "fixed")
                 else [spec["control"], spec.get("candidate", "guard")]
             ):
                 yield n, s, a
@@ -87,6 +87,34 @@ def collect(log):
         if k == "end":
             ends[u] = v
             attacks[u] = 0
+        elif k == "fall":
+            metrics["fall-" + u] += 1
+        elif k == "town":
+            metrics[u] += 1
+        elif k == "training":
+            troops, cost, *quarterly_pay = map(int, v)
+            metrics["trained-" + u] += 1
+            metrics[f"trainedSize-{u}-{troops}"] += 1
+            metrics["trainedTroops"] += troops
+            metrics["trainingSpend"] += cost
+            if quarterly_pay:
+                metrics["trainingQuarterlyPay"] += quarterly_pay[0]
+        elif k == "hiring":
+            metrics["hired-" + u] += 1
+        elif k == "mobilized":
+            metrics["mobilizedTroops"] += int(v[0])
+        elif k == "pay":
+            disposition, amount = v
+            metrics[f"earlyPay-{disposition}"] += 1
+            metrics[f"earlyPayTalents-{disposition}"] += int(amount)
+        elif k == "roster":
+            for name, value in zip(
+                ("rosterSlots", "rosterHeavySlots", "rosterArcherSlots", "rosterTroops", "rosterHeavyTroops", "rosterArcherTroops"),
+                v,
+                strict=True,
+            ):
+                metrics[name] += int(value)
+            metrics["rosterObservations"] += 1
         elif k == "decision":
             metrics["-".join(v)] += 1
         elif k == "desert":
@@ -198,8 +226,50 @@ def run(cell, spec, root, stamp):
         ):
             raise ValueError(h)
         m, b = collect(p / "primary.log")
+        if policy["budgetAwareRecruitment"] and policy["observeRecruitment"]:
+            for kind in ("heavy_infantry", "light_infantry", "archers", "light_cavalry", "heavy_cavalry"):
+                accepted = sum(m.get(f"standing-budget-{band}-{kind}", 0) for band in ("tight", "moderate", "surplus"))
+                if accepted != m.get(f"trained-{kind}", 0):
+                    raise ValueError(f"Budget-aware recruitment is missing an order receipt: {cell}, {kind}")
+        if policy["observeMercenaryPay"]:
+            accepted = m.get("earlyPay-accepted", 0) + m.get("earlyPay-refused", 0)
+            if accepted != (m.get("earlyPay-needed", 0) if policy["earlyPayments"] else 0):
+                raise ValueError(f"Early pay trial is missing transfer dispositions: {cell}")
+        replacement = policy["archerReplacement"]
+        if replacement != "off" and policy["observeRecruitment"]:
+            replaced = m.get(f"standing-replaced-{replacement}", 0)
+            archer_slots = m.get("standing-archer-slot", 0)
+            fallbacks = m.get("standing-archer-fallback", 0)
+            kind, troops = ("heavy_infantry", "6000") if replacement == "heavy" else ("light_infantry", replacement[6:])
+            if (
+                replaced + fallbacks != archer_slots // 4
+                or replaced + m.get("trained-archers", 0) != archer_slots
+                or replaced > m.get(f"trainedSize-{kind}-{troops}", 0)
+            ):
+                raise ValueError(f"Standing recruitment departed from every-fourth archer replacement: {cell}")
+        if policy["heavyInfantrySchedule"]:
+            counts = {k: v for k, v in m.items() if k.startswith("trained-")}
+            heavy = counts.get("trained-heavy_infantry", 0)
+            archers = counts.get("trained-archers", 0)
+            if sum(counts.values()) != heavy + archers or not 0 <= heavy - 2 * archers <= 2:
+                raise ValueError(f"Standing recruitment departed from the heavy infantry schedule: {counts}")
         if m.get("battles", 0) != v["fieldBattles"]:
             raise ValueError(cell)
+        if m.get("cascade", 0) > m.get("defection", 0):
+            raise ValueError("A cascade must also log a defection")
+        if v["ending"].startswith("The Strategist lost control") and sum(
+            count for k, count in m.items() if k.startswith("fall-")
+        ) != 1:
+            raise ValueError("Missing or duplicate seat loss")
+        for line in (p / "primary.jsonl").read_text().splitlines()[1:-1]:
+            snapshot = json.loads(line)
+            if snapshot.get("round") in (100, 200) and "cities" in snapshot:
+                m["cities" + str(snapshot["round"])] = snapshot["cities"]
+        for turn in (100, 200):
+            if v["round"] <= turn:
+                m[f"cities{turn}"] = v["cities"]
+            if f"cities{turn}" not in m:
+                raise ValueError("Missing city checkpoint")
         steps = 0
         if v["winner"] == n:
             if invoke("verify", True) != (h, v):

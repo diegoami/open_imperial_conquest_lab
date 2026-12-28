@@ -29,3 +29,7 @@ Set `confirm=true` to run a passing pilot and its reserved phase. The default ma
 Public CI loads the large trial definitions, checks archived TSV grids and regenerates their reports. Historical imports retain their original replay caveats. The original game data must never be published or attached to the public runner.
 
 For data-dependent campaigns use [the private workflow](.github/workflows/openic2-private.yml) on a **private** trusted mirror. It deliberately skips public repositories. Use a dedicated Linux runner labelled `openic2-data` with Python 3.12, Git, .NET 10, and runner-local environment variables `OPENIC2_DATA` (the owner's file outside the checkout) and `OPENIC2_CHECKOUT` (a trusted checkout with the pinned revisions). Only the owner on main can dispatch. Supply a reviewed `experiments/openic2/NAME.json` with replay enabled. The historical rescue plan disables replay and cannot be dispatched unchanged. Only the two report files are uploaded to the private run. Review them before sharing numerical results. No runner or data is provisioned by this repository.
+
+## Fixed comparisons with several arms
+
+A fixed plan plays every listed arm on every seed. The control and candidate determine the primary campaign check. Other arms are diagnostic. Automatic pushes allocate four to sixteen shards, targeting at most 120 campaigns each up to that limit. The limit on concurrent workers remains eight. Manual runs use the requested shard count. See [the Guard component study](results/issue-6/README.md).

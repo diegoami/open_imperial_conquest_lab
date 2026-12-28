@@ -50,7 +50,9 @@ def main():
     if not re.fullmatch(r"experiments/[a-z0-9-]+\.json", request):
         raise ValueError("Expected experiments/name.json")
     spec = load(Path(request))
-    shards = int(os.environ.get("SHARDS") or 4)
+    # Keep each automatic worker at or below issue 4's 120 campaigns where possible.
+    total = sum(1 for _ in plan(spec, first_phase(spec)))
+    shards = int(os.environ.get("SHARDS") or min(16, max(4, (total + 119) // 120)))
     if not 1 <= shards <= 16:
         raise ValueError("Choose 1 to 16 shards")
     with open(os.environ["GITHUB_OUTPUT"], "a") as out:

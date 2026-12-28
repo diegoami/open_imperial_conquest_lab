@@ -101,7 +101,7 @@ def report(root, cells, stamp):
     verdict = pair(rows, control, candidate, confirm, historical=historical)
     if not historical:
         verdict.update(control=control, candidate=candidate)
-        if not confirm:
+        if not confirm or len({r["arm"] for r in rows}) > 2:
             verdict["comparisons"] = {
                 a: pair(rows, control, a)
                 for a in sorted({r["arm"] for r in rows} - {control})
@@ -155,6 +155,10 @@ def report(root, cells, stamp):
             f"{verdict['pairs']} pairs, {verdict['wonBoth']} wins in both, {verdict['gained']} gained, {verdict['lost']} given up and {verdict['neither']} wins in neither. Mean city difference {verdict['cityDelta']:+.2f}. Gate {'passed' if verdict['passed'] else 'failed'}.",
         ]
     )
+    if len(arms) == 8 and all("cities100" in r["metrics"] for r in rows):
+        from guard_effects import SWITCHES, tables
+        if len({tuple(r["policy"][key] for key in SWITCHES) for r in rows}) == 8:
+            lines.extend(tables(rows, arms))
     if not historical:
         if verdict["review"]:
             lines.append("Review needed for " + ", ".join(verdict["review"]) + ".")
@@ -164,6 +168,38 @@ def report(root, cells, stamp):
             )
     if confirm and verdict["lower"] is not None:
         lines.append(f"Lower bound {verdict['lower']:.2f} cities.")
+    if any(r.get("policy", {}).get("observeRecruitment") for r in rows):
+        lines.extend([
+            "",
+            "## Standing recruitment and army composition",
+            "",
+            "| Arm | Heavy trained | Archers trained | Light trained | Light hired | Mean training spend | Heavy / archer slots | Heavy / archer troops | Cities at 100 / 200 |",
+            "|---|---:|---:|---:|---:|---:|---:|---:|---:|",
+        ])
+        for arm in arms:
+            games = [row for row in rows if row["arm"] == arm]
+            totals = Counter()
+            for row in games:
+                totals.update(row["metrics"])
+            shares = []
+            for unit in ("Slots", "Troops"):
+                denominator = totals["roster" + unit]
+                shares.append(" / ".join(
+                    f"{totals[f'roster{kind}{unit}'] / denominator:.1%}"
+                    for kind in ("Heavy", "Archer")
+                ) if denominator else "—")
+            trained = [totals[key] for key in (
+                "trained-heavy_infantry", "trained-archers", "trained-light_infantry", "hired-light_infantry",
+            )]
+            pace = " / ".join(f"{totals[f'cities{turn}'] / len(games):.1f}" for turn in (100, 200))
+            lines.append("| " + " | ".join([
+                arm, *[f"{count:,}" for count in trained], f"{totals['trainingSpend'] / len(games):,.0f}",
+                *shares, pace,
+            ]) + " |")
+        lines.extend([
+            "",
+            "Roster shares use end-of-turn observations of armies with eight or more units. City means carry terminal counts forward for campaigns that finished early.",
+        ])
     lines.extend(
         [
             "",

@@ -4,15 +4,24 @@ import re
 
 DEFAULTS = dict(
     localPayments=False,
+    earlyPayments=False,
+    observeMercenaryPay=False,
     siegeProjection=False,
     protectRecruiters=False,
     protectFerries=False,
+    heavyInfantrySchedule=False,
+    archerReplacement="off",
+    budgetAwareRecruitment=False,
+    observeRecruitment=False,
+    recoverFieldArmies=False,
+    observeRecovery=False,
     immediateJoin=True,
     counterattack=True,
     siegeSurvival=0.55,
     siegeRetention=0.25,
     counterWin=0.35,
 )
+ARCHER_REPLACEMENTS = ("off", "heavy", "light-6000", "light-8000", "light-10000", "light-12000", "light-15000")
 LEGACY = {
     "stock": {},
     "local": {"localPayments": True},
@@ -72,10 +81,17 @@ def profiles(spec):
         if not isinstance(options, dict) or options.keys() - DEFAULTS.keys():
             raise ValueError(f"Unknown switch for {name}")
         for k, v in options.items():
-            if isinstance(DEFAULTS[k], bool):
+            if k == "archerReplacement":
+                if v not in ARCHER_REPLACEMENTS:
+                    raise ValueError(f"Unknown archer replacement: {v}")
+            elif isinstance(DEFAULTS[k], bool):
                 if type(v) != bool:
                     raise ValueError(f"{k} needs a boolean")
             elif type(v) not in (int, float) or not 0 <= v <= 1:
                 raise ValueError(f"{k} must be a probability")
+        if options.get("budgetAwareRecruitment") and (
+            options.get("heavyInfantrySchedule") or options.get("archerReplacement", "off") != "off"
+        ):
+            raise ValueError("Budget-aware recruitment needs its own standing recruitment arm")
         result[name] = DEFAULTS | options
     return result
