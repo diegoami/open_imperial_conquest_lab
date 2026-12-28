@@ -22,8 +22,13 @@ shutil.copyfile(Path(__file__).with_name("Frontier.cs"), root / d / "Frontier.cs
 edit(
     d + "Strategist.cs",
     "        _held = [.. Homes",
-    "        PayOnTownVisits();\n        ObserveDefence();\n        _held = [.. Homes",
+    "        PayOnTownVisits();\n        ObserveCouncilTurnEnd();\n        ObserveDefence();\n        _held = [.. Homes",
 )
+edit(d + "Strategist.cs", "        var rate = high ? 40 : 10;", "        var rate = CouncilTaxRate(high ? 40 : 10);")
+edit(d + "Ferries.cs", "        PlanRoutes();", "        PlanRoutes();\n        CouncilPrepareFleet();")
+edit(d + "Ferries.cs", "            Man(route);", "            Man(route);\n            ObserveCouncilRoute(route);")
+edit(d + "Ferries.cs", "|| (!LeavesSoon(shores, route.From)", "|| (!KeepsPreparation(route) && !LeavesSoon(shores, route.From)")
+edit(d + "March.cs", "        var train = IsTrain(army);\n        var choices", "        if (CouncilDefend(army, reach)) return;\n\n        var train = IsTrain(army);\n        var choices")
 edit(
     d + "Strategist.cs",
     """            var due = _seat.Reads.Force(_seat.Token, army.Id)!.Units.Where(unit => unit.Mercenary)
@@ -127,6 +132,7 @@ edit(
             if (_policy.localPayments) return false;
         }
         var outcome = _seat.Order(verb, json);
+        ObserveCouncilOrder(verb, json, outcome.Accepted);
         if (_policy.budgetAwareRecruitment && verb == "recruit-standing" && outcome.Code == "recruitment.mobilization-at-cap")
         {
             _lastRecruitmentCapTurn = _turn;

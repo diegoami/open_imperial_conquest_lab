@@ -82,6 +82,8 @@ def collect(log):
     attacks = Counter()
     fights = []
     metrics = Counter()
+    council_state = None
+    fleet_orders = {}
     for line in log.read_text().splitlines():
         k, t, u, *v = line.split(",")
         if k == "end":
@@ -107,6 +109,25 @@ def collect(log):
             _target, gain = v
             metrics["fieldRecruitForecasts"] += 1
             metrics["fieldRecruitWinGainBp"] += int(gain)
+        elif k == "council-state":
+            metrics["councilTurns"] += 1
+            council_state = dict(zip(("turn", "towns", "cash", "unity"), map(int, (t, u, *v[:2])), strict=True))
+        elif k == "council":
+            action, benefit, cost = v
+            metrics[f"council-{u}-{action}"] += 1
+            if action == "eligible" and council_state is not None:
+                for name, value in council_state.items():
+                    metrics.setdefault(f"council-first-{u}-{name}", value)
+            if action == "selected":
+                metrics[f"council-{u}-selectedBenefitMilliCities"] += round(float(benefit) * 1000)
+                metrics[f"council-{u}-selectedCostMilliCities"] += round(float(cost) * 1000)
+        elif k == "fleet-study":
+            milestone = v[0]
+            metrics[f"fleet-study-{milestone}"] += 1
+            if milestone == "ordered":
+                fleet_orders[u] = int(t)
+            elif u in fleet_orders and milestone in ("completed", "first-eligible-passenger", "ready-at-port", "first-boarding"):
+                metrics[f"fleet-study-order-to-{milestone}-rounds"] += int(t) - fleet_orders[u]
         elif k == "pay":
             disposition, amount = v
             metrics[f"earlyPay-{disposition}"] += 1
