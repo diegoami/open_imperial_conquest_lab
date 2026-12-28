@@ -1,0 +1,114 @@
+{
+  "policy": "non-regression",
+  "review": [],
+  "behaviourReviewRequired": true,
+  "pairs": 240,
+  "wonBoth": 13,
+  "gained": 34,
+  "lost": 22,
+  "neither": 171,
+  "cityDelta": 7.429166666666666,
+  "lower": -2.4106455630634107,
+  "passed": true,
+  "control": "local",
+  "candidate": "guard",
+  "comparisons": {
+    "ferry": {
+      "policy": "non-regression",
+      "review": [],
+      "behaviourReviewRequired": true,
+      "pairs": 240,
+      "wonBoth": 25,
+      "gained": 14,
+      "lost": 10,
+      "neither": 191,
+      "cityDelta": 3.279166666666667,
+      "lower": null,
+      "passed": true
+    },
+    "ferry-siege": {
+      "policy": "non-regression",
+      "review": [
+        "fewer wins"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 240,
+      "wonBoth": 18,
+      "gained": 16,
+      "lost": 17,
+      "neither": 189,
+      "cityDelta": 4.025,
+      "lower": null,
+      "passed": false
+    },
+    "guard": {
+      "policy": "non-regression",
+      "review": [],
+      "behaviourReviewRequired": true,
+      "pairs": 240,
+      "wonBoth": 13,
+      "gained": 34,
+      "lost": 22,
+      "neither": 171,
+      "cityDelta": 7.429166666666666,
+      "lower": null,
+      "passed": true
+    },
+    "hire": {
+      "policy": "non-regression",
+      "review": [
+        "more lost seats"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 240,
+      "wonBoth": 21,
+      "gained": 21,
+      "lost": 14,
+      "neither": 184,
+      "cityDelta": 6.379166666666666,
+      "lower": null,
+      "passed": false
+    },
+    "hire-siege": {
+      "policy": "non-regression",
+      "review": [],
+      "behaviourReviewRequired": true,
+      "pairs": 240,
+      "wonBoth": 14,
+      "gained": 29,
+      "lost": 21,
+      "neither": 176,
+      "cityDelta": 6.133333333333334,
+      "lower": null,
+      "passed": true
+    },
+    "missions": {
+      "policy": "non-regression",
+      "review": [],
+      "behaviourReviewRequired": true,
+      "pairs": 240,
+      "wonBoth": 17,
+      "gained": 25,
+      "lost": 18,
+      "neither": 180,
+      "cityDelta": 8.658333333333333,
+      "lower": null,
+      "passed": true
+    },
+    "siege": {
+      "policy": "non-regression",
+      "review": [
+        "fewer wins"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 240,
+      "wonBoth": 18,
+      "gained": 14,
+      "lost": 17,
+      "neither": 191,
+      "cityDelta": 0.5458333333333333,
+      "lower": null,
+      "passed": false
+    }
+  }
+}
