@@ -5,7 +5,7 @@ public sealed partial class Strategist
     private sealed record Policy(bool localPayments, bool siegeProjection,
         bool protectRecruiters, bool protectFerries, bool immediateJoin,
         bool counterattack, double siegeSurvival, double siegeRetention, double counterWin,
-        bool heavyInfantrySchedule, bool observeRecruitment);
+        bool heavyInfantrySchedule, bool observeRecruitment, bool recoverFieldArmies, bool observeRecovery);
 
     private readonly Policy _policy = System.Text.Json.JsonSerializer.Deserialize<Policy>(
         Environment.GetEnvironmentVariable("LAB_POLICY") ?? throw new InvalidOperationException("Missing lab policy"))
@@ -48,6 +48,121 @@ public sealed partial class Strategist
     }
 
     private bool Risk(FocusForecast odds) => odds.Win < _policy.siegeSurvival || odds.OwnRetained < _policy.siegeRetention;
+
+    private sealed class RecoveryFollowup(int turn, string army)
+    {
+        public int Turn { get; } = turn;
+        public string Army { get; } = army;
+        public bool SeenNextTurn { get; set; }
+    }
+
+    private readonly List<RecoveryFollowup> _recoveryFollowups = [];
+
+    private bool RecoverFieldArmy(Stack army)
+    {
+        if ((!_policy.recoverFieldArmies && !_policy.observeRecovery) || !FocusPlanning || army.Troops == 0
+            || _recruiters.Contains(army.Id) || _boarding.Contains(army.Id) || _following.Contains(army.Id)
+            || _missions.Any(mission => mission.Stack == army.Id)) return false;
+
+        var hostiles = _armies.Values.Where(other => Hostile(other.Nation)).ToArray();
+        var threats = hostiles.Where(other => _map.Distance(army.Tile, other.Tile) <= settings.AvoidTiles
+            && Dangerous(army, other)).ToArray();
+        if (threats.Length == 0) return false;
+
+        RecoveryEvent(army.Id, "threatened");
+        if (threats.All(other => other.Field <= army.Field * settings.AvoidRatio))
+            RecoveryEvent(army.Id, "forecast-only");
+
+        var reach = Reach(army);
+        var partners = Mine.Where(other => other != army && other.Troops > 0
+            && (other.Moves == 0 || _did.ContainsKey(other.Id)) && !_reserved.Contains(other.Id)
+            && !_recruiters.Contains(other.Id) && !_boarding.Contains(other.Id) && !_following.Contains(other.Id)
+            && _missions.All(mission => mission.Stack != other.Id)
+            && other.Units + army.Units <= 20 && other.Troops + army.Troops <= settings.StackMen)
+            .OrderByDescending(other => other.Troops).ThenBy(other => other.Id, StringComparer.Ordinal);
+        foreach (var partner in partners)
+        {
+            var step = reach.Where(step => _map.Distance(step.Key, partner.Tile) == 1)
+                .OrderBy(step => step.Value).ThenBy(step => step.Key).Select(step => step.Key).FirstOrDefault(-1);
+            if (step < 0) continue;
+            var roster = Roster(partner);
+            var joined = roster with { Units = [.. roster.Units, .. Roster(army).Units] };
+            if (hostiles.Any(other => _map.Distance(other.Tile, partner.Tile) <= settings.AvoidTiles
+                && Risk(FocusForecast.Estimate(joined, Roster(other), false, UseFocusV3)))) continue;
+
+            RecoveryEvent(army.Id, "merge-option");
+            if (!_policy.recoverFieldArmies) return false;
+            int start = army.Tile;
+            Go(army, step);
+            if (army.Tile == step && Order("join-armies", ("army_id", partner.Id), ("absorbed_army_id", army.Id)))
+            {
+                _goals.Remove(army.Id);
+                _reserved.Add(partner.Id);
+                ReadArmies();
+                RecordRecovery(_armies[partner.Id], "merge");
+                return true;
+            }
+            RecoveryEvent(army.Id, "merge-refused");
+            return army.Tile != start;
+        }
+
+        if (army.Units >= 20 || Spare < 100) return false;
+        var towns = _offers.Where(offer => offer.Troops >= 1500 && army.Troops + offer.Troops <= settings.StackMen
+            && (settings.LightMercs || offer.UnitTypeId != "light_infantry")
+            && offer.Troops * Kinds[offer.UnitTypeId].Pay / 1000 * offer.Quality + 100 <= Math.Min(Spare, 1000))
+            .Select(offer => _map.At(offer.X, offer.Y)).Where(tile => _townAt.TryGetValue(tile, out var town)
+                && town.Owner == Me && (army.Supply + town.Supply) * 10_000L >= 15L * army.Troops)
+            .ToHashSet();
+        if (towns.Count == 0) return false;
+        int destination = reach.Where(step => _map.Near(step.Key).Any(towns.Contains) && !Threatened(step.Key, army))
+            .OrderBy(step => step.Value).ThenByDescending(step => Pantry(step.Key)).ThenBy(step => step.Key)
+            .Select(step => step.Key).FirstOrDefault(-1);
+        if (destination < 0) return false;
+
+        RecoveryEvent(army.Id, "refit-option");
+        if (!_policy.recoverFieldArmies) return false;
+        Go(army, destination);
+        if (army.Tile != destination)
+        {
+            RecoveryEvent(army.Id, "refit-move-refused");
+            return false;
+        }
+        Supply(army);
+        int units = army.Units;
+        Hire(army);
+        RecordRecovery(army, army.Units > units ? "refit" : "moved-without-hire");
+        return true;
+    }
+
+    private void RecoveryEvent(string army, string action)
+    {
+        if (_policy.observeRecovery) Console.Error.WriteLine($"decision,{_turn},{army},recovery,{action}");
+    }
+
+    private void RecordRecovery(Stack army, string action)
+    {
+        Tally(army, "recovery-" + action);
+        RecoveryEvent(army.Id, action);
+        if (_policy.observeRecovery) _recoveryFollowups.Add(new(_turn, army.Id));
+    }
+
+    private void ObserveRecovery()
+    {
+        _recoveryFollowups.RemoveAll(followup =>
+        {
+            if (_turn <= followup.Turn) return false;
+            if (!followup.SeenNextTurn)
+            {
+                followup.SeenNextTurn = true;
+                RecoveryEvent(followup.Army, "next-turn-observed");
+                if (_armies.ContainsKey(followup.Army)) RecoveryEvent(followup.Army, "on-land-next-turn");
+            }
+            if (_turn > followup.Turn + 3) return true;
+            if (_did.GetValueOrDefault(followup.Army) is not ("siege" or "batter" or "strike" or "approach" or "army")) return false;
+            RecoveryEvent(followup.Army, "mission-within-three-turns");
+            return true;
+        });
+    }
 
     private bool Interrupt(Stack army, string role)
     {
@@ -124,6 +239,7 @@ public sealed partial class Strategist
     private void ObserveDefence()
     {
         ReadNations();
+        if (_policy.observeRecovery) ObserveRecovery();
         foreach (var a in Mine)
         {
             ObserveRoster(a);
