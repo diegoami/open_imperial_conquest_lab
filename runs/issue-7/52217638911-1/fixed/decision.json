@@ -1,0 +1,18 @@
+{
+  "policy": "non-regression",
+  "review": [
+    "more lost seats",
+    "lower mean cities"
+  ],
+  "behaviourReviewRequired": true,
+  "pairs": 440,
+  "wonBoth": 20,
+  "gained": 43,
+  "lost": 15,
+  "neither": 362,
+  "cityDelta": -16.14090909090909,
+  "lower": -25.584205669512414,
+  "passed": false,
+  "control": "current-recruitment",
+  "candidate": "heavy-heavy-archer"
+}
