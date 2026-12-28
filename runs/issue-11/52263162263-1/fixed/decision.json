@@ -1,0 +1,19 @@
+{
+  "policy": "non-regression",
+  "review": [
+    "fewer wins",
+    "more lost seats",
+    "lower mean cities"
+  ],
+  "behaviourReviewRequired": true,
+  "pairs": 440,
+  "wonBoth": 7,
+  "gained": 23,
+  "lost": 29,
+  "neither": 381,
+  "cityDelta": -22.845454545454544,
+  "lower": -32.38451938057008,
+  "passed": false,
+  "control": "guard",
+  "candidate": "light-15000"
+}
