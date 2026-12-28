@@ -22,7 +22,13 @@ shutil.copyfile(Path(__file__).with_name("Frontier.cs"), root / d / "Frontier.cs
 edit(
     d + "Strategist.cs",
     "        _held = [.. Homes",
-    "        ObserveDefence();\n        _held = [.. Homes",
+    "        PayOnTownVisits();\n        ObserveDefence();\n        _held = [.. Homes",
+)
+edit(
+    d + "Strategist.cs",
+    """            var due = _seat.Reads.Force(_seat.Token, army.Id)!.Units.Where(unit => unit.Mercenary)
+                .Sum(unit => unit.Troops / 200 * Kinds[unit.UnitTypeId].Pay * unit.Quality / 5);""",
+    "            var due = MercenaryQuarterlyPay(_seat.Reads.Force(_seat.Token, army.Id)!.Units);",
 )
 edit(d + "Strategist.cs", "            var kind = NextKind();", "            var kind = StandingRecruitKind();")
 edit(

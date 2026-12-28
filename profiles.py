@@ -4,6 +4,8 @@ import re
 
 DEFAULTS = dict(
     localPayments=False,
+    earlyPayments=False,
+    observeMercenaryPay=False,
     siegeProjection=False,
     protectRecruiters=False,
     protectFerries=False,
