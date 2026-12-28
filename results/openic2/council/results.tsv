@@ -1,0 +1,1321 @@
+nation	seed	arm	outcome	lostBy	turn	cities	destroyed	destroyedMen	battles	battlesWon	replayedTurns
+ptolemaic	3001	v0.1.5-play	lost	unpopular	267	174	2	50140	40	36	0
+ptolemaic	3001	council-tfd	time		480	328	10	239541	97	84	0
+seleucid	3001	v0.1.5-play	time		480	326	5	86470	78	72	0
+seleucid	3001	council-tfd	time		480	317	14	516671	96	82	0
+carthage	3001	v0.1.5-play	time		480	197	12	334146	133	118	0
+carthage	3001	council-tfd	time		480	328	7	183178	104	95	0
+rome	3001	v0.1.5-play	time		480	237	7	109075	109	100	0
+rome	3001	council-tfd	time		480	242	8	191838	111	102	0
+greece	3001	v0.1.5-play	time		480	239	13	314494	112	98	0
+greece	3001	council-tfd	time		480	229	4	99962	121	115	0
+macedonia	3001	v0.1.5-play	time		480	220	8	124829	101	90	0
+macedonia	3001	council-tfd	time		480	285	7	153053	113	104	0
+media	3001	v0.1.5-play	time		480	149	8	268137	62	53	0
+media	3001	council-tfd	time		480	238	5	118234	74	68	0
+armenia	3001	v0.1.5-play	time		480	157	5	114832	70	63	0
+armenia	3001	council-tfd	lost	unpaid	427	14	4	92857	31	26	0
+bithynia	3001	v0.1.5-play	time		480	155	6	97877	81	71	0
+bithynia	3001	council-tfd	time		480	54	11	280168	90	77	0
+thracia	3001	v0.1.5-play	lost	unpopular	307	112	4	37476	31	24	0
+thracia	3001	council-tfd	time		480	224	12	271183	129	115	0
+numidia	3001	v0.1.5-play	lost	unpaid	36	14	1	20643	1	0	0
+numidia	3001	council-tfd	lost	conquered	113	0	2	74165	6	2	0
+ptolemaic	3002	v0.1.5-play	WON		313	334	4	131282	73	66	313
+ptolemaic	3002	council-tfd	time		480	319	11	391171	112	96	0
+seleucid	3002	v0.1.5-play	time		480	326	7	218001	87	77	0
+seleucid	3002	council-tfd	time		480	289	11	330731	102	88	0
+carthage	3002	v0.1.5-play	time		480	188	11	340217	74	61	0
+carthage	3002	council-tfd	time		480	178	15	477868	92	76	0
+rome	3002	v0.1.5-play	lost	unpopular	238	124	5	171090	44	38	0
+rome	3002	council-tfd	time		480	310	6	103317	106	100	0
+greece	3002	v0.1.5-play	time		480	313	8	168014	98	90	0
+greece	3002	council-tfd	time		480	269	12	161701	112	96	0
+macedonia	3002	v0.1.5-play	time		480	240	6	181197	85	73	0
+macedonia	3002	council-tfd	time		480	149	6	117129	84	75	0
+media	3002	v0.1.5-play	lost	unpaid	27	15	0	0	2	0	0
+media	3002	council-tfd	lost	unpaid	39	12	0	0	4	1	0
+armenia	3002	v0.1.5-play	lost	unpaid	53	6	2	37655	3	1	0
+armenia	3002	council-tfd	lost	unpaid	53	6	2	37655	3	1	0
+bithynia	3002	v0.1.5-play	time		480	140	7	218093	64	53	0
+bithynia	3002	council-tfd	time		480	107	7	210459	91	81	0
+thracia	3002	v0.1.5-play	time		480	172	10	178776	89	78	0
+thracia	3002	council-tfd	time		480	214	6	91687	107	100	0
+numidia	3002	v0.1.5-play	lost	unpaid	34	10	0	0	0	0	0
+numidia	3002	council-tfd	lost	unpaid	34	10	0	0	0	0	0
+ptolemaic	3003	v0.1.5-play	WON		385	334	7	260400	88	79	385
+ptolemaic	3003	council-tfd	WON		451	334	6	176802	99	90	451
+seleucid	3003	v0.1.5-play	WON		428	334	3	75088	84	78	428
+seleucid	3003	council-tfd	time		480	300	6	216790	123	116	0
+carthage	3003	v0.1.5-play	time		480	305	12	311460	85	73	0
+carthage	3003	council-tfd	time		480	323	11	302154	98	84	0
+rome	3003	v0.1.5-play	time		480	267	10	184149	102	90	0
+rome	3003	council-tfd	lost	unpopular	422	129	7	85871	61	51	0
+greece	3003	v0.1.5-play	time		480	273	9	169163	107	99	0
+greece	3003	council-tfd	time		480	265	5	111786	100	91	0
+macedonia	3003	v0.1.5-play	time		480	236	10	195099	105	91	0
+macedonia	3003	council-tfd	time		480	190	6	126018	96	87	0
+media	3003	v0.1.5-play	lost	unpaid	210	20	6	135423	33	27	0
+media	3003	council-tfd	time		480	231	4	122795	104	99	0
+armenia	3003	v0.1.5-play	time		480	186	7	226223	82	73	0
+armenia	3003	council-tfd	lost	unpaid	80	8	2	34760	3	1	0
+bithynia	3003	v0.1.5-play	lost	unpopular	174	66	1	20070	25	24	0
+bithynia	3003	council-tfd	lost	unpaid	156	7	4	156349	20	16	0
+thracia	3003	v0.1.5-play	lost	unpaid	410	14	11	301991	34	22	0
+thracia	3003	council-tfd	lost	conquered	66	0	4	78986	7	2	0
+numidia	3003	v0.1.5-play	lost	unpaid	393	6	7	154586	14	6	0
+numidia	3003	council-tfd	lost	conquered	170	0	3	98563	5	1	0
+ptolemaic	3004	v0.1.5-play	WON		427	334	8	149942	80	71	427
+ptolemaic	3004	council-tfd	WON		427	334	8	253024	96	87	427
+seleucid	3004	v0.1.5-play	WON		423	334	2	28939	80	76	423
+seleucid	3004	council-tfd	WON		379	334	4	118403	80	74	379
+carthage	3004	v0.1.5-play	time		480	252	13	400688	106	91	0
+carthage	3004	council-tfd	time		480	214	15	395106	109	91	0
+rome	3004	v0.1.5-play	time		480	247	5	219323	102	95	0
+rome	3004	council-tfd	time		480	251	12	464970	104	87	0
+greece	3004	v0.1.5-play	time		480	271	5	102982	114	109	0
+greece	3004	council-tfd	time		480	278	6	129019	100	94	0
+macedonia	3004	v0.1.5-play	time		480	230	2	106239	106	102	0
+macedonia	3004	council-tfd	time		480	245	6	112722	104	97	0
+media	3004	v0.1.5-play	time		480	158	7	216863	98	88	0
+media	3004	council-tfd	time		480	237	7	152761	66	58	0
+armenia	3004	v0.1.5-play	lost	unpaid	41	8	0	0	0	0	0
+armenia	3004	council-tfd	lost	unpaid	56	9	0	0	0	0	0
+bithynia	3004	v0.1.5-play	lost	unpaid	14	8	0	0	1	1	0
+bithynia	3004	council-tfd	lost	conquered	113	0	2	26720	6	4	0
+thracia	3004	v0.1.5-play	time		480	259	3	119507	94	90	0
+thracia	3004	council-tfd	time		480	237	8	213635	123	114	0
+numidia	3004	v0.1.5-play	lost	unpaid	45	8	1	32250	2	1	0
+numidia	3004	council-tfd	lost	conquered	57	0	1	18990	2	0	0
+ptolemaic	3005	v0.1.5-play	WON		448	334	6	147357	91	83	448
+ptolemaic	3005	council-tfd	WON		425	334	6	218164	100	91	425
+seleucid	3005	v0.1.5-play	WON		474	334	4	185368	99	93	474
+seleucid	3005	council-tfd	WON		439	334	11	462022	91	78	439
+carthage	3005	v0.1.5-play	WON		474	334	9	277529	113	100	474
+carthage	3005	council-tfd	time		480	188	11	248692	86	71	0
+rome	3005	v0.1.5-play	time		480	139	10	280824	93	80	0
+rome	3005	council-tfd	time		480	291	7	155923	123	113	0
+greece	3005	v0.1.5-play	time		480	252	8	241379	72	61	0
+greece	3005	council-tfd	time		480	158	13	227854	106	87	0
+macedonia	3005	v0.1.5-play	time		480	246	5	71347	102	94	0
+macedonia	3005	council-tfd	lost	unpopular	425	144	9	267449	42	31	0
+media	3005	v0.1.5-play	time		480	256	5	83620	73	66	0
+media	3005	council-tfd	time		480	189	8	239257	73	62	0
+armenia	3005	v0.1.5-play	lost	unpaid	61	7	1	16021	3	2	0
+armenia	3005	council-tfd	time		480	176	1	44875	83	80	0
+bithynia	3005	v0.1.5-play	lost	unpaid	15	8	0	0	1	1	0
+bithynia	3005	council-tfd	lost	unpaid	16	8	0	0	1	1	0
+thracia	3005	v0.1.5-play	lost	unpopular	451	232	7	111316	76	65	0
+thracia	3005	council-tfd	lost	unpaid	197	74	1	53869	13	12	0
+numidia	3005	v0.1.5-play	lost	unpaid	35	9	0	0	0	0	0
+numidia	3005	council-tfd	lost	unpaid	35	9	0	0	0	0	0
+ptolemaic	3006	v0.1.5-play	time		480	299	8	250282	86	72	0
+ptolemaic	3006	council-tfd	WON		383	334	2	23263	92	86	383
+seleucid	3006	v0.1.5-play	WON		455	334	6	234391	77	69	455
+seleucid	3006	council-tfd	WON		348	334	4	123444	76	72	348
+carthage	3006	v0.1.5-play	time		480	256	8	233061	108	98	0
+carthage	3006	council-tfd	time		480	251	7	192806	126	116	0
+rome	3006	v0.1.5-play	time		480	242	10	161012	90	80	0
+rome	3006	council-tfd	time		480	145	9	139453	73	60	0
+greece	3006	v0.1.5-play	time		480	301	7	220556	92	79	0
+greece	3006	council-tfd	time		480	303	3	66337	115	109	0
+macedonia	3006	v0.1.5-play	lost	unpopular	330	201	5	92596	59	49	0
+macedonia	3006	council-tfd	time		480	323	4	45967	91	84	0
+media	3006	v0.1.5-play	time		480	178	8	225358	70	61	0
+media	3006	council-tfd	time		480	288	13	342833	93	79	0
+armenia	3006	v0.1.5-play	lost	unpaid	41	8	2	38456	2	0	0
+armenia	3006	council-tfd	lost	unpaid	41	8	2	38456	2	0	0
+bithynia	3006	v0.1.5-play	lost	unpaid	208	25	5	144547	24	16	0
+bithynia	3006	council-tfd	time		480	192	8	211850	96	87	0
+thracia	3006	v0.1.5-play	time		480	248	3	29496	112	106	0
+thracia	3006	council-tfd	time		480	258	5	84300	101	93	0
+numidia	3006	v0.1.5-play	lost	unpaid	51	11	0	0	0	0	0
+numidia	3006	council-tfd	lost	unpaid	58	13	0	0	0	0	0
+ptolemaic	3007	v0.1.5-play	time		480	328	8	219832	79	71	0
+ptolemaic	3007	council-tfd	WON		456	334	9	186014	101	90	456
+seleucid	3007	v0.1.5-play	time		480	316	8	367385	78	68	0
+seleucid	3007	council-tfd	WON		358	334	3	136848	90	83	358
+carthage	3007	v0.1.5-play	time		480	295	12	392167	120	107	0
+carthage	3007	council-tfd	WON		443	334	9	193774	112	100	443
+rome	3007	v0.1.5-play	time		480	255	9	146319	103	93	0
+rome	3007	council-tfd	time		480	218	7	135008	113	104	0
+greece	3007	v0.1.5-play	time		480	201	13	377519	83	68	0
+greece	3007	council-tfd	time		480	284	6	124048	90	82	0
+macedonia	3007	v0.1.5-play	time		480	35	12	367915	75	61	0
+macedonia	3007	council-tfd	lost	conquered	354	0	12	243950	51	34	0
+media	3007	v0.1.5-play	lost	unpaid	30	19	1	23155	3	1	0
+media	3007	council-tfd	time		480	195	8	174400	103	95	0
+armenia	3007	v0.1.5-play	time		480	209	4	104369	96	88	0
+armenia	3007	council-tfd	time		480	178	7	205052	95	87	0
+bithynia	3007	v0.1.5-play	lost	unpaid	35	9	1	36096	3	2	0
+bithynia	3007	council-tfd	lost	unpaid	72	11	1	36096	4	3	0
+thracia	3007	v0.1.5-play	time		480	207	5	101430	88	81	0
+thracia	3007	council-tfd	time		480	140	8	165011	74	61	0
+numidia	3007	v0.1.5-play	time		480	25	3	75493	66	62	0
+numidia	3007	council-tfd	lost	conquered	220	0	5	134977	10	5	0
+ptolemaic	3008	v0.1.5-play	WON		445	334	9	307775	85	74	445
+ptolemaic	3008	council-tfd	WON		347	334	2	104158	83	78	347
+seleucid	3008	v0.1.5-play	WON		449	334	10	351091	127	114	449
+seleucid	3008	council-tfd	WON		331	334	2	37398	95	92	331
+carthage	3008	v0.1.5-play	time		480	272	8	229035	95	83	0
+carthage	3008	council-tfd	time		480	218	11	368878	83	71	0
+rome	3008	v0.1.5-play	time		480	204	8	178773	87	76	0
+rome	3008	council-tfd	time		480	256	8	151375	109	101	0
+greece	3008	v0.1.5-play	time		480	234	9	165564	103	88	0
+greece	3008	council-tfd	time		480	275	9	228724	104	88	0
+macedonia	3008	v0.1.5-play	time		480	282	4	70203	115	105	0
+macedonia	3008	council-tfd	time		480	250	7	158577	106	98	0
+media	3008	v0.1.5-play	time		480	79	6	109612	50	38	0
+media	3008	council-tfd	time		480	270	8	177525	70	61	0
+armenia	3008	v0.1.5-play	lost	unpaid	384	32	4	95334	48	42	0
+armenia	3008	council-tfd	lost	unpaid	365	12	5	130029	32	25	0
+bithynia	3008	v0.1.5-play	time		480	251	4	74154	93	87	0
+bithynia	3008	council-tfd	time		480	81	8	112332	62	51	0
+thracia	3008	v0.1.5-play	lost	unpaid	73	9	1	13516	2	0	0
+thracia	3008	council-tfd	lost	unpopular	280	17	4	114819	11	4	0
+numidia	3008	v0.1.5-play	lost	conquered	371	0	5	175884	17	12	0
+numidia	3008	council-tfd	lost	unpopular	88	10	2	66992	4	1	0
+ptolemaic	3009	v0.1.5-play	time		480	308	9	387673	93	81	0
+ptolemaic	3009	council-tfd	WON		476	334	15	514705	102	85	476
+seleucid	3009	v0.1.5-play	time		480	318	8	321002	91	81	0
+seleucid	3009	council-tfd	WON		350	334	2	92156	71	67	350
+carthage	3009	v0.1.5-play	WON		364	334	8	272222	75	67	364
+carthage	3009	council-tfd	time		480	265	11	390291	75	63	0
+rome	3009	v0.1.5-play	lost	unpopular	210	105	4	47507	27	22	0
+rome	3009	council-tfd	lost	unpaid	396	148	7	100560	77	68	0
+greece	3009	v0.1.5-play	time		480	295	9	177636	125	113	0
+greece	3009	council-tfd	time		480	229	9	195462	92	80	0
+macedonia	3009	v0.1.5-play	time		480	239	9	290836	108	96	0
+macedonia	3009	council-tfd	time		480	249	11	234676	113	99	0
+media	3009	v0.1.5-play	time		480	226	6	201733	64	56	0
+media	3009	council-tfd	time		480	237	6	160422	76	68	0
+armenia	3009	v0.1.5-play	lost	unpaid	41	11	0	0	1	1	0
+armenia	3009	council-tfd	time		480	190	8	242813	87	79	0
+bithynia	3009	v0.1.5-play	time		480	178	12	264271	100	82	0
+bithynia	3009	council-tfd	lost	unpaid	46	8	1	33831	3	1	0
+thracia	3009	v0.1.5-play	lost	unpaid	69	16	1	22529	9	6	0
+thracia	3009	council-tfd	time		480	148	13	276862	99	82	0
+numidia	3009	v0.1.5-play	time		480	21	5	153818	31	25	0
+numidia	3009	council-tfd	time		480	35	5	68351	41	36	0
+ptolemaic	3010	v0.1.5-play	WON		467	334	11	379745	100	88	467
+ptolemaic	3010	council-tfd	WON		384	334	5	146274	89	80	384
+seleucid	3010	v0.1.5-play	time		480	291	8	287901	97	88	0
+seleucid	3010	council-tfd	WON		472	334	15	440452	106	92	472
+carthage	3010	v0.1.5-play	WON		469	334	11	383586	95	83	469
+carthage	3010	council-tfd	WON		355	334	8	198556	78	70	355
+rome	3010	v0.1.5-play	time		480	257	9	196414	110	99	0
+rome	3010	council-tfd	time		480	287	8	155513	141	130	0
+greece	3010	v0.1.5-play	time		480	310	7	113785	119	108	0
+greece	3010	council-tfd	time		480	233	6	156673	112	104	0
+macedonia	3010	v0.1.5-play	time		480	232	1	34533	94	90	0
+macedonia	3010	council-tfd	time		480	236	3	40762	97	89	0
+media	3010	v0.1.5-play	time		480	184	4	120494	100	93	0
+media	3010	council-tfd	time		480	219	4	180543	59	55	0
+armenia	3010	v0.1.5-play	lost	unpaid	43	8	0	0	1	1	0
+armenia	3010	council-tfd	lost	unpaid	43	8	0	0	1	1	0
+bithynia	3010	v0.1.5-play	lost	unpaid	6	9	0	0	0	0	0
+bithynia	3010	council-tfd	lost	unpopular	93	8	3	89371	9	1	0
+thracia	3010	v0.1.5-play	lost	unpopular	187	30	9	220285	14	2	0
+thracia	3010	council-tfd	lost	unpopular	187	30	9	220285	14	2	0
+numidia	3010	v0.1.5-play	lost	unpaid	36	8	0	0	1	0	0
+numidia	3010	council-tfd	lost	unpaid	60	9	0	0	3	2	0
+ptolemaic	3011	v0.1.5-play	time		480	316	8	286798	87	76	0
+ptolemaic	3011	council-tfd	WON		434	334	14	574170	85	67	434
+seleucid	3011	v0.1.5-play	WON		436	334	3	89615	87	83	436
+seleucid	3011	council-tfd	WON		374	334	4	101381	89	82	374
+carthage	3011	v0.1.5-play	time		480	324	10	399895	91	81	0
+carthage	3011	council-tfd	time		480	187	17	496162	102	78	0
+rome	3011	v0.1.5-play	time		480	249	6	141738	105	98	0
+rome	3011	council-tfd	time		480	242	9	199152	92	77	0
+greece	3011	v0.1.5-play	time		480	248	8	199493	124	111	0
+greece	3011	council-tfd	time		480	233	8	168621	109	97	0
+macedonia	3011	v0.1.5-play	time		480	223	4	60941	96	89	0
+macedonia	3011	council-tfd	time		480	204	8	177964	84	74	0
+media	3011	v0.1.5-play	time		480	159	7	228061	87	78	0
+media	3011	council-tfd	time		480	278	8	198964	93	81	0
+armenia	3011	v0.1.5-play	lost	unpaid	244	15	6	109466	28	20	0
+armenia	3011	council-tfd	lost	unpaid	222	14	4	70616	38	33	0
+bithynia	3011	v0.1.5-play	lost	unpaid	18	6	0	0	2	2	0
+bithynia	3011	council-tfd	lost	unpaid	18	6	0	0	2	2	0
+thracia	3011	v0.1.5-play	time		480	124	6	172559	45	38	0
+thracia	3011	council-tfd	time		480	134	4	114448	49	45	0
+numidia	3011	v0.1.5-play	time		480	24	4	115790	54	48	0
+numidia	3011	council-tfd	lost	unpaid	378	12	1	55326	5	4	0
+ptolemaic	3012	v0.1.5-play	WON		451	334	7	297660	86	77	451
+ptolemaic	3012	council-tfd	WON		369	334	5	160340	82	74	369
+seleucid	3012	v0.1.5-play	time		480	311	5	116592	97	89	0
+seleucid	3012	council-tfd	WON		392	334	6	178650	94	84	392
+carthage	3012	v0.1.5-play	time		480	327	6	169015	95	85	0
+carthage	3012	council-tfd	time		480	312	8	168645	91	79	0
+rome	3012	v0.1.5-play	time		480	244	5	82610	90	83	0
+rome	3012	council-tfd	time		480	292	10	221321	86	70	0
+greece	3012	v0.1.5-play	time		480	237	10	327990	107	95	0
+greece	3012	council-tfd	lost	unpopular	434	195	9	181449	91	81	0
+macedonia	3012	v0.1.5-play	time		480	165	7	152783	96	89	0
+macedonia	3012	council-tfd	time		480	236	6	98539	111	105	0
+media	3012	v0.1.5-play	time		480	196	4	209792	61	52	0
+media	3012	council-tfd	time		480	246	5	206894	68	60	0
+armenia	3012	v0.1.5-play	lost	unpaid	65	8	2	79948	5	3	0
+armenia	3012	council-tfd	time		480	180	8	151616	97	86	0
+bithynia	3012	v0.1.5-play	lost	unpaid	23	9	0	0	3	2	0
+bithynia	3012	council-tfd	lost	unpaid	40	8	0	0	5	3	0
+thracia	3012	v0.1.5-play	lost	unpopular	134	20	2	59896	9	5	0
+thracia	3012	council-tfd	time		480	70	4	130502	53	43	0
+numidia	3012	v0.1.5-play	lost	unpopular	139	9	4	107712	9	4	0
+numidia	3012	council-tfd	lost	unpaid	94	6	5	146531	8	3	0
+ptolemaic	3013	v0.1.5-play	WON		442	334	4	157317	82	76	442
+ptolemaic	3013	council-tfd	time		480	308	10	402179	106	93	0
+seleucid	3013	v0.1.5-play	WON		350	334	2	75308	67	62	350
+seleucid	3013	council-tfd	WON		428	334	5	227223	84	79	428
+carthage	3013	v0.1.5-play	time		480	201	11	351741	101	86	0
+carthage	3013	council-tfd	time		480	263	10	370658	98	87	0
+rome	3013	v0.1.5-play	time		480	238	12	264078	99	85	0
+rome	3013	council-tfd	time		480	231	7	179821	94	83	0
+greece	3013	v0.1.5-play	time		480	211	8	225985	112	102	0
+greece	3013	council-tfd	lost	unpopular	304	126	5	60784	39	29	0
+macedonia	3013	v0.1.5-play	time		480	273	8	122503	113	104	0
+macedonia	3013	council-tfd	time		480	261	6	107179	116	108	0
+media	3013	v0.1.5-play	time		480	196	5	153792	76	69	0
+media	3013	council-tfd	time		480	137	6	129350	89	78	0
+armenia	3013	v0.1.5-play	lost	unpaid	259	14	4	121406	13	8	0
+armenia	3013	council-tfd	time		480	176	6	135869	76	67	0
+bithynia	3013	v0.1.5-play	time		480	206	3	45000	116	113	0
+bithynia	3013	council-tfd	time		480	54	7	225707	43	34	0
+thracia	3013	v0.1.5-play	lost	unpopular	423	107	5	147408	55	46	0
+thracia	3013	council-tfd	time		480	284	9	201937	112	102	0
+numidia	3013	v0.1.5-play	lost	conquered	61	0	0	0	4	3	0
+numidia	3013	council-tfd	lost	conquered	38	0	0	0	3	2	0
+ptolemaic	3014	v0.1.5-play	time		480	267	6	247387	78	72	0
+ptolemaic	3014	council-tfd	WON		453	334	6	209979	109	102	453
+seleucid	3014	v0.1.5-play	time		480	322	2	29097	87	84	0
+seleucid	3014	council-tfd	time		480	309	9	329472	86	75	0
+carthage	3014	v0.1.5-play	time		480	320	9	132724	118	104	0
+carthage	3014	council-tfd	time		480	327	11	510736	107	93	0
+rome	3014	v0.1.5-play	time		480	231	7	145283	88	76	0
+rome	3014	council-tfd	time		480	245	5	72264	124	114	0
+greece	3014	v0.1.5-play	time		480	198	13	353311	105	89	0
+greece	3014	council-tfd	time		480	306	10	269431	116	104	0
+macedonia	3014	v0.1.5-play	time		480	202	7	130081	114	101	0
+macedonia	3014	council-tfd	time		480	282	9	148843	123	112	0
+media	3014	v0.1.5-play	time		480	156	3	90174	90	86	0
+media	3014	council-tfd	time		480	196	6	82552	83	74	0
+armenia	3014	v0.1.5-play	time		480	176	3	126172	93	87	0
+armenia	3014	council-tfd	lost	unpaid	71	12	0	0	2	1	0
+bithynia	3014	v0.1.5-play	lost	conquered	43	0	0	0	4	3	0
+bithynia	3014	council-tfd	lost	conquered	43	0	0	0	4	3	0
+thracia	3014	v0.1.5-play	time		480	139	7	228046	53	45	0
+thracia	3014	council-tfd	time		480	145	7	272090	60	52	0
+numidia	3014	v0.1.5-play	lost	conquered	42	0	0	0	2	2	0
+numidia	3014	council-tfd	lost	conquered	51	0	0	0	2	2	0
+ptolemaic	3015	v0.1.5-play	WON		474	334	7	321826	101	91	474
+ptolemaic	3015	council-tfd	WON		472	334	10	330370	117	100	472
+seleucid	3015	v0.1.5-play	WON		449	334	5	154625	82	75	449
+seleucid	3015	council-tfd	time		480	318	6	160182	77	71	0
+carthage	3015	v0.1.5-play	time		480	244	13	354926	111	95	0
+carthage	3015	council-tfd	time		480	185	8	209037	102	89	0
+rome	3015	v0.1.5-play	time		480	257	10	252316	137	122	0
+rome	3015	council-tfd	time		480	158	14	361788	108	84	0
+greece	3015	v0.1.5-play	time		480	269	4	114917	102	97	0
+greece	3015	council-tfd	time		480	287	7	221081	111	102	0
+macedonia	3015	v0.1.5-play	time		480	301	6	181501	105	96	0
+macedonia	3015	council-tfd	time		480	287	8	152836	110	102	0
+media	3015	v0.1.5-play	lost	unpopular	278	106	10	172437	47	37	0
+media	3015	council-tfd	time		480	278	5	148149	93	87	0
+armenia	3015	v0.1.5-play	time		480	104	8	177273	91	78	0
+armenia	3015	council-tfd	time		480	135	10	264634	88	77	0
+bithynia	3015	v0.1.5-play	lost	unpaid	27	13	2	56890	3	1	0
+bithynia	3015	council-tfd	time		480	190	6	87324	82	72	0
+thracia	3015	v0.1.5-play	lost	unpopular	173	31	2	75353	19	13	0
+thracia	3015	council-tfd	time		480	226	4	81131	79	71	0
+numidia	3015	v0.1.5-play	lost	unpaid	31	9	1	30662	2	1	0
+numidia	3015	council-tfd	lost	unpaid	32	9	1	30667	2	1	0
+ptolemaic	3016	v0.1.5-play	WON		426	334	8	318960	78	68	426
+ptolemaic	3016	council-tfd	time		480	328	8	202445	79	67	0
+seleucid	3016	v0.1.5-play	WON		455	334	11	421820	102	87	455
+seleucid	3016	council-tfd	time		480	326	9	350555	92	77	0
+carthage	3016	v0.1.5-play	time		480	264	8	233833	100	86	0
+carthage	3016	council-tfd	time		480	279	11	284122	84	71	0
+rome	3016	v0.1.5-play	time		480	170	12	280900	88	73	0
+rome	3016	council-tfd	time		480	261	11	235838	130	117	0
+greece	3016	v0.1.5-play	time		480	244	9	255849	103	87	0
+greece	3016	council-tfd	time		480	291	7	146426	95	86	0
+macedonia	3016	v0.1.5-play	time		480	276	5	93888	109	104	0
+macedonia	3016	council-tfd	lost	conquered	319	0	11	200951	42	30	0
+media	3016	v0.1.5-play	time		480	178	8	233018	61	53	0
+media	3016	council-tfd	time		480	155	13	320155	63	49	0
+armenia	3016	v0.1.5-play	lost	conquered	202	0	3	34757	7	4	0
+armenia	3016	council-tfd	time		480	197	7	161409	81	72	0
+bithynia	3016	v0.1.5-play	lost	unpaid	48	10	2	83010	4	1	0
+bithynia	3016	council-tfd	lost	unpaid	48	10	2	83010	4	1	0
+thracia	3016	v0.1.5-play	lost	unpopular	237	39	3	47631	39	34	0
+thracia	3016	council-tfd	time		480	210	12	271368	106	91	0
+numidia	3016	v0.1.5-play	lost	unpaid	187	16	2	50167	20	18	0
+numidia	3016	council-tfd	lost	unpaid	94	9	2	30082	7	4	0
+ptolemaic	3017	v0.1.5-play	WON		384	334	0	0	61	60	384
+ptolemaic	3017	council-tfd	WON		396	334	4	95821	75	69	396
+seleucid	3017	v0.1.5-play	WON		477	334	8	221467	97	88	477
+seleucid	3017	council-tfd	WON		360	334	5	158293	88	79	360
+carthage	3017	v0.1.5-play	time		480	324	13	352336	111	96	0
+carthage	3017	council-tfd	time		480	309	9	290921	110	101	0
+rome	3017	v0.1.5-play	time		480	203	14	551497	114	99	0
+rome	3017	council-tfd	time		480	270	12	340691	112	99	0
+greece	3017	v0.1.5-play	time		480	307	6	99011	114	107	0
+greece	3017	council-tfd	time		480	304	4	79001	100	93	0
+macedonia	3017	v0.1.5-play	time		480	292	8	199104	118	106	0
+macedonia	3017	council-tfd	time		480	136	7	129557	89	80	0
+media	3017	v0.1.5-play	time		480	199	5	167557	74	66	0
+media	3017	council-tfd	time		480	246	7	116644	75	66	0
+armenia	3017	v0.1.5-play	lost	unpaid	39	8	0	0	1	1	0
+armenia	3017	council-tfd	lost	unpaid	39	8	0	0	1	1	0
+bithynia	3017	v0.1.5-play	time		480	182	6	142129	71	64	0
+bithynia	3017	council-tfd	time		480	158	5	169643	92	85	0
+thracia	3017	v0.1.5-play	time		480	303	9	119591	105	91	0
+thracia	3017	council-tfd	time		480	239	12	310144	82	68	0
+numidia	3017	v0.1.5-play	lost	unpaid	36	9	1	27362	2	1	0
+numidia	3017	council-tfd	lost	conquered	97	0	1	42933	4	2	0
+ptolemaic	3018	v0.1.5-play	WON		475	334	3	81764	99	91	475
+ptolemaic	3018	council-tfd	time		480	285	8	295123	110	99	0
+seleucid	3018	v0.1.5-play	WON		449	334	2	37183	76	74	449
+seleucid	3018	council-tfd	time		480	311	3	85753	88	84	0
+carthage	3018	v0.1.5-play	time		480	302	14	357122	120	103	0
+carthage	3018	council-tfd	time		480	270	13	266481	133	119	0
+rome	3018	v0.1.5-play	time		480	238	8	187029	98	87	0
+rome	3018	council-tfd	time		480	245	7	171137	87	74	0
+greece	3018	v0.1.5-play	time		480	305	6	108110	89	80	0
+greece	3018	council-tfd	time		480	288	6	89112	113	107	0
+macedonia	3018	v0.1.5-play	time		480	274	6	88762	103	92	0
+macedonia	3018	council-tfd	time		480	211	6	59487	118	110	0
+media	3018	v0.1.5-play	time		480	165	10	180842	80	68	0
+media	3018	council-tfd	time		480	196	8	247648	62	52	0
+armenia	3018	v0.1.5-play	lost	unpaid	72	6	1	22118	1	0	0
+armenia	3018	council-tfd	time		480	209	6	134740	72	64	0
+bithynia	3018	v0.1.5-play	lost	unpaid	13	9	0	0	1	1	0
+bithynia	3018	council-tfd	lost	unpaid	13	9	0	0	1	1	0
+thracia	3018	v0.1.5-play	lost	unpopular	159	8	6	175798	11	3	0
+thracia	3018	council-tfd	lost	unpopular	159	8	6	175798	11	3	0
+numidia	3018	v0.1.5-play	lost	unpaid	29	10	1	23624	1	0	0
+numidia	3018	council-tfd	lost	unpaid	29	10	1	23624	1	0	0
+ptolemaic	3019	v0.1.5-play	time		480	313	15	625040	86	69	0
+ptolemaic	3019	council-tfd	WON		446	334	9	206108	81	71	446
+seleucid	3019	v0.1.5-play	WON		458	334	9	266969	100	87	458
+seleucid	3019	council-tfd	WON		405	334	10	302750	112	98	405
+carthage	3019	v0.1.5-play	time		480	284	4	224164	112	100	0
+carthage	3019	council-tfd	lost	unpopular	331	161	12	407967	64	49	0
+rome	3019	v0.1.5-play	lost	unpopular	328	119	11	291473	56	44	0
+rome	3019	council-tfd	time		480	293	9	249923	100	88	0
+greece	3019	v0.1.5-play	time		480	291	4	76840	123	116	0
+greece	3019	council-tfd	time		480	249	1	27146	103	95	0
+macedonia	3019	v0.1.5-play	time		480	131	14	347514	86	71	0
+macedonia	3019	council-tfd	time		480	232	10	237311	82	71	0
+media	3019	v0.1.5-play	time		480	197	8	209453	89	77	0
+media	3019	council-tfd	time		480	196	1	45988	90	83	0
+armenia	3019	v0.1.5-play	time		480	187	5	131518	77	72	0
+armenia	3019	council-tfd	lost	unpaid	78	12	0	0	2	2	0
+bithynia	3019	v0.1.5-play	time		480	169	4	119229	100	92	0
+bithynia	3019	council-tfd	time		480	77	8	124430	113	99	0
+thracia	3019	v0.1.5-play	time		480	156	8	219527	75	66	0
+thracia	3019	council-tfd	time		480	235	4	100395	93	84	0
+numidia	3019	v0.1.5-play	lost	conquered	62	0	1	23226	2	0	0
+numidia	3019	council-tfd	lost	unpaid	34	7	1	23200	1	0	0
+ptolemaic	3020	v0.1.5-play	WON		279	334	3	50259	69	65	279
+ptolemaic	3020	council-tfd	WON		418	334	7	122796	86	78	418
+seleucid	3020	v0.1.5-play	time		480	315	8	220586	103	91	0
+seleucid	3020	council-tfd	WON		419	334	10	273451	102	87	419
+carthage	3020	v0.1.5-play	time		480	266	15	385687	102	85	0
+carthage	3020	council-tfd	time		480	307	5	98064	90	81	0
+rome	3020	v0.1.5-play	time		480	200	10	252970	87	73	0
+rome	3020	council-tfd	time		480	283	13	219629	128	114	0
+greece	3020	v0.1.5-play	time		480	303	9	186012	107	97	0
+greece	3020	council-tfd	time		480	257	7	145395	118	109	0
+macedonia	3020	v0.1.5-play	lost	unpaid	131	12	4	133485	17	11	0
+macedonia	3020	council-tfd	lost	unpaid	199	13	4	142124	20	15	0
+media	3020	v0.1.5-play	time		480	185	3	78698	88	83	0
+media	3020	council-tfd	time		480	158	8	181962	69	60	0
+armenia	3020	v0.1.5-play	lost	unpaid	30	7	0	0	0	0	0
+armenia	3020	council-tfd	lost	unpaid	30	7	0	0	0	0	0
+bithynia	3020	v0.1.5-play	time		480	157	1	35696	111	107	0
+bithynia	3020	council-tfd	time		480	176	5	109753	90	84	0
+thracia	3020	v0.1.5-play	lost	unpaid	90	28	2	32456	8	6	0
+thracia	3020	council-tfd	time		480	130	6	117525	98	89	0
+numidia	3020	v0.1.5-play	lost	unpaid	61	8	0	0	1	1	0
+numidia	3020	council-tfd	lost	unpaid	60	7	0	0	1	1	0
+ptolemaic	3021	v0.1.5-play	time		480	323	4	125579	82	75	0
+ptolemaic	3021	council-tfd	time		480	328	9	255760	75	63	0
+seleucid	3021	v0.1.5-play	WON		424	334	7	167018	97	88	424
+seleucid	3021	council-tfd	WON		329	334	2	61141	82	76	329
+carthage	3021	v0.1.5-play	WON		472	334	10	265319	109	98	472
+carthage	3021	council-tfd	time		480	315	8	242855	100	90	0
+rome	3021	v0.1.5-play	lost	unpopular	460	216	3	39612	111	106	0
+rome	3021	council-tfd	time		480	259	5	66645	113	105	0
+greece	3021	v0.1.5-play	time		480	297	9	190485	120	107	0
+greece	3021	council-tfd	time		480	243	6	90799	112	99	0
+macedonia	3021	v0.1.5-play	time		480	138	5	78638	50	43	0
+macedonia	3021	council-tfd	lost	unpopular	439	122	9	131050	55	43	0
+media	3021	v0.1.5-play	time		480	152	14	271537	96	80	0
+media	3021	council-tfd	time		480	193	7	91108	82	72	0
+armenia	3021	v0.1.5-play	lost	unpaid	63	6	2	33580	2	0	0
+armenia	3021	council-tfd	lost	conquered	88	0	3	47580	3	0	0
+bithynia	3021	v0.1.5-play	lost	conquered	43	0	1	12811	3	2	0
+bithynia	3021	council-tfd	lost	conquered	43	0	1	12811	3	2	0
+thracia	3021	v0.1.5-play	lost	unpopular	261	48	6	210116	20	12	0
+thracia	3021	council-tfd	lost	unpopular	98	21	2	46937	7	3	0
+numidia	3021	v0.1.5-play	lost	conquered	85	0	2	44477	3	1	0
+numidia	3021	council-tfd	lost	conquered	85	0	2	44477	3	1	0
+ptolemaic	3022	v0.1.5-play	time		480	297	5	189166	100	91	0
+ptolemaic	3022	council-tfd	time		480	316	7	393067	124	114	0
+seleucid	3022	v0.1.5-play	WON		478	334	3	91284	105	101	478
+seleucid	3022	council-tfd	WON		469	334	11	374995	105	93	469
+carthage	3022	v0.1.5-play	time		480	288	10	225737	103	92	0
+carthage	3022	council-tfd	time		480	256	13	404233	116	103	0
+rome	3022	v0.1.5-play	time		480	296	5	118766	114	105	0
+rome	3022	council-tfd	time		480	128	10	217560	87	74	0
+greece	3022	v0.1.5-play	time		480	323	7	115152	103	93	0
+greece	3022	council-tfd	time		480	322	7	134137	96	84	0
+macedonia	3022	v0.1.5-play	time		480	230	6	160392	94	85	0
+macedonia	3022	council-tfd	time		480	230	13	364484	104	84	0
+media	3022	v0.1.5-play	time		480	156	6	96051	53	43	0
+media	3022	council-tfd	time		480	158	3	98509	99	93	0
+armenia	3022	v0.1.5-play	lost	unpaid	18	8	0	0	0	0	0
+armenia	3022	council-tfd	lost	unpaid	18	8	0	0	0	0	0
+bithynia	3022	v0.1.5-play	lost	unpaid	188	25	4	115614	32	27	0
+bithynia	3022	council-tfd	lost	unpaid	176	15	3	77940	12	7	0
+thracia	3022	v0.1.5-play	time		480	202	4	61725	110	101	0
+thracia	3022	council-tfd	time		480	231	4	73841	81	74	0
+numidia	3022	v0.1.5-play	lost	unpaid	150	6	1	32063	3	1	0
+numidia	3022	council-tfd	lost	conquered	313	0	3	39647	17	13	0
+ptolemaic	3023	v0.1.5-play	WON		416	334	6	212564	63	56	416
+ptolemaic	3023	council-tfd	WON		347	334	5	148413	56	49	347
+seleucid	3023	v0.1.5-play	WON		450	334	3	134907	82	76	450
+seleucid	3023	council-tfd	time		480	321	8	307209	92	83	0
+carthage	3023	v0.1.5-play	time		480	252	13	427481	106	90	0
+carthage	3023	council-tfd	time		480	315	8	202634	126	116	0
+rome	3023	v0.1.5-play	lost	unpopular	228	76	1	10680	30	26	0
+rome	3023	council-tfd	lost	unpopular	403	121	11	279230	54	39	0
+greece	3023	v0.1.5-play	time		480	278	6	63222	92	83	0
+greece	3023	council-tfd	time		480	268	8	280474	97	88	0
+macedonia	3023	v0.1.5-play	time		480	155	6	177519	72	58	0
+macedonia	3023	council-tfd	time		480	264	6	173458	87	78	0
+media	3023	v0.1.5-play	lost	unpaid	30	20	0	0	1	1	0
+media	3023	council-tfd	lost	unpaid	30	20	0	0	1	1	0
+armenia	3023	v0.1.5-play	lost	conquered	41	0	1	17008	2	1	0
+armenia	3023	council-tfd	lost	unpaid	34	7	1	10096	2	1	0
+bithynia	3023	v0.1.5-play	lost	unpaid	21	10	0	0	1	1	0
+bithynia	3023	council-tfd	lost	unpaid	63	17	0	0	7	7	0
+thracia	3023	v0.1.5-play	time		480	252	8	184787	89	79	0
+thracia	3023	council-tfd	time		480	147	4	94584	47	43	0
+numidia	3023	v0.1.5-play	lost	unpaid	32	8	0	0	1	1	0
+numidia	3023	council-tfd	lost	unpaid	37	10	0	0	1	1	0
+ptolemaic	3024	v0.1.5-play	WON		354	334	2	48222	70	68	354
+ptolemaic	3024	council-tfd	lost	unpopular	428	225	4	92051	73	69	0
+seleucid	3024	v0.1.5-play	time		480	310	8	336777	100	90	0
+seleucid	3024	council-tfd	time		480	288	10	313322	112	99	0
+carthage	3024	v0.1.5-play	WON		427	334	15	602793	83	68	427
+carthage	3024	council-tfd	WON		440	334	14	419670	99	82	440
+rome	3024	v0.1.5-play	time		480	248	5	60494	119	108	0
+rome	3024	council-tfd	time		480	263	8	145761	111	100	0
+greece	3024	v0.1.5-play	time		480	288	3	88001	144	136	0
+greece	3024	council-tfd	time		480	291	9	185527	103	94	0
+macedonia	3024	v0.1.5-play	time		480	230	4	87057	106	100	0
+macedonia	3024	council-tfd	lost	unpaid	77	7	3	65544	9	6	0
+media	3024	v0.1.5-play	lost	unpopular	264	93	6	178722	33	26	0
+media	3024	council-tfd	time		480	245	2	57414	90	85	0
+armenia	3024	v0.1.5-play	lost	unpopular	122	14	3	37728	6	3	0
+armenia	3024	council-tfd	lost	unpaid	44	9	0	0	1	1	0
+bithynia	3024	v0.1.5-play	lost	unpaid	44	10	2	76497	3	1	0
+bithynia	3024	council-tfd	lost	unpaid	64	14	2	71707	4	1	0
+thracia	3024	v0.1.5-play	lost	unpaid	123	12	0	0	3	3	0
+thracia	3024	council-tfd	time		480	133	8	224406	67	58	0
+numidia	3024	v0.1.5-play	time		480	79	6	113481	76	69	0
+numidia	3024	council-tfd	lost	unpaid	45	14	0	0	1	1	0
+ptolemaic	3025	v0.1.5-play	WON		452	334	3	129888	67	62	452
+ptolemaic	3025	council-tfd	WON		375	334	7	249313	84	75	375
+seleucid	3025	v0.1.5-play	time		480	288	14	445790	73	55	0
+seleucid	3025	council-tfd	time		480	281	5	65066	110	100	0
+carthage	3025	v0.1.5-play	time		480	279	13	404739	133	118	0
+carthage	3025	council-tfd	time		480	263	17	567264	120	101	0
+rome	3025	v0.1.5-play	time		480	219	8	185827	77	65	0
+rome	3025	council-tfd	time		480	272	8	160699	95	83	0
+greece	3025	v0.1.5-play	time		480	320	4	129529	97	90	0
+greece	3025	council-tfd	time		480	305	7	125339	106	97	0
+macedonia	3025	v0.1.5-play	lost	unpaid	46	8	2	74888	5	3	0
+macedonia	3025	council-tfd	time		480	131	8	130606	69	59	0
+media	3025	v0.1.5-play	time		480	274	7	166113	99	91	0
+media	3025	council-tfd	time		480	267	8	238276	98	89	0
+armenia	3025	v0.1.5-play	lost	conquered	151	0	3	87075	6	3	0
+armenia	3025	council-tfd	lost	unpaid	48	8	0	0	0	0	0
+bithynia	3025	v0.1.5-play	lost	unpaid	74	12	0	0	4	4	0
+bithynia	3025	council-tfd	lost	unpaid	409	25	5	56499	60	55	0
+thracia	3025	v0.1.5-play	lost	unpopular	263	20	1	10627	12	7	0
+thracia	3025	council-tfd	lost	unpaid	68	6	1	23136	2	1	0
+numidia	3025	v0.1.5-play	lost	unpaid	71	10	2	48871	6	3	0
+numidia	3025	council-tfd	time		480	19	5	96568	104	95	0
+ptolemaic	3026	v0.1.5-play	lost	unpaid	426	183	3	32682	47	41	0
+ptolemaic	3026	council-tfd	WON		392	334	6	199395	82	74	392
+seleucid	3026	v0.1.5-play	time		480	324	6	154711	87	79	0
+seleucid	3026	council-tfd	time		480	323	7	178354	91	81	0
+carthage	3026	v0.1.5-play	time		480	299	9	285505	109	98	0
+carthage	3026	council-tfd	WON		447	334	7	182310	85	74	447
+rome	3026	v0.1.5-play	time		480	270	11	148028	100	88	0
+rome	3026	council-tfd	time		480	278	9	182915	107	98	0
+greece	3026	v0.1.5-play	time		480	272	4	83235	106	96	0
+greece	3026	council-tfd	time		480	248	5	97785	87	80	0
+macedonia	3026	v0.1.5-play	lost	unpopular	451	132	10	192185	43	31	0
+macedonia	3026	council-tfd	lost	unpopular	456	128	10	248198	68	55	0
+media	3026	v0.1.5-play	time		480	239	7	211331	69	58	0
+media	3026	council-tfd	time		480	294	6	127080	84	77	0
+armenia	3026	v0.1.5-play	lost	unpaid	44	15	1	35438	3	2	0
+armenia	3026	council-tfd	time		480	204	4	104882	85	77	0
+bithynia	3026	v0.1.5-play	lost	unpaid	208	12	4	134331	24	19	0
+bithynia	3026	council-tfd	time		480	157	6	107115	98	90	0
+thracia	3026	v0.1.5-play	time		480	218	6	103719	80	69	0
+thracia	3026	council-tfd	time		480	275	11	165254	99	86	0
+numidia	3026	v0.1.5-play	time		480	31	11	185841	73	60	0
+numidia	3026	council-tfd	lost	conquered	64	0	0	0	3	1	0
+ptolemaic	3027	v0.1.5-play	time		480	244	5	194201	68	59	0
+ptolemaic	3027	council-tfd	WON		419	334	4	186674	84	76	419
+seleucid	3027	v0.1.5-play	WON		449	334	11	372623	85	73	449
+seleucid	3027	council-tfd	WON		348	334	5	193007	83	74	348
+carthage	3027	v0.1.5-play	time		480	219	21	547979	109	86	0
+carthage	3027	council-tfd	time		480	288	15	368231	117	99	0
+rome	3027	v0.1.5-play	time		480	248	6	106675	124	114	0
+rome	3027	council-tfd	time		480	232	13	236415	125	109	0
+greece	3027	v0.1.5-play	time		480	240	9	211817	107	94	0
+greece	3027	council-tfd	WON		479	334	6	171464	106	98	479
+macedonia	3027	v0.1.5-play	time		480	190	8	119783	80	69	0
+macedonia	3027	council-tfd	lost	unpopular	202	19	6	171546	20	12	0
+media	3027	v0.1.5-play	time		480	164	10	226987	95	83	0
+media	3027	council-tfd	time		480	174	10	210415	99	87	0
+armenia	3027	v0.1.5-play	lost	unpaid	40	8	0	0	2	2	0
+armenia	3027	council-tfd	lost	unpaid	40	8	0	0	2	2	0
+bithynia	3027	v0.1.5-play	lost	conquered	54	0	2	45100	5	3	0
+bithynia	3027	council-tfd	lost	conquered	65	0	2	48600	5	3	0
+thracia	3027	v0.1.5-play	lost	unpopular	77	13	4	88304	9	3	0
+thracia	3027	council-tfd	lost	unpaid	74	16	3	134360	6	3	0
+numidia	3027	v0.1.5-play	lost	unpaid	34	8	1	29376	3	2	0
+numidia	3027	council-tfd	lost	unpaid	36	8	1	29376	3	2	0
+ptolemaic	3028	v0.1.5-play	WON		371	334	3	54522	70	65	371
+ptolemaic	3028	council-tfd	WON		442	334	10	306946	90	77	442
+seleucid	3028	v0.1.5-play	WON		453	334	4	148180	83	76	453
+seleucid	3028	council-tfd	WON		366	334	3	50334	83	81	366
+carthage	3028	v0.1.5-play	WON		464	334	11	382600	97	83	464
+carthage	3028	council-tfd	time		480	318	9	296953	96	82	0
+rome	3028	v0.1.5-play	time		480	193	5	122303	114	106	0
+rome	3028	council-tfd	time		480	233	6	130246	105	89	0
+greece	3028	v0.1.5-play	time		480	274	3	54088	118	113	0
+greece	3028	council-tfd	time		480	299	7	101161	107	98	0
+macedonia	3028	v0.1.5-play	time		480	242	5	61055	111	106	0
+macedonia	3028	council-tfd	time		480	224	7	158355	82	73	0
+media	3028	v0.1.5-play	time		480	224	6	174545	87	79	0
+media	3028	council-tfd	time		480	168	8	152430	76	64	0
+armenia	3028	v0.1.5-play	time		480	157	10	243165	85	73	0
+armenia	3028	council-tfd	lost	conquered	56	0	1	43304	3	2	0
+bithynia	3028	v0.1.5-play	lost	unpaid	37	11	1	13130	6	4	0
+bithynia	3028	council-tfd	time		480	150	7	193916	86	77	0
+thracia	3028	v0.1.5-play	lost	unpopular	393	35	6	141174	46	38	0
+thracia	3028	council-tfd	time		480	146	3	128862	62	57	0
+numidia	3028	v0.1.5-play	lost	unpaid	36	13	1	24062	1	0	0
+numidia	3028	council-tfd	lost	unpaid	36	13	1	24054	1	0	0
+ptolemaic	3029	v0.1.5-play	time		480	328	3	74075	65	62	0
+ptolemaic	3029	council-tfd	WON		443	334	5	153022	101	93	443
+seleucid	3029	v0.1.5-play	WON		372	334	3	67935	65	60	372
+seleucid	3029	council-tfd	WON		471	334	8	266387	108	97	471
+carthage	3029	v0.1.5-play	time		480	327	7	131751	99	93	0
+carthage	3029	council-tfd	time		480	310	10	286086	117	105	0
+rome	3029	v0.1.5-play	time		480	281	6	86128	104	97	0
+rome	3029	council-tfd	time		480	274	11	203143	91	78	0
+greece	3029	v0.1.5-play	WON		476	334	8	202746	97	86	476
+greece	3029	council-tfd	time		480	298	5	95351	141	133	0
+macedonia	3029	v0.1.5-play	lost	unpopular	246	23	4	163135	21	14	0
+macedonia	3029	council-tfd	lost	unpaid	53	14	0	0	4	4	0
+media	3029	v0.1.5-play	time		480	211	7	131440	76	67	0
+media	3029	council-tfd	time		480	172	8	110809	92	84	0
+armenia	3029	v0.1.5-play	lost	unpaid	85	19	1	28526	3	2	0
+armenia	3029	council-tfd	lost	unpaid	102	22	1	12094	5	4	0
+bithynia	3029	v0.1.5-play	lost	unpopular	87	13	0	0	7	7	0
+bithynia	3029	council-tfd	lost	unpaid	24	16	1	33153	5	3	0
+thracia	3029	v0.1.5-play	time		480	139	7	166915	81	71	0
+thracia	3029	council-tfd	time		480	157	12	231902	91	73	0
+numidia	3029	v0.1.5-play	time		480	29	5	142025	72	65	0
+numidia	3029	council-tfd	time		480	77	5	113104	97	91	0
+ptolemaic	3030	v0.1.5-play	WON		359	334	3	96713	70	66	359
+ptolemaic	3030	council-tfd	WON		322	334	2	166325	70	68	322
+seleucid	3030	v0.1.5-play	WON		360	334	4	145760	87	82	360
+seleucid	3030	council-tfd	WON		339	334	7	208789	86	78	339
+carthage	3030	v0.1.5-play	time		480	177	21	453583	131	102	0
+carthage	3030	council-tfd	time		480	280	16	406160	107	85	0
+rome	3030	v0.1.5-play	time		480	328	9	192214	114	103	0
+rome	3030	council-tfd	time		480	293	11	235551	107	94	0
+greece	3030	v0.1.5-play	time		480	286	10	289672	109	97	0
+greece	3030	council-tfd	time		480	302	6	141675	113	105	0
+macedonia	3030	v0.1.5-play	lost	unpaid	29	13	0	0	1	1	0
+macedonia	3030	council-tfd	lost	unpaid	29	14	0	0	1	1	0
+media	3030	v0.1.5-play	lost	unpopular	237	31	11	265286	27	15	0
+media	3030	council-tfd	time		480	221	9	289876	85	75	0
+armenia	3030	v0.1.5-play	lost	unpaid	64	15	1	32988	2	1	0
+armenia	3030	council-tfd	lost	conquered	106	0	0	0	3	1	0
+bithynia	3030	v0.1.5-play	time		480	173	2	64006	84	78	0
+bithynia	3030	council-tfd	lost	unpaid	144	26	2	11032	16	13	0
+thracia	3030	v0.1.5-play	time		480	234	7	186073	101	92	0
+thracia	3030	council-tfd	lost	unpaid	112	22	4	177377	8	4	0
+numidia	3030	v0.1.5-play	time		480	26	3	122107	24	21	0
+numidia	3030	council-tfd	time		480	51	7	137047	65	54	0
+ptolemaic	3031	v0.1.5-play	time		480	328	9	326284	68	59	0
+ptolemaic	3031	council-tfd	time		480	326	13	546627	83	67	0
+seleucid	3031	v0.1.5-play	time		480	306	7	187303	107	99	0
+seleucid	3031	council-tfd	WON		404	334	4	178810	95	88	404
+carthage	3031	v0.1.5-play	time		480	231	11	277784	124	108	0
+carthage	3031	council-tfd	time		480	317	13	334271	106	92	0
+rome	3031	v0.1.5-play	time		480	323	6	219256	117	110	0
+rome	3031	council-tfd	time		480	284	7	130438	97	88	0
+greece	3031	v0.1.5-play	time		480	278	6	102803	130	122	0
+greece	3031	council-tfd	time		480	250	6	126372	118	109	0
+macedonia	3031	v0.1.5-play	lost	unpopular	365	123	6	83437	49	40	0
+macedonia	3031	council-tfd	time		480	254	8	78345	116	106	0
+media	3031	v0.1.5-play	time		480	238	5	88389	94	88	0
+media	3031	council-tfd	time		480	199	6	190943	76	68	0
+armenia	3031	v0.1.5-play	time		480	273	5	140790	84	77	0
+armenia	3031	council-tfd	time		480	195	4	92585	79	73	0
+bithynia	3031	v0.1.5-play	lost	unpaid	64	9	0	0	4	4	0
+bithynia	3031	council-tfd	time		480	39	4	70405	84	77	0
+thracia	3031	v0.1.5-play	time		480	125	10	221860	67	55	0
+thracia	3031	council-tfd	time		480	121	8	176063	76	63	0
+numidia	3031	v0.1.5-play	lost	unpaid	51	8	0	0	1	1	0
+numidia	3031	council-tfd	lost	unpaid	72	14	0	0	1	1	0
+ptolemaic	3032	v0.1.5-play	time		480	266	16	605267	90	73	0
+ptolemaic	3032	council-tfd	WON		368	334	2	65372	75	71	368
+seleucid	3032	v0.1.5-play	time		480	327	4	120982	105	98	0
+seleucid	3032	council-tfd	WON		471	334	4	86663	101	95	471
+carthage	3032	v0.1.5-play	WON		324	334	8	211822	77	70	324
+carthage	3032	council-tfd	time		480	295	3	27816	99	93	0
+rome	3032	v0.1.5-play	time		480	308	3	74130	101	94	0
+rome	3032	council-tfd	time		480	160	16	358028	67	48	0
+greece	3032	v0.1.5-play	lost	unpopular	378	199	14	312397	80	61	0
+greece	3032	council-tfd	time		480	263	6	124561	106	98	0
+macedonia	3032	v0.1.5-play	time		480	150	8	122434	96	86	0
+macedonia	3032	council-tfd	time		480	257	6	146221	97	87	0
+media	3032	v0.1.5-play	lost	unpopular	202	93	4	73566	33	28	0
+media	3032	council-tfd	time		480	169	7	173533	92	81	0
+armenia	3032	v0.1.5-play	lost	unpaid	46	11	1	37351	4	3	0
+armenia	3032	council-tfd	lost	unpaid	59	12	2	52471	4	1	0
+bithynia	3032	v0.1.5-play	time		480	294	6	157699	82	73	0
+bithynia	3032	council-tfd	time		480	35	7	238347	72	64	0
+thracia	3032	v0.1.5-play	lost	unpopular	146	20	3	41181	12	7	0
+thracia	3032	council-tfd	lost	unpopular	144	20	4	71951	13	6	0
+numidia	3032	v0.1.5-play	lost	unpopular	154	7	4	72663	7	3	0
+numidia	3032	council-tfd	lost	unpaid	37	14	1	24073	1	0	0
+ptolemaic	3033	v0.1.5-play	time		480	275	11	318175	104	88	0
+ptolemaic	3033	council-tfd	time		480	194	11	363176	98	79	0
+seleucid	3033	v0.1.5-play	time		480	326	5	132196	88	79	0
+seleucid	3033	council-tfd	WON		419	334	5	240583	84	78	419
+carthage	3033	v0.1.5-play	WON		457	334	4	140169	91	85	457
+carthage	3033	council-tfd	time		480	283	8	234726	102	93	0
+rome	3033	v0.1.5-play	time		480	292	5	123694	83	77	0
+rome	3033	council-tfd	lost	unpopular	225	114	4	102535	28	22	0
+greece	3033	v0.1.5-play	time		480	298	9	205712	124	113	0
+greece	3033	council-tfd	time		480	241	14	325026	128	111	0
+macedonia	3033	v0.1.5-play	lost	unpopular	117	16	3	75397	12	8	0
+macedonia	3033	council-tfd	lost	conquered	134	0	3	39586	10	7	0
+media	3033	v0.1.5-play	lost	unpaid	153	29	3	55651	12	8	0
+media	3033	council-tfd	time		480	195	10	360901	73	60	0
+armenia	3033	v0.1.5-play	lost	unpaid	300	39	6	149133	35	27	0
+armenia	3033	council-tfd	lost	unpaid	90	10	0	0	0	0	0
+bithynia	3033	v0.1.5-play	lost	unpaid	74	20	1	10500	5	4	0
+bithynia	3033	council-tfd	lost	unpaid	50	18	0	0	2	1	0
+thracia	3033	v0.1.5-play	time		480	230	8	104146	110	100	0
+thracia	3033	council-tfd	time		480	313	5	124326	86	77	0
+numidia	3033	v0.1.5-play	lost	conquered	103	0	1	31408	4	3	0
+numidia	3033	council-tfd	lost	unpaid	44	10	0	0	1	1	0
+ptolemaic	3034	v0.1.5-play	time		480	326	7	223407	81	72	0
+ptolemaic	3034	council-tfd	time		480	328	10	365610	92	81	0
+seleucid	3034	v0.1.5-play	WON		384	334	6	192467	77	71	384
+seleucid	3034	council-tfd	WON		349	334	4	153243	71	63	349
+carthage	3034	v0.1.5-play	time		480	295	13	332906	107	89	0
+carthage	3034	council-tfd	WON		406	334	7	294674	84	76	406
+rome	3034	v0.1.5-play	time		480	213	11	217127	76	63	0
+rome	3034	council-tfd	time		480	175	11	210801	94	80	0
+greece	3034	v0.1.5-play	time		480	298	5	75582	122	115	0
+greece	3034	council-tfd	time		480	312	10	248390	99	82	0
+macedonia	3034	v0.1.5-play	lost	unpopular	147	21	4	130936	16	12	0
+macedonia	3034	council-tfd	time		480	246	11	177418	98	86	0
+media	3034	v0.1.5-play	lost	unpaid	31	17	1	23210	2	1	0
+media	3034	council-tfd	lost	unpaid	31	17	1	23210	2	1	0
+armenia	3034	v0.1.5-play	lost	unpaid	47	7	2	42174	3	0	0
+armenia	3034	council-tfd	time		480	179	7	224152	77	66	0
+bithynia	3034	v0.1.5-play	lost	unpaid	192	18	5	68993	31	26	0
+bithynia	3034	council-tfd	time		480	177	9	220906	75	65	0
+thracia	3034	v0.1.5-play	lost	unpaid	150	29	0	0	2	2	0
+thracia	3034	council-tfd	lost	unpopular	276	33	4	157653	12	6	0
+numidia	3034	v0.1.5-play	lost	conquered	117	0	2	45487	4	1	0
+numidia	3034	council-tfd	lost	conquered	117	0	2	45487	4	1	0
+ptolemaic	3035	v0.1.5-play	time		480	324	5	183081	62	52	0
+ptolemaic	3035	council-tfd	WON		440	334	9	329390	82	71	440
+seleucid	3035	v0.1.5-play	WON		371	334	1	5909	66	64	371
+seleucid	3035	council-tfd	time		480	327	6	241676	77	71	0
+carthage	3035	v0.1.5-play	time		480	302	13	546069	111	97	0
+carthage	3035	council-tfd	time		480	326	13	366711	112	98	0
+rome	3035	v0.1.5-play	time		480	235	10	248252	87	75	0
+rome	3035	council-tfd	time		480	238	3	93519	75	68	0
+greece	3035	v0.1.5-play	time		480	299	7	241662	94	85	0
+greece	3035	council-tfd	time		480	308	3	42334	108	101	0
+macedonia	3035	v0.1.5-play	time		480	284	7	178688	88	78	0
+macedonia	3035	council-tfd	time		480	284	4	125683	98	92	0
+media	3035	v0.1.5-play	time		480	197	9	219197	68	59	0
+media	3035	council-tfd	time		480	175	7	150411	69	61	0
+armenia	3035	v0.1.5-play	lost	unpaid	30	8	0	0	0	0	0
+armenia	3035	council-tfd	time		480	145	5	125750	91	82	0
+bithynia	3035	v0.1.5-play	lost	unpaid	459	7	6	99578	58	51	0
+bithynia	3035	council-tfd	lost	unpaid	66	14	1	22000	4	3	0
+thracia	3035	v0.1.5-play	lost	unpopular	181	47	3	53479	16	11	0
+thracia	3035	council-tfd	lost	unpopular	196	81	1	37101	26	22	0
+numidia	3035	v0.1.5-play	lost	conquered	40	0	0	0	2	1	0
+numidia	3035	council-tfd	lost	conquered	40	0	0	0	2	1	0
+ptolemaic	3036	v0.1.5-play	WON		437	334	6	264296	95	87	437
+ptolemaic	3036	council-tfd	WON		450	334	7	183106	104	95	450
+seleucid	3036	v0.1.5-play	WON		427	334	4	151012	88	83	427
+seleucid	3036	council-tfd	WON		456	334	6	138071	107	99	456
+carthage	3036	v0.1.5-play	time		480	327	9	213773	108	98	0
+carthage	3036	council-tfd	time		480	302	9	282073	104	95	0
+rome	3036	v0.1.5-play	time		480	226	5	77918	108	100	0
+rome	3036	council-tfd	time		480	235	7	169459	124	113	0
+greece	3036	v0.1.5-play	time		480	272	6	156017	113	105	0
+greece	3036	council-tfd	time		480	320	6	119318	119	110	0
+macedonia	3036	v0.1.5-play	lost	unpopular	274	128	8	257622	34	26	0
+macedonia	3036	council-tfd	time		480	306	6	119733	112	105	0
+media	3036	v0.1.5-play	time		480	218	7	138486	79	71	0
+media	3036	council-tfd	time		480	188	9	252272	74	63	0
+armenia	3036	v0.1.5-play	lost	unpaid	46	6	1	12726	3	2	0
+armenia	3036	council-tfd	lost	unpaid	46	6	1	12726	3	2	0
+bithynia	3036	v0.1.5-play	lost	unpaid	14	8	0	0	1	1	0
+bithynia	3036	council-tfd	lost	unpaid	14	8	0	0	1	1	0
+thracia	3036	v0.1.5-play	time		480	216	3	67306	79	73	0
+thracia	3036	council-tfd	time		480	134	7	186856	54	42	0
+numidia	3036	v0.1.5-play	time		480	33	8	198874	96	86	0
+numidia	3036	council-tfd	time		480	127	5	73837	85	76	0
+ptolemaic	3037	v0.1.5-play	time		480	328	5	135600	80	74	0
+ptolemaic	3037	council-tfd	time		480	327	5	149213	94	86	0
+seleucid	3037	v0.1.5-play	time		480	237	9	228764	116	104	0
+seleucid	3037	council-tfd	time		480	308	11	341990	123	108	0
+carthage	3037	v0.1.5-play	lost	unpopular	179	77	2	89762	25	20	0
+carthage	3037	council-tfd	WON		464	334	12	335706	83	70	464
+rome	3037	v0.1.5-play	time		480	201	6	133067	127	116	0
+rome	3037	council-tfd	time		480	152	7	150597	72	65	0
+greece	3037	v0.1.5-play	time		480	261	3	61339	81	76	0
+greece	3037	council-tfd	time		480	257	11	171406	110	98	0
+macedonia	3037	v0.1.5-play	lost	unpopular	183	27	3	46221	23	19	0
+macedonia	3037	council-tfd	lost	unpaid	59	12	0	0	7	7	0
+media	3037	v0.1.5-play	time		480	249	7	148582	86	76	0
+media	3037	council-tfd	lost	unpopular	155	35	4	107233	12	6	0
+armenia	3037	v0.1.5-play	time		480	186	7	132743	71	62	0
+armenia	3037	council-tfd	time		480	159	7	156480	92	83	0
+bithynia	3037	v0.1.5-play	lost	unpaid	14	8	0	0	1	1	0
+bithynia	3037	council-tfd	lost	unpaid	14	8	0	0	1	1	0
+thracia	3037	v0.1.5-play	lost	unpaid	78	10	0	0	0	0	0
+thracia	3037	council-tfd	lost	unpaid	149	9	3	95437	4	1	0
+numidia	3037	v0.1.5-play	lost	conquered	122	0	4	62143	9	5	0
+numidia	3037	council-tfd	lost	conquered	121	0	4	92732	9	4	0
+ptolemaic	3038	v0.1.5-play	time		480	322	16	544803	101	79	0
+ptolemaic	3038	council-tfd	WON		438	334	6	172395	95	89	438
+seleucid	3038	v0.1.5-play	WON		388	334	3	74842	74	71	388
+seleucid	3038	council-tfd	WON		444	334	8	187221	100	91	444
+carthage	3038	v0.1.5-play	time		480	196	13	346858	98	80	0
+carthage	3038	council-tfd	time		480	190	10	318635	86	73	0
+rome	3038	v0.1.5-play	time		480	242	8	225726	108	98	0
+rome	3038	council-tfd	time		480	153	10	272248	74	62	0
+greece	3038	v0.1.5-play	time		480	269	12	329468	119	103	0
+greece	3038	council-tfd	time		480	294	10	218340	93	81	0
+macedonia	3038	v0.1.5-play	time		480	134	4	55437	74	68	0
+macedonia	3038	council-tfd	time		480	168	9	179694	80	68	0
+media	3038	v0.1.5-play	time		480	175	6	188540	84	76	0
+media	3038	council-tfd	time		480	216	12	264125	89	73	0
+armenia	3038	v0.1.5-play	lost	unpaid	59	8	0	0	4	2	0
+armenia	3038	council-tfd	lost	conquered	123	0	2	24500	6	2	0
+bithynia	3038	v0.1.5-play	lost	unpaid	16	8	0	0	1	1	0
+bithynia	3038	council-tfd	lost	unpaid	16	8	0	0	1	1	0
+thracia	3038	v0.1.5-play	time		480	178	6	97323	85	76	0
+thracia	3038	council-tfd	time		480	67	11	251628	58	44	0
+numidia	3038	v0.1.5-play	lost	unpaid	31	13	1	20783	2	1	0
+numidia	3038	council-tfd	lost	unpaid	43	9	1	19554	3	2	0
+ptolemaic	3039	v0.1.5-play	WON		392	334	3	121262	73	68	392
+ptolemaic	3039	council-tfd	WON		443	334	6	105744	89	79	443
+seleucid	3039	v0.1.5-play	WON		361	334	4	185177	91	87	361
+seleucid	3039	council-tfd	WON		356	334	5	165000	87	82	356
+carthage	3039	v0.1.5-play	WON		430	334	9	234509	98	88	430
+carthage	3039	council-tfd	time		480	276	9	258547	96	87	0
+rome	3039	v0.1.5-play	time		480	241	8	150208	102	94	0
+rome	3039	council-tfd	time		480	185	14	363089	102	86	0
+greece	3039	v0.1.5-play	lost	unpopular	326	135	9	167835	63	52	0
+greece	3039	council-tfd	time		480	278	8	128997	106	98	0
+macedonia	3039	v0.1.5-play	time		480	245	8	227565	126	114	0
+macedonia	3039	council-tfd	time		480	164	10	296397	114	100	0
+media	3039	v0.1.5-play	lost	unpopular	78	22	2	113108	6	3	0
+media	3039	council-tfd	time		480	219	9	230708	81	71	0
+armenia	3039	v0.1.5-play	time		480	172	8	144722	97	88	0
+armenia	3039	council-tfd	lost	unpaid	72	14	2	40470	2	0	0
+bithynia	3039	v0.1.5-play	lost	unpaid	44	11	0	0	3	3	0
+bithynia	3039	council-tfd	lost	unpaid	59	11	1	33212	6	5	0
+thracia	3039	v0.1.5-play	time		480	300	7	265501	98	92	0
+thracia	3039	council-tfd	time		480	272	6	146806	107	96	0
+numidia	3039	v0.1.5-play	lost	conquered	202	0	1	46716	8	6	0
+numidia	3039	council-tfd	time		480	41	2	80684	18	15	0
+ptolemaic	3040	v0.1.5-play	WON		430	334	6	194053	90	81	430
+ptolemaic	3040	council-tfd	WON		407	334	10	285226	99	87	407
+seleucid	3040	v0.1.5-play	WON		455	334	7	148339	93	84	455
+seleucid	3040	council-tfd	time		480	271	13	352454	126	109	0
+carthage	3040	v0.1.5-play	time		480	297	10	259518	117	103	0
+carthage	3040	council-tfd	time		480	230	13	338071	111	96	0
+rome	3040	v0.1.5-play	time		480	305	1	12578	109	103	0
+rome	3040	council-tfd	time		480	307	5	155443	101	94	0
+greece	3040	v0.1.5-play	lost	unpopular	399	125	13	260920	65	49	0
+greece	3040	council-tfd	time		480	247	10	193292	100	87	0
+macedonia	3040	v0.1.5-play	time		480	202	9	148598	118	104	0
+macedonia	3040	council-tfd	time		480	251	7	161224	113	103	0
+media	3040	v0.1.5-play	time		480	198	5	117410	74	68	0
+media	3040	council-tfd	time		480	181	6	131596	74	67	0
+armenia	3040	v0.1.5-play	lost	unpaid	35	7	0	0	5	5	0
+armenia	3040	council-tfd	time		480	153	4	75139	90	84	0
+bithynia	3040	v0.1.5-play	time		480	174	5	85266	81	76	0
+bithynia	3040	council-tfd	time		480	145	9	211724	104	95	0
+thracia	3040	v0.1.5-play	time		480	267	9	210797	112	103	0
+thracia	3040	council-tfd	time		480	229	6	113429	93	86	0
+numidia	3040	v0.1.5-play	lost	unpaid	56	7	2	62824	2	0	0
+numidia	3040	council-tfd	lost	unpaid	56	7	2	62824	2	0	0
+ptolemaic	3041	v0.1.5-play	time		480	300	5	221261	79	68	0
+ptolemaic	3041	council-tfd	time		480	298	5	212136	96	87	0
+seleucid	3041	v0.1.5-play	WON		423	334	6	202755	87	80	423
+seleucid	3041	council-tfd	WON		443	334	7	227477	98	89	443
+carthage	3041	v0.1.5-play	WON		334	334	6	151441	81	76	334
+carthage	3041	council-tfd	WON		368	334	8	215487	72	62	368
+rome	3041	v0.1.5-play	time		480	198	11	241824	97	78	0
+rome	3041	council-tfd	time		480	202	9	162375	110	98	0
+greece	3041	v0.1.5-play	time		480	302	5	149797	95	89	0
+greece	3041	council-tfd	time		480	290	7	114654	107	99	0
+macedonia	3041	v0.1.5-play	time		480	285	7	165756	116	109	0
+macedonia	3041	council-tfd	time		480	252	5	139885	112	104	0
+media	3041	v0.1.5-play	time		480	178	5	113364	88	80	0
+media	3041	council-tfd	time		480	178	5	113364	88	80	0
+armenia	3041	v0.1.5-play	lost	conquered	54	0	1	29470	1	0	0
+armenia	3041	council-tfd	lost	conquered	54	0	1	29470	1	0	0
+bithynia	3041	v0.1.5-play	lost	unpaid	30	11	0	0	1	1	0
+bithynia	3041	council-tfd	lost	unpaid	30	11	0	0	1	1	0
+thracia	3041	v0.1.5-play	lost	unpaid	190	33	3	55840	24	18	0
+thracia	3041	council-tfd	lost	unpaid	276	76	3	59544	26	22	0
+numidia	3041	v0.1.5-play	lost	conquered	152	0	2	88173	4	2	0
+numidia	3041	council-tfd	lost	conquered	98	0	2	81707	3	1	0
+ptolemaic	3042	v0.1.5-play	WON		402	334	6	141844	79	72	402
+ptolemaic	3042	council-tfd	WON		420	334	4	145215	69	64	420
+seleucid	3042	v0.1.5-play	WON		376	334	6	100466	89	82	376
+seleucid	3042	council-tfd	time		480	313	9	239992	92	81	0
+carthage	3042	v0.1.5-play	WON		473	334	9	307175	108	94	473
+carthage	3042	council-tfd	time		480	324	5	118361	100	90	0
+rome	3042	v0.1.5-play	time		480	206	7	138733	117	108	0
+rome	3042	council-tfd	time		480	132	9	211612	106	91	0
+greece	3042	v0.1.5-play	time		480	192	8	107273	123	107	0
+greece	3042	council-tfd	time		480	168	15	450419	73	51	0
+macedonia	3042	v0.1.5-play	time		480	291	8	166158	88	79	0
+macedonia	3042	council-tfd	time		480	144	6	116772	59	48	0
+media	3042	v0.1.5-play	time		480	153	11	189760	87	75	0
+media	3042	council-tfd	time		480	240	9	189911	89	78	0
+armenia	3042	v0.1.5-play	time		480	193	5	74338	75	68	0
+armenia	3042	council-tfd	lost	unpaid	328	16	4	94998	32	27	0
+bithynia	3042	v0.1.5-play	lost	unpaid	81	18	2	102137	9	7	0
+bithynia	3042	council-tfd	time		480	202	3	86272	109	106	0
+thracia	3042	v0.1.5-play	lost	unpopular	262	7	7	185175	8	0	0
+thracia	3042	council-tfd	lost	conquered	104	0	2	62500	3	0	0
+numidia	3042	v0.1.5-play	lost	unpaid	65	11	1	20141	3	1	0
+numidia	3042	council-tfd	time		480	190	4	110359	84	80	0
+ptolemaic	3043	v0.1.5-play	WON		448	334	12	405510	99	85	448
+ptolemaic	3043	council-tfd	time		480	316	6	165531	106	96	0
+seleucid	3043	v0.1.5-play	time		480	316	9	318106	98	87	0
+seleucid	3043	council-tfd	lost	unpopular	441	237	11	293300	91	75	0
+carthage	3043	v0.1.5-play	WON		338	334	3	91932	76	71	338
+carthage	3043	council-tfd	time		480	248	14	462825	112	95	0
+rome	3043	v0.1.5-play	time		480	241	9	185936	83	69	0
+rome	3043	council-tfd	time		480	237	8	143647	86	77	0
+greece	3043	v0.1.5-play	lost	unpopular	387	199	5	126880	86	77	0
+greece	3043	council-tfd	time		480	312	5	98868	112	106	0
+macedonia	3043	v0.1.5-play	time		480	304	9	203756	110	96	0
+macedonia	3043	council-tfd	time		480	236	13	304893	100	84	0
+media	3043	v0.1.5-play	time		480	173	1	46082	81	78	0
+media	3043	council-tfd	lost	unpaid	150	26	2	60713	18	16	0
+armenia	3043	v0.1.5-play	lost	unpaid	55	13	0	0	0	0	0
+armenia	3043	council-tfd	time		480	266	7	226503	69	62	0
+bithynia	3043	v0.1.5-play	lost	unpaid	42	9	0	0	6	6	0
+bithynia	3043	council-tfd	lost	unpaid	329	12	4	65449	51	44	0
+thracia	3043	v0.1.5-play	time		480	197	6	116069	114	102	0
+thracia	3043	council-tfd	time		480	243	5	101878	85	75	0
+numidia	3043	v0.1.5-play	time		480	30	4	97090	34	29	0
+numidia	3043	council-tfd	lost	unpaid	36	13	0	0	0	0	0
+ptolemaic	3044	v0.1.5-play	WON		387	334	2	21664	67	63	387
+ptolemaic	3044	council-tfd	WON		461	334	4	142437	99	90	461
+seleucid	3044	v0.1.5-play	WON		430	334	4	200610	102	92	430
+seleucid	3044	council-tfd	WON		467	334	5	75285	100	93	467
+carthage	3044	v0.1.5-play	time		480	318	12	257780	111	99	0
+carthage	3044	council-tfd	WON		456	334	7	226796	88	79	456
+rome	3044	v0.1.5-play	time		480	208	10	151539	138	125	0
+rome	3044	council-tfd	time		480	289	9	169831	116	105	0
+greece	3044	v0.1.5-play	time		480	216	13	362517	98	77	0
+greece	3044	council-tfd	lost	unpopular	232	93	4	110208	44	36	0
+macedonia	3044	v0.1.5-play	time		480	233	7	206870	85	75	0
+macedonia	3044	council-tfd	time		480	218	6	118495	121	106	0
+media	3044	v0.1.5-play	lost	unpaid	42	10	1	17910	2	0	0
+media	3044	council-tfd	lost	unpaid	42	10	1	17910	2	0	0
+armenia	3044	v0.1.5-play	time		480	178	6	114574	81	70	0
+armenia	3044	council-tfd	time		480	173	9	243748	103	93	0
+bithynia	3044	v0.1.5-play	time		480	20	10	162862	55	45	0
+bithynia	3044	council-tfd	time		480	197	7	195860	82	72	0
+thracia	3044	v0.1.5-play	lost	unpopular	338	31	5	162105	45	37	0
+thracia	3044	council-tfd	time		480	137	12	263689	59	46	0
+numidia	3044	v0.1.5-play	lost	unpaid	92	6	0	0	0	0	0
+numidia	3044	council-tfd	lost	unpaid	92	6	0	0	0	0	0
+ptolemaic	3045	v0.1.5-play	time		480	319	5	166488	101	93	0
+ptolemaic	3045	council-tfd	WON		471	334	9	389963	112	98	471
+seleucid	3045	v0.1.5-play	WON		479	334	7	214356	110	100	479
+seleucid	3045	council-tfd	time		480	309	10	158524	94	81	0
+carthage	3045	v0.1.5-play	lost	unpopular	424	193	9	211958	80	69	0
+carthage	3045	council-tfd	WON		468	334	6	138348	93	83	468
+rome	3045	v0.1.5-play	WON		452	334	8	212336	94	86	452
+rome	3045	council-tfd	time		480	220	9	302542	93	83	0
+greece	3045	v0.1.5-play	time		480	319	6	92774	103	94	0
+greece	3045	council-tfd	time		480	301	8	237876	103	94	0
+macedonia	3045	v0.1.5-play	time		480	233	9	176811	98	86	0
+macedonia	3045	council-tfd	time		480	143	9	198287	76	65	0
+media	3045	v0.1.5-play	time		480	156	9	227652	56	47	0
+media	3045	council-tfd	time		480	270	2	64252	83	77	0
+armenia	3045	v0.1.5-play	time		480	155	4	80735	86	81	0
+armenia	3045	council-tfd	time		480	223	9	352682	79	68	0
+bithynia	3045	v0.1.5-play	lost	unpaid	26	9	0	0	2	1	0
+bithynia	3045	council-tfd	lost	unpaid	26	9	0	0	2	1	0
+thracia	3045	v0.1.5-play	lost	unpopular	353	127	10	182374	53	44	0
+thracia	3045	council-tfd	time		480	245	11	241457	102	88	0
+numidia	3045	v0.1.5-play	lost	conquered	84	0	0	0	4	3	0
+numidia	3045	council-tfd	lost	conquered	87	0	0	0	4	3	0
+ptolemaic	3046	v0.1.5-play	time		480	326	7	170054	102	93	0
+ptolemaic	3046	council-tfd	WON		466	334	11	345459	107	91	466
+seleucid	3046	v0.1.5-play	WON		445	334	6	200459	83	73	445
+seleucid	3046	council-tfd	time		480	298	6	213881	104	92	0
+carthage	3046	v0.1.5-play	WON		430	334	10	393807	91	81	430
+carthage	3046	council-tfd	time		480	299	9	271227	84	71	0
+rome	3046	v0.1.5-play	lost	unpopular	359	143	13	318120	69	55	0
+rome	3046	council-tfd	time		480	212	10	179756	103	91	0
+greece	3046	v0.1.5-play	time		480	289	2	18482	108	105	0
+greece	3046	council-tfd	time		480	235	8	166400	113	101	0
+macedonia	3046	v0.1.5-play	time		480	254	15	281886	91	75	0
+macedonia	3046	council-tfd	time		480	283	11	177207	102	89	0
+media	3046	v0.1.5-play	time		480	188	11	315184	85	73	0
+media	3046	council-tfd	time		480	158	7	153908	80	71	0
+armenia	3046	v0.1.5-play	time		480	161	4	42571	85	76	0
+armenia	3046	council-tfd	lost	unpaid	51	6	1	10913	3	2	0
+bithynia	3046	v0.1.5-play	lost	unpaid	108	16	3	77217	11	8	0
+bithynia	3046	council-tfd	lost	unpaid	62	7	3	88288	7	4	0
+thracia	3046	v0.1.5-play	time		480	258	10	210602	104	93	0
+thracia	3046	council-tfd	time		480	285	6	110747	109	100	0
+numidia	3046	v0.1.5-play	lost	unpaid	31	9	0	0	1	1	0
+numidia	3046	council-tfd	lost	unpaid	32	8	0	0	1	1	0
+ptolemaic	3047	v0.1.5-play	WON		328	334	1	55394	50	48	328
+ptolemaic	3047	council-tfd	WON		306	334	1	15483	62	60	306
+seleucid	3047	v0.1.5-play	time		480	306	6	160509	87	76	0
+seleucid	3047	council-tfd	time		480	286	12	333604	101	85	0
+carthage	3047	v0.1.5-play	time		480	197	9	303003	116	106	0
+carthage	3047	council-tfd	WON		476	334	16	319698	129	112	476
+rome	3047	v0.1.5-play	time		480	279	6	136663	90	79	0
+rome	3047	council-tfd	lost	unpopular	314	140	10	185966	44	33	0
+greece	3047	v0.1.5-play	lost	unpopular	237	115	3	56114	34	30	0
+greece	3047	council-tfd	time		480	255	13	245756	102	86	0
+macedonia	3047	v0.1.5-play	time		480	276	12	206677	95	81	0
+macedonia	3047	council-tfd	lost	unpopular	289	130	6	57419	54	46	0
+media	3047	v0.1.5-play	lost	unpaid	51	21	0	0	3	3	0
+media	3047	council-tfd	lost	unpaid	39	21	0	0	0	0	0
+armenia	3047	v0.1.5-play	time		480	173	7	152881	83	71	0
+armenia	3047	council-tfd	lost	unpaid	166	23	4	59237	22	18	0
+bithynia	3047	v0.1.5-play	lost	unpaid	50	10	1	9467	5	3	0
+bithynia	3047	council-tfd	lost	unpaid	61	12	4	87761	9	4	0
+thracia	3047	v0.1.5-play	lost	unpopular	323	218	5	111267	80	73	0
+thracia	3047	council-tfd	time		480	318	7	121016	105	99	0
+numidia	3047	v0.1.5-play	time		480	28	5	96004	82	77	0
+numidia	3047	council-tfd	time		480	65	2	59957	90	85	0
+ptolemaic	3048	v0.1.5-play	WON		447	334	4	182868	82	75	447
+ptolemaic	3048	council-tfd	time		480	327	9	344995	94	82	0
+seleucid	3048	v0.1.5-play	WON		338	334	2	67392	76	69	338
+seleucid	3048	council-tfd	WON		327	334	2	51149	71	66	327
+carthage	3048	v0.1.5-play	WON		473	334	9	209975	109	99	473
+carthage	3048	council-tfd	time		480	235	18	633500	110	88	0
+rome	3048	v0.1.5-play	time		480	165	7	141617	106	96	0
+rome	3048	council-tfd	time		480	240	8	201070	116	105	0
+greece	3048	v0.1.5-play	lost	unpopular	107	41	1	77415	10	8	0
+greece	3048	council-tfd	time		480	296	8	187219	118	107	0
+macedonia	3048	v0.1.5-play	time		480	253	4	122256	95	91	0
+macedonia	3048	council-tfd	time		480	163	4	91678	97	90	0
+media	3048	v0.1.5-play	time		480	196	7	219043	77	69	0
+media	3048	council-tfd	time		480	300	6	172300	77	69	0
+armenia	3048	v0.1.5-play	lost	unpaid	104	14	3	89604	7	4	0
+armenia	3048	council-tfd	lost	unpaid	64	6	2	29783	4	2	0
+bithynia	3048	v0.1.5-play	time		480	167	12	276237	104	88	0
+bithynia	3048	council-tfd	lost	unpaid	370	7	8	228197	57	47	0
+thracia	3048	v0.1.5-play	lost	unpopular	279	23	7	211530	30	19	0
+thracia	3048	council-tfd	lost	unpaid	222	29	3	69768	14	10	0
+numidia	3048	v0.1.5-play	time		480	13	6	260661	22	16	0
+numidia	3048	council-tfd	lost	conquered	266	0	2	30108	9	6	0
+ptolemaic	3049	v0.1.5-play	time		480	328	3	105147	79	76	0
+ptolemaic	3049	council-tfd	WON		355	334	4	48741	92	85	355
+seleucid	3049	v0.1.5-play	WON		449	334	2	60360	80	75	449
+seleucid	3049	council-tfd	WON		467	334	4	75779	107	101	467
+carthage	3049	v0.1.5-play	WON		397	334	4	158450	69	64	397
+carthage	3049	council-tfd	lost	unpopular	389	209	11	293958	76	64	0
+rome	3049	v0.1.5-play	time		480	217	5	72355	108	100	0
+rome	3049	council-tfd	time		480	288	5	88150	121	111	0
+greece	3049	v0.1.5-play	time		480	239	10	199191	94	81	0
+greece	3049	council-tfd	time		480	230	4	29141	87	81	0
+macedonia	3049	v0.1.5-play	lost	unpaid	76	9	3	143357	5	1	0
+macedonia	3049	council-tfd	lost	unpaid	89	6	3	106357	4	1	0
+media	3049	v0.1.5-play	time		480	227	10	195410	103	92	0
+media	3049	council-tfd	time		480	255	7	114113	90	82	0
+armenia	3049	v0.1.5-play	lost	conquered	53	0	2	42660	2	0	0
+armenia	3049	council-tfd	lost	conquered	53	0	2	42660	2	0	0
+bithynia	3049	v0.1.5-play	lost	unpaid	21	6	1	45600	2	0	0
+bithynia	3049	council-tfd	lost	unpaid	21	6	1	45600	2	0	0
+thracia	3049	v0.1.5-play	time		480	261	6	145399	100	92	0
+thracia	3049	council-tfd	time		480	202	5	123581	122	115	0
+numidia	3049	v0.1.5-play	lost	unpopular	88	7	3	109247	3	0	0
+numidia	3049	council-tfd	lost	unpopular	75	8	2	51544	2	0	0
+ptolemaic	3050	v0.1.5-play	time		480	320	7	276131	81	71	0
+ptolemaic	3050	council-tfd	WON		425	334	4	146607	79	73	425
+seleucid	3050	v0.1.5-play	time		480	324	4	161786	101	95	0
+seleucid	3050	council-tfd	WON		441	334	5	133490	87	79	441
+carthage	3050	v0.1.5-play	lost	unpopular	254	164	12	453682	53	40	0
+carthage	3050	council-tfd	WON		465	334	7	193599	107	97	465
+rome	3050	v0.1.5-play	time		480	302	8	143482	86	74	0
+rome	3050	council-tfd	time		480	281	4	46260	100	92	0
+greece	3050	v0.1.5-play	lost	unpopular	134	73	5	202647	15	9	0
+greece	3050	council-tfd	time		480	253	7	224958	110	98	0
+macedonia	3050	v0.1.5-play	lost	conquered	68	0	3	44356	10	7	0
+macedonia	3050	council-tfd	lost	conquered	69	0	3	44356	10	7	0
+media	3050	v0.1.5-play	time		480	154	6	118149	84	74	0
+media	3050	council-tfd	time		480	242	7	154819	95	85	0
+armenia	3050	v0.1.5-play	time		480	32	6	125470	61	51	0
+armenia	3050	council-tfd	time		480	211	7	105311	111	103	0
+bithynia	3050	v0.1.5-play	time		480	52	9	195453	67	53	0
+bithynia	3050	council-tfd	time		480	103	10	146478	100	87	0
+thracia	3050	v0.1.5-play	time		480	255	3	36155	94	89	0
+thracia	3050	council-tfd	time		480	221	9	188374	85	77	0
+numidia	3050	v0.1.5-play	lost	unpaid	178	17	1	7862	9	7	0
+numidia	3050	council-tfd	lost	unpaid	178	17	1	7862	9	7	0
+ptolemaic	3051	v0.1.5-play	WON		349	334	6	251477	84	76	349
+ptolemaic	3051	council-tfd	WON		429	334	5	82130	93	84	429
+seleucid	3051	v0.1.5-play	time		480	326	7	248732	88	80	0
+seleucid	3051	council-tfd	WON		439	334	7	320646	116	106	439
+carthage	3051	v0.1.5-play	time		480	320	15	365168	97	80	0
+carthage	3051	council-tfd	time		480	230	15	485277	84	67	0
+rome	3051	v0.1.5-play	time		480	261	7	247056	119	109	0
+rome	3051	council-tfd	time		480	314	10	171944	101	90	0
+greece	3051	v0.1.5-play	time		480	275	5	111586	120	110	0
+greece	3051	council-tfd	time		480	293	7	84138	86	77	0
+macedonia	3051	v0.1.5-play	time		480	240	5	289409	85	76	0
+macedonia	3051	council-tfd	time		480	225	10	257339	102	92	0
+media	3051	v0.1.5-play	time		480	246	11	230549	89	76	0
+media	3051	council-tfd	time		480	263	7	230451	86	74	0
+armenia	3051	v0.1.5-play	time		480	175	2	86213	66	62	0
+armenia	3051	council-tfd	time		480	239	5	92630	74	68	0
+bithynia	3051	v0.1.5-play	time		480	197	5	68108	86	76	0
+bithynia	3051	council-tfd	time		480	153	5	165635	94	87	0
+thracia	3051	v0.1.5-play	lost	unpaid	239	26	7	118245	28	19	0
+thracia	3051	council-tfd	lost	unpopular	358	11	7	179439	35	26	0
+numidia	3051	v0.1.5-play	time		480	166	7	142104	80	69	0
+numidia	3051	council-tfd	time		480	177	8	176305	90	80	0
+ptolemaic	3052	v0.1.5-play	time		480	316	8	247681	99	87	0
+ptolemaic	3052	council-tfd	WON		457	334	5	211574	80	74	457
+seleucid	3052	v0.1.5-play	time		480	306	11	350555	96	81	0
+seleucid	3052	council-tfd	WON		379	334	4	197569	84	78	379
+carthage	3052	v0.1.5-play	WON		448	334	13	358253	103	87	448
+carthage	3052	council-tfd	time		480	277	13	421880	112	94	0
+rome	3052	v0.1.5-play	time		480	191	13	214250	127	111	0
+rome	3052	council-tfd	time		480	230	7	107888	101	89	0
+greece	3052	v0.1.5-play	time		480	268	6	161698	120	111	0
+greece	3052	council-tfd	lost	unpopular	459	203	5	194917	69	61	0
+macedonia	3052	v0.1.5-play	lost	unpaid	34	17	0	0	2	2	0
+macedonia	3052	council-tfd	lost	unpaid	34	17	0	0	2	2	0
+media	3052	v0.1.5-play	time		480	186	6	258958	60	53	0
+media	3052	council-tfd	time		480	183	8	349665	83	71	0
+armenia	3052	v0.1.5-play	time		480	186	9	225548	91	81	0
+armenia	3052	council-tfd	lost	unpaid	41	10	0	0	3	2	0
+bithynia	3052	v0.1.5-play	lost	unpaid	192	32	1	10060	28	27	0
+bithynia	3052	council-tfd	time		480	176	5	82955	90	81	0
+thracia	3052	v0.1.5-play	lost	unpopular	134	29	2	41564	10	7	0
+thracia	3052	council-tfd	lost	unpaid	70	12	3	75214	10	7	0
+numidia	3052	v0.1.5-play	time		480	49	8	170913	62	52	0
+numidia	3052	council-tfd	time		480	49	5	126012	73	66	0
+ptolemaic	3053	v0.1.5-play	WON		436	334	4	68261	97	92	436
+ptolemaic	3053	council-tfd	WON		430	334	6	165112	99	89	430
+seleucid	3053	v0.1.5-play	time		480	304	15	673971	114	96	0
+seleucid	3053	council-tfd	time		480	327	4	143188	74	70	0
+carthage	3053	v0.1.5-play	time		480	189	13	352256	119	102	0
+carthage	3053	council-tfd	WON		424	334	8	140470	97	88	424
+rome	3053	v0.1.5-play	time		480	235	13	246054	113	95	0
+rome	3053	council-tfd	time		480	233	7	80158	105	92	0
+greece	3053	v0.1.5-play	time		480	255	12	219229	101	88	0
+greece	3053	council-tfd	time		480	285	4	109117	113	105	0
+macedonia	3053	v0.1.5-play	time		480	290	6	86435	101	93	0
+macedonia	3053	council-tfd	time		480	244	10	210848	101	90	0
+media	3053	v0.1.5-play	time		480	281	9	215274	77	65	0
+media	3053	council-tfd	time		480	199	8	235905	64	53	0
+armenia	3053	v0.1.5-play	time		480	163	6	152265	92	81	0
+armenia	3053	council-tfd	time		480	160	9	213725	91	80	0
+bithynia	3053	v0.1.5-play	lost	unpopular	111	10	4	111304	10	6	0
+bithynia	3053	council-tfd	time		480	161	7	246187	105	97	0
+thracia	3053	v0.1.5-play	lost	unpopular	116	23	4	112572	8	3	0
+thracia	3053	council-tfd	time		480	219	8	181151	88	80	0
+numidia	3053	v0.1.5-play	lost	unpaid	42	7	0	0	0	0	0
+numidia	3053	council-tfd	lost	unpaid	42	7	0	0	0	0	0
+ptolemaic	3054	v0.1.5-play	time		480	318	4	119343	83	73	0
+ptolemaic	3054	council-tfd	WON		407	334	4	118247	72	61	407
+seleucid	3054	v0.1.5-play	time		480	310	9	281304	93	81	0
+seleucid	3054	council-tfd	time		480	295	8	223774	98	86	0
+carthage	3054	v0.1.5-play	WON		431	334	7	255217	93	85	431
+carthage	3054	council-tfd	time		480	296	10	255725	132	122	0
+rome	3054	v0.1.5-play	time		480	271	8	183418	102	93	0
+rome	3054	council-tfd	time		480	246	5	56182	128	120	0
+greece	3054	v0.1.5-play	time		480	269	6	139569	128	121	0
+greece	3054	council-tfd	time		480	247	10	177005	135	120	0
+macedonia	3054	v0.1.5-play	lost	unpopular	364	173	3	86400	68	62	0
+macedonia	3054	council-tfd	time		480	217	9	271461	101	89	0
+media	3054	v0.1.5-play	time		480	122	8	194493	109	96	0
+media	3054	council-tfd	time		480	165	3	49522	79	74	0
+armenia	3054	v0.1.5-play	time		480	183	4	88826	84	75	0
+armenia	3054	council-tfd	time		480	194	7	151927	81	73	0
+bithynia	3054	v0.1.5-play	time		480	152	5	99855	117	111	0
+bithynia	3054	council-tfd	time		480	202	6	124305	85	77	0
+thracia	3054	v0.1.5-play	time		480	178	4	101146	62	56	0
+thracia	3054	council-tfd	time		480	231	8	196451	87	76	0
+numidia	3054	v0.1.5-play	lost	unpaid	66	8	2	14634	3	1	0
+numidia	3054	council-tfd	lost	unpaid	150	10	1	4300	4	3	0
+ptolemaic	3055	v0.1.5-play	WON		355	334	4	209923	81	76	355
+ptolemaic	3055	council-tfd	WON		319	334	4	207562	74	68	319
+seleucid	3055	v0.1.5-play	WON		352	334	6	170752	86	77	352
+seleucid	3055	council-tfd	WON		469	334	8	218538	108	98	469
+carthage	3055	v0.1.5-play	WON		444	334	8	274857	92	83	444
+carthage	3055	council-tfd	WON		420	334	8	151770	78	68	420
+rome	3055	v0.1.5-play	time		480	259	7	126329	123	112	0
+rome	3055	council-tfd	time		480	201	8	197592	120	110	0
+greece	3055	v0.1.5-play	time		480	271	6	134958	105	95	0
+greece	3055	council-tfd	time		480	149	4	83161	65	57	0
+macedonia	3055	v0.1.5-play	time		480	250	3	70757	104	99	0
+macedonia	3055	council-tfd	time		480	225	3	43941	103	99	0
+media	3055	v0.1.5-play	time		480	157	11	321469	75	62	0
+media	3055	council-tfd	time		480	219	7	179112	77	67	0
+armenia	3055	v0.1.5-play	time		480	183	4	62901	96	90	0
+armenia	3055	council-tfd	time		480	179	5	137153	78	69	0
+bithynia	3055	v0.1.5-play	lost	unpaid	68	7	0	0	4	3	0
+bithynia	3055	council-tfd	lost	unpaid	68	7	0	0	4	3	0
+thracia	3055	v0.1.5-play	time		480	254	6	104647	82	73	0
+thracia	3055	council-tfd	time		480	284	4	107501	72	65	0
+numidia	3055	v0.1.5-play	lost	unpaid	159	7	2	39186	8	5	0
+numidia	3055	council-tfd	lost	unpaid	40	9	0	0	1	1	0
+ptolemaic	3056	v0.1.5-play	time		480	315	7	207581	98	85	0
+ptolemaic	3056	council-tfd	WON		364	334	3	110043	83	76	364
+seleucid	3056	v0.1.5-play	time		480	325	7	202919	101	92	0
+seleucid	3056	council-tfd	WON		475	334	9	150701	102	88	475
+carthage	3056	v0.1.5-play	time		480	304	11	453265	109	96	0
+carthage	3056	council-tfd	time		480	296	14	556852	85	67	0
+rome	3056	v0.1.5-play	time		480	224	8	154217	96	84	0
+rome	3056	council-tfd	time		480	259	4	75600	110	102	0
+greece	3056	v0.1.5-play	time		480	235	10	213467	102	89	0
+greece	3056	council-tfd	time		480	289	5	66762	107	99	0
+macedonia	3056	v0.1.5-play	time		480	262	3	114195	93	85	0
+macedonia	3056	council-tfd	time		480	248	6	157996	99	88	0
+media	3056	v0.1.5-play	time		480	182	7	191461	86	78	0
+media	3056	council-tfd	time		480	200	10	191206	92	80	0
+armenia	3056	v0.1.5-play	time		480	175	8	240530	74	66	0
+armenia	3056	council-tfd	lost	unpaid	137	12	1	21450	4	3	0
+bithynia	3056	v0.1.5-play	time		480	162	7	187010	96	86	0
+bithynia	3056	council-tfd	lost	unpaid	259	24	3	64174	31	28	0
+thracia	3056	v0.1.5-play	lost	unpopular	194	24	7	178203	20	11	0
+thracia	3056	council-tfd	time		480	235	7	150484	74	63	0
+numidia	3056	v0.1.5-play	lost	conquered	139	0	1	21579	10	8	0
+numidia	3056	council-tfd	lost	unpaid	90	11	0	0	2	1	0
+ptolemaic	3057	v0.1.5-play	time		480	327	10	352034	89	76	0
+ptolemaic	3057	council-tfd	WON		460	334	5	178520	80	73	460
+seleucid	3057	v0.1.5-play	lost	unpopular	375	158	5	138034	86	76	0
+seleucid	3057	council-tfd	WON		436	334	7	247544	96	89	436
+carthage	3057	v0.1.5-play	WON		391	334	6	181928	91	83	391
+carthage	3057	council-tfd	WON		450	334	16	470433	112	94	450
+rome	3057	v0.1.5-play	time		480	176	6	110608	93	84	0
+rome	3057	council-tfd	time		480	216	10	187161	115	104	0
+greece	3057	v0.1.5-play	time		480	240	8	248561	97	85	0
+greece	3057	council-tfd	time		480	224	9	200654	100	89	0
+macedonia	3057	v0.1.5-play	time		480	287	9	233854	114	99	0
+macedonia	3057	council-tfd	time		480	258	13	270667	133	116	0
+media	3057	v0.1.5-play	time		480	190	14	248735	82	65	0
+media	3057	council-tfd	time		480	58	8	236105	60	44	0
+armenia	3057	v0.1.5-play	lost	unpaid	124	12	4	82919	7	1	0
+armenia	3057	council-tfd	time		480	77	6	164032	49	41	0
+bithynia	3057	v0.1.5-play	time		480	172	5	109320	99	92	0
+bithynia	3057	council-tfd	time		480	190	10	267304	83	73	0
+thracia	3057	v0.1.5-play	lost	unpopular	139	11	2	97920	3	0	0
+thracia	3057	council-tfd	lost	unpopular	174	15	3	125290	10	4	0
+numidia	3057	v0.1.5-play	lost	unpaid	36	10	0	0	0	0	0
+numidia	3057	council-tfd	lost	unpaid	36	10	0	0	0	0	0
+ptolemaic	3058	v0.1.5-play	time		480	295	3	77402	103	98	0
+ptolemaic	3058	council-tfd	time		480	327	5	171932	90	83	0
+seleucid	3058	v0.1.5-play	WON		381	334	5	150445	80	73	381
+seleucid	3058	council-tfd	WON		370	334	2	60904	85	81	370
+carthage	3058	v0.1.5-play	time		480	277	17	375453	102	84	0
+carthage	3058	council-tfd	time		480	164	14	331779	109	90	0
+rome	3058	v0.1.5-play	lost	unpopular	401	133	5	109522	66	57	0
+rome	3058	council-tfd	lost	unpopular	288	122	4	54152	40	36	0
+greece	3058	v0.1.5-play	time		480	284	5	68233	112	102	0
+greece	3058	council-tfd	time		480	275	8	124393	126	114	0
+macedonia	3058	v0.1.5-play	time		480	137	12	368121	64	50	0
+macedonia	3058	council-tfd	lost	unpopular	430	142	9	190297	59	46	0
+media	3058	v0.1.5-play	time		480	44	4	145867	46	40	0
+media	3058	council-tfd	time		480	181	4	87465	72	67	0
+armenia	3058	v0.1.5-play	lost	unpaid	69	8	0	0	0	0	0
+armenia	3058	council-tfd	time		480	175	9	177274	66	56	0
+bithynia	3058	v0.1.5-play	time		480	174	6	129668	68	59	0
+bithynia	3058	council-tfd	lost	unpaid	216	25	2	36502	22	18	0
+thracia	3058	v0.1.5-play	time		480	219	10	279888	88	73	0
+thracia	3058	council-tfd	time		480	143	4	155587	71	65	0
+numidia	3058	v0.1.5-play	lost	conquered	59	0	2	65145	2	0	0
+numidia	3058	council-tfd	lost	conquered	59	0	2	65145	2	0	0
+ptolemaic	3059	v0.1.5-play	time		480	326	4	84957	80	74	0
+ptolemaic	3059	council-tfd	time		480	326	8	225488	85	73	0
+seleucid	3059	v0.1.5-play	WON		386	334	5	227670	85	78	386
+seleucid	3059	council-tfd	WON		379	334	4	161290	88	81	379
+carthage	3059	v0.1.5-play	time		480	326	10	319448	90	79	0
+carthage	3059	council-tfd	time		480	285	16	450699	111	89	0
+rome	3059	v0.1.5-play	time		480	221	10	155982	78	67	0
+rome	3059	council-tfd	lost	unpopular	444	130	5	107302	49	42	0
+greece	3059	v0.1.5-play	time		480	239	8	225149	95	86	0
+greece	3059	council-tfd	time		480	239	6	93556	111	102	0
+macedonia	3059	v0.1.5-play	lost	unpopular	194	12	6	99833	20	11	0
+macedonia	3059	council-tfd	time		480	131	10	103264	86	74	0
+media	3059	v0.1.5-play	time		480	155	15	386904	77	56	0
+media	3059	council-tfd	lost	unpaid	68	15	3	32753	8	5	0
+armenia	3059	v0.1.5-play	time		480	155	5	106728	114	104	0
+armenia	3059	council-tfd	time		480	198	7	126848	83	74	0
+bithynia	3059	v0.1.5-play	lost	unpaid	15	8	0	0	1	1	0
+bithynia	3059	council-tfd	lost	unpaid	15	8	0	0	1	1	0
+thracia	3059	v0.1.5-play	lost	unpaid	60	30	2	100872	2	0	0
+thracia	3059	council-tfd	lost	unpopular	94	23	2	101998	3	0	0
+numidia	3059	v0.1.5-play	lost	unpaid	104	6	1	13042	5	4	0
+numidia	3059	council-tfd	lost	unpaid	104	6	1	13042	5	4	0
+ptolemaic	3060	v0.1.5-play	WON		471	334	8	379537	84	75	471
+ptolemaic	3060	council-tfd	time		480	275	10	270326	102	86	0
+seleucid	3060	v0.1.5-play	time		480	327	6	142675	90	82	0
+seleucid	3060	council-tfd	WON		460	334	6	155196	90	81	460
+carthage	3060	v0.1.5-play	time		480	220	8	217424	81	73	0
+carthage	3060	council-tfd	WON		468	334	9	349275	87	76	468
+rome	3060	v0.1.5-play	lost	unpopular	456	111	3	53817	66	59	0
+rome	3060	council-tfd	time		480	178	12	246630	110	95	0
+greece	3060	v0.1.5-play	time		480	248	10	132694	87	76	0
+greece	3060	council-tfd	lost	unpopular	408	142	9	226848	65	51	0
+macedonia	3060	v0.1.5-play	time		480	229	3	34883	109	101	0
+macedonia	3060	council-tfd	time		480	258	3	67692	117	108	0
+media	3060	v0.1.5-play	time		480	205	4	157890	64	58	0
+media	3060	council-tfd	time		480	242	6	148581	67	58	0
+armenia	3060	v0.1.5-play	lost	unpaid	65	10	0	0	1	1	0
+armenia	3060	council-tfd	lost	unpaid	65	10	0	0	1	1	0
+bithynia	3060	v0.1.5-play	time		480	165	13	321742	68	54	0
+bithynia	3060	council-tfd	time		480	154	4	66081	101	92	0
+thracia	3060	v0.1.5-play	lost	unpopular	178	17	4	98801	13	9	0
+thracia	3060	council-tfd	lost	unpopular	364	15	7	198296	26	14	0
+numidia	3060	v0.1.5-play	lost	conquered	61	0	1	64134	1	0	0
+numidia	3060	council-tfd	lost	unpaid	41	9	0	0	0	0	0

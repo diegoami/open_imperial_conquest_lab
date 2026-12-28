@@ -6,6 +6,7 @@
 
 | Trial | Games | Outcome |
 |---|---:|---|
+| [council](results/openic2/council/README.md): a decision layer weighs fleets, taxes and home defence | 1,320 | Passed: 97 wins to 86, 183 lost seats to 208, +6.4 cities. To go into OpenIC2 |
 | [finance](results/openic2/finance/README.md): credit kept for three towns, steady tax | 1,320 | Not in OpenIC2: fewer nations fall to debt, but as many are lost and fewer games are won |
 | [rescue](results/openic2/rescue/README.md): armies in danger join another or fight | 1,980 | Joining and fighting is in OpenIC2 |
 | [Version 5: caution, specialised armies, purses](https://github.com/diegoami/OpenIC2/blob/f7dd73a/docs/strategist-v5.md) ([games](https://github.com/diegoami/OpenIC2/blob/f7dd73a/docs/strategist-v5.tsv)) | 3,906 | Only filled purses, for Carthage, Seleucid and Ptolemaic |
