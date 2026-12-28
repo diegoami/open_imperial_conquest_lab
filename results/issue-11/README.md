@@ -55,3 +55,19 @@ All accepted archer-slot counts satisfy the every-fourth rule. Of 9,106 fourth s
 | Bithynia | 0 → 0 | 16 → 25 | −39.03 |
 | Thracia | 0 → 0 | 22 → 17 | +1.63 |
 | Numidia | 0 → 0 | 29 → 36 | −5.80 |
+
+## Verified size screen (development)
+
+All 308 campaigns match the frozen 44 paired starts and all 23 wins replayed over 74,276 steps. The permanent files match the workflow artifact byte for byte. Every replacement profile gave up wins and ended with fewer cities than current Guard in this development grid. The 6,000-man light battalion did best among the light variants by cities and field-army survival. It missed the campaign check with two wins versus seven for current Guard. No size qualified for confirmation under the registered rule. [Actions run](https://github.com/diegoami/open_imperial_conquest_lab/actions/runs/52272113439) · [Permanent tables and campaign records](https://github.com/diegoami/open_imperial_conquest_lab/tree/results/runs/issue-11-development/52272113439-1/fixed)
+
+| Substitution | Wins / near wins / lost seats | Mean final cities | Paired city change vs current | Paired city change vs 15,000 light | Field armies destroyed per 100 rounds | Accepted substitutions / archer fallbacks | Men mobilized |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Current | 7 / 2 / 12 | 175.11 | — | — | 2.235 | — | 42,905,500 |
+| Heavy | 4 / 4 / 13 | 170.39 | −4.73 ± 11.19 | — | 1.903 | 752 / 242 | 42,396,000 |
+| Light, 6,000 | 2 / 5 / 12 | 166.77 | −8.34 ± 13.91 | +22.34 ± 11.47 | 1.890 | 967 / 4 | 43,928,500 |
+| Light, 8,000 | 4 / 3 / 15 | 164.41 | −10.70 ± 13.73 | +19.98 ± 14.72 | 2.373 | 957 / 10 | 44,991,500 |
+| Light, 10,000 | 2 / 3 / 14 | 162.02 | −13.09 ± 14.54 | +17.59 ± 16.57 | 2.099 | 951 / 20 | 46,221,000 |
+| Light, 12,000 | 2 / 5 / 12 | 153.00 | −22.11 ± 13.92 | +8.57 ± 13.38 | 2.456 | 947 / 29 | 48,096,500 |
+| Light, 15,000 | 2 / 5 / 19 | 144.43 | −30.68 ± 14.68 | — | 2.465 | 786 / 50 | 43,053,000 |
+
+Paired city errors are one standard error over the 44 starts. The 6,000-, 8,000- and 10,000-man candidates each improved over the standard light battalion by more than one standard error. All missed the required campaign check against current Guard. The pattern supports testing composition and manpower pressure together, with the full-size result and the smaller-battalion screen interpreted at their own sample sizes.
