@@ -7,7 +7,8 @@ public sealed partial class Strategist
         bool counterattack, double siegeSurvival, double siegeRetention, double counterWin,
         bool heavyInfantrySchedule, bool observeRecruitment, bool recoverFieldArmies, bool observeRecovery,
         string archerReplacement, bool budgetAwareRecruitment, bool earlyPayments, bool observeMercenaryPay,
-        bool fieldStrengthOverride, bool observeFieldOverride);
+        bool fieldStrengthOverride, bool observeFieldOverride,
+        bool councilFleets, bool councilTax, bool councilDefence, bool observeCouncil);
 
     private readonly Policy _policy = System.Text.Json.JsonSerializer.Deserialize<Policy>(
         Environment.GetEnvironmentVariable("LAB_POLICY") ?? throw new InvalidOperationException("Missing lab policy"))
@@ -458,4 +459,323 @@ public sealed partial class Strategist
             Console.Error.WriteLine($"end,{_turn},{a.Id},{a.Tile},{Threatened(a.Tile,a)},{_did.GetValueOrDefault(a.Id,"reserved").Replace(',','/')},{string.Join('|',threats)}");
         }
     }
+
+    private const double CouncilCitiesPerRound = 0.127;
+    private const double CouncilTalentsPerCity = 1600;
+    private const double CouncilMargin = 0.15;
+    private const int FleetLead = 12;
+    private sealed record CouncilOption(string Kind, double Benefit, double Cost, Route? Route = null,
+        string? Army = null, string? Enemy = null, string? Town = null)
+    {
+        public double NetValue => Benefit - Cost;
+    }
+
+    private sealed record CouncilSituation(double Cash, double Training, double Danger, double Urgency, double Sea);
+    private CouncilOption? _councilChoice;
+    private Route? _preparedRoute;
+    private int _preparedUntil;
+    private string? _lastCouncilAction;
+    private int _lastCouncilTurn = -100;
+    private HashSet<string> _councilHomes = [];
+    private readonly List<(int Turn, CityFact Town)> _councilGains = [];
+    private bool CouncilEnabled => _policy.councilFleets || _policy.councilTax || _policy.councilDefence;
+
+    private void CouncilEvent(string kind, string result, double benefit = 0, double cost = 0)
+    {
+        if (_policy.observeCouncil)
+            Console.Error.WriteLine(FormattableString.Invariant($"council,{_turn},{kind},{result},{benefit:F3},{cost:F3}"));
+    }
+
+    private int CouncilTaxRate(int rate)
+    {
+        _councilChoice = null;
+        if (!CouncilEnabled && !_policy.observeCouncil) return rate;
+
+        var homes = Homes.ToArray();
+        foreach (var town in homes)
+            if (_councilHomes.Count > 0 && !_councilHomes.Contains(town.Id)) _councilGains.Add((_turn, town));
+        _councilHomes = homes.Select(town => town.Id).ToHashSet(StringComparer.Ordinal);
+        _councilGains.RemoveAll(gain => _turn - gain.Turn >= 12);
+        var enemies = _armies.Values.Where(a => Hostile(a.Nation)).ToArray();
+        var cash = Math.Clamp(1 - Spare / 4000.0, 0, 1);
+        var training = Math.Clamp(_own.Training.Count / 40.0, 0, 1);
+        var strain = Math.Clamp((750 - Unity) / 150.0, 0, 1);
+        var danger = enemies.Length == 0 ? 0 : (strain + homes.Count(town => town.Loyalty <= 65) / (double)Math.Max(1, homes.Length)) / 2;
+        int remaining = Math.Max(0, 480 - _turn);
+        int toWin = Math.Max(0, 334 - homes.Length);
+        var urgency = remaining < 6 || toWin == 0 || _cities.Count == homes.Length ? 0
+            : Math.Clamp(toWin / (remaining * CouncilCitiesPerRound) - 1, 0, 1);
+        var situation = new CouncilSituation(cash, training, danger, urgency, 0);
+        var fleet = CouncilFleet(situation, homes.Length);
+        if (fleet != null) situation = situation with { Sea = Math.Clamp(fleet.Benefit / (FleetLead * CouncilCitiesPerRound), 0, 1) };
+        var taxes = CouncilLowerTax(rate, situation, homes, enemies);
+        var defence = CouncilDefence(situation, homes, enemies);
+        if (_policy.observeCouncil)
+            Console.Error.WriteLine(FormattableString.Invariant($"council-state,{_turn},{homes.Length},{_money},{Unity},{situation.Cash:F3},{situation.Training:F3},{situation.Danger:F3},{situation.Urgency:F3},{situation.Sea:F3}"));
+
+        List<CouncilOption> proposals = [];
+        Add(fleet, _policy.councilFleets);
+        Add(taxes, _policy.councilTax);
+        Add(defence, _policy.councilDefence);
+        _councilChoice = proposals.OrderByDescending(option => option.NetValue)
+            .ThenBy(option => option.Kind, StringComparer.Ordinal).FirstOrDefault();
+        if (_councilChoice == null) return rate;
+        CouncilEvent(_councilChoice.Kind, "selected", _councilChoice.Benefit, _councilChoice.Cost);
+        if (_councilChoice.Kind == "tax" && _own.TaxRatePercent == 10)
+            CouncilApplied("tax", "held-low");
+        return _councilChoice.Kind == "tax" ? 10 : rate;
+
+        void Add(CouncilOption? proposal, bool enabled)
+        {
+            if (proposal == null) return;
+            var margin = CouncilMargin;
+            if (_turn - _lastCouncilTurn <= 3 && _lastCouncilAction is not null)
+            {
+                if (proposal.Kind != _lastCouncilAction) proposal = proposal with { Cost = proposal.Cost + 0.10 };
+                else if (proposal.Kind == "tax") margin = 0.05;
+            }
+            CouncilEvent(proposal.Kind, proposal.NetValue > margin ? "eligible" : "below-margin", proposal.Benefit, proposal.Cost);
+            if (enabled && proposal.NetValue > margin) proposals.Add(proposal);
+        }
+    }
+
+    private void CouncilApplied(string kind, string result)
+    {
+        _lastCouncilAction = kind;
+        _lastCouncilTurn = _turn;
+        CouncilEvent(kind, result);
+    }
+
+    private CouncilOption? CouncilFleet(CouncilSituation state, int homeCount)
+    {
+        if (Unity < settings.HoldUnity || Spare < 4000 || homeCount < 8 || _turn > 460)
+            return null;
+        var shores = Shores();
+        var from = shores.Values.Where(shore => shore.Stacks.Count >= 2 && !LeavesSoon(shores, shore.Id)
+            && _routes.All(r => r.From != shore.Id) && _missions.All(mission => mission.Route?.From != shore.Id))
+            .OrderBy(shore => shore.RivalTowns - Math.Max(2, Math.Min(settings.Leftover, shore.OwnTowns / 6)))
+            .ThenBy(shore => shore.Id).FirstOrDefault();
+        if (from == null) return null;
+        int localGoal = Math.Max(2, Math.Min(settings.Leftover, from.OwnTowns / 6));
+        var localShare = from.Stacks.Count / (double)Math.Max(1, shores.Values.Sum(s => s.Stacks.Count));
+        double recentPace = _councilGains.Count(gain => _map.Shores(Tile(gain.Town)).Contains(from.Id)) / 12.0;
+        double roundsToLeave = (from.RivalTowns - localGoal) / Math.Max(recentPace, CouncilCitiesPerRound * localShare);
+        if (roundsToLeave is <= 0 or > 22) return null;
+        var destination = shores.Values.Where(to => to.Id != from.Id && Wanted(shores, to.Id) > 0
+            && _routes.All(r => r.To != to.Id) && (to.OwnTowns > 0 || !Hostilities(to.Id)))
+            .OrderByDescending(to => to.RivalTowns).ThenBy(to => to.Id).FirstOrDefault();
+        if (destination == null || Crossing(from.Id, destination) is not { } crossing) return null;
+        if (crossing.Board == crossing.Land)
+        {
+            CouncilEvent("fleet", "same-turn-strait");
+            return null;
+        }
+        var assigned = _routes.Concat(_missions.Select(m => m.Route).OfType<Route>()).Select(r => r.Fleet).ToHashSet();
+        if (_seat.Reads.Fleets(_seat.Token, Me).Any(f => f.Ships >= 20 && !assigned.Contains(f.Id)))
+        {
+            CouncilEvent("fleet", "idle-fleet-available");
+            return null;
+        }
+        var route = new Route(from.Id, destination.Id, crossing.Board, crossing.Land);
+        double benefit = Math.Min(FleetLead, roundsToLeave) * CouncilCitiesPerRound * (1 + 0.25 * state.Urgency);
+        double cost = 1300 / CouncilTalentsPerCity * (0.25 + state.Cash);
+        return new("fleet", benefit, cost, Route: route);
+    }
+
+    private CouncilOption? CouncilLowerTax(int plannedRate, CouncilSituation state, CityFact[] homes, Stack[] enemies)
+    {
+        if (plannedRate != 40 || Unity > 750 || enemies.Length == 0) return null;
+        var exposed = homes.Count(town => town.Loyalty is >= 35 and <= 65 && enemies.Any(enemy =>
+            _map.Distance(Tile(town), enemy.Tile) <= settings.AvoidTiles && enemy.Siege >= town.Defence * 0.8));
+        if (exposed == 0) return null;
+        int taxBase = 4 * _own.TaxBaseQuarterShare;
+        int newTax = taxBase / 10;
+        int projectedNet = Net - _own.TaxIncome + newTax;
+        if (_money + 2 * Math.Min(0, projectedNet) < _floor)
+        {
+            CouncilEvent("tax", "debt-reserve");
+            return null;
+        }
+        double benefit = exposed * (0.14 + 0.35 * state.Danger);
+        double cost = Math.Max(0, taxBase * 0.30) / CouncilTalentsPerCity * (0.25 + state.Cash);
+        return new("tax", benefit, cost);
+    }
+
+    private CouncilOption? CouncilDefence(CouncilSituation state, CityFact[] homes, Stack[] enemies)
+    {
+        if (enemies.Length == 0 || (Unity > 750 && _raids.Count == 0)) return null;
+        var risk = homes.SelectMany(town => enemies.Where(enemy => enemy.Troops > 0
+            && _map.Distance(Tile(town), enemy.Tile) <= 5 && enemy.Siege >= town.Defence)
+            .Select(enemy => (Town: town, Enemy: enemy, Proximity: _map.Distance(Tile(town), enemy.Tile))))
+            .OrderBy(pair => pair.Proximity).ThenByDescending(pair => pair.Town.Capital)
+            .ThenBy(pair => pair.Town.Id, StringComparer.Ordinal).ThenBy(pair => pair.Enemy.Id, StringComparer.Ordinal)
+            .Take(6).ToArray();
+        CouncilOption? best = null;
+        foreach (var (town, enemy, proximity) in risk)
+        {
+            int cascade = Unity <= 650 ? homes.Count(other => other.Id != town.Id && !other.Capital && other.Loyalty < 65
+                && other.Defence < enemy.Siege && _map.Distance(Tile(town), Tile(other)) <= 8) : 0;
+            var march = _map.MarchOnceTo(enemy.Tile);
+            foreach (var army in Mine.Where(a => a.Moves > 0 && a.Siege >= 3000 && !_boarding.Contains(a.Id)
+                && !_recruiters.Contains(a.Id) && _missions.All(mission => mission.Stack != a.Id)
+                && march[a.Tile] is > 0 and <= 24))
+            {
+                if (!CanStrike(army, enemy)) continue;
+                double timing = Math.Max(1, (double)march[army.Tile] / 6);
+                double benefit = (1 + cascade + (town.Capital ? 2 : 0)) * Forecast(army, enemy, true).Win
+                    / (1 + (0.15 * proximity) + (0.50 * timing));
+                double cost = timing * CouncilCitiesPerRound * (1 + state.Urgency);
+                if (_goals.TryGetValue(army.Id, out var goal) && _cities.TryGetValue(goal, out var objective) && Hostile(objective.Owner))
+                    cost += (0.20 * Math.Min(6, Value(objective, army.Siege)));
+                var proposal = new CouncilOption("defence", benefit, cost, Army: army.Id, Enemy: enemy.Id, Town: town.Id);
+                if (best == null || proposal.NetValue > best.NetValue) best = proposal;
+            }
+        }
+        return best;
+    }
+
+    private bool CouncilDefend(Stack army, Dictionary<int, int> reach)
+    {
+        if (_councilChoice is not { Kind: "defence", Army: var actor, Enemy: { } enemyId, Town: { } townId } || actor != army.Id)
+            return false;
+        _councilChoice = null;
+        if (!_armies.TryGetValue(enemyId, out var enemy) || !Hostile(enemy.Nation) || _cities[townId].Owner != Me
+            || _map.Distance(Tile(_cities[townId]), enemy.Tile) > 5 || !CanStrike(army, enemy))
+        {
+            CouncilEvent("defence", "changed-situation");
+            return false;
+        }
+        var left = _map.MarchOnceTo(enemy.Tile);
+        var best = reach.Where(step => left[step.Key] < left[army.Tile] && !Threatened(step.Key, army))
+            .OrderBy(step => left[step.Key]).ThenBy(step => step.Value).ThenBy(step => step.Key)
+            .Select(step => step.Key).FirstOrDefault(-1);
+        if (best < 0)
+        {
+            CouncilEvent("defence", "no-safe-step");
+            return false;
+        }
+        Go(army, best);
+        if (army.Tile != best)
+        {
+            CouncilEvent("defence", "move-refused");
+            return false;
+        }
+        Supply(army);
+        Tally(army, "defend-town");
+        CouncilApplied("defence", "redirected");
+        return true;
+    }
+
+    private bool KeepsPreparation(Route route) => route == _preparedRoute && _turn <= _preparedUntil && Unity >= settings.HoldUnity;
+
+    private void CouncilPrepareFleet()
+    {
+        if (_councilChoice is not { Kind: "fleet", Route: { } route }) return;
+        var shores = Shores();
+        if (Spare < 4000 || Wanted(shores, route.To) == 0 || Unity < settings.HoldUnity || _routes.Any(other => other.From == route.From))
+        {
+            CouncilEvent("fleet", "changed-situation");
+            return;
+        }
+        _routes.Add(route);
+        Man(route);
+        if (route.Fleet == null)
+        {
+            _routes.Remove(route);
+            CouncilEvent("fleet", "no-legal-order");
+            return;
+        }
+        _preparedRoute = route;
+        _preparedUntil = _turn + 24;
+        CouncilApplied("fleet", "prepared");
+    }
+
+    private sealed class CouncilFleetReceipt
+    {
+        public bool Complete, EligiblePassenger, ReadyAtPort, Boarded;
+    }
+
+    private readonly Dictionary<string, CouncilFleetReceipt> _councilFleets = new(StringComparer.Ordinal);
+    private readonly Dictionary<string, string> _councilWaits = new(StringComparer.Ordinal);
+    private readonly HashSet<string> _councilBoardedThisTurn = new(StringComparer.Ordinal);
+
+    private void ObserveCouncilOrder(string verb, System.Text.Json.Nodes.JsonObject args, bool accepted)
+    {
+        if (verb == "set-tax" && _councilChoice?.Kind == "tax")
+        {
+            if (accepted) CouncilApplied("tax", "cut");
+            else CouncilEvent("tax", "cut-refused");
+        }
+        if (!_policy.observeCouncil) return;
+        if (!accepted) return;
+        if (verb == "order-fleet" && args["new_fleet_id"] is { } ordered)
+        {
+            var id = ordered.ToString();
+            _councilFleets[id] = new();
+            FleetMilestone(id, "ordered");
+        }
+        if (verb != "embark-army" || args["army_id"] is not { } passenger) return;
+        _councilBoardedThisTurn.Add(passenger.ToString());
+        if (args["fleet_id"] is { } carried && _councilFleets.TryGetValue(carried.ToString(), out var receipt) && !receipt.Boarded)
+        {
+            receipt.Boarded = true;
+            FleetMilestone(carried.ToString(), "first-boarding");
+        }
+    }
+
+    private void ObserveCouncilRoute(Route route)
+    {
+        if (!_policy.observeCouncil || route.Fleet is not { } id || !_fleets.TryGetValue(id, out var fleet)
+            || fleet.CarriedArmyId is not null) return;
+        var shores = Shores();
+        if (!shores.ContainsKey(route.From)) return;
+        var passengers = Passengers(route, shores).ToArray();
+        if (passengers.Length == 0) return;
+        if (_councilFleets.TryGetValue(id, out var receipt) && !receipt.EligiblePassenger)
+        {
+            receipt.EligiblePassenger = true;
+            FleetMilestone(id, "first-eligible-passenger");
+        }
+        int tile = _map.At(fleet.X, fleet.Y);
+        var reason = fleet.UnderConstruction ? "construction"
+            : tile != route.Board ? "position"
+            : fleet.ConditionPercent < 85 || fleet.SupplyTons < fleet.Ships ? "supply-or-repair" : "other";
+        foreach (var passenger in passengers.Where(a => a.Moves > 0 && _map.Distance(a.Tile, route.Board) == 1))
+            _councilWaits.TryAdd(passenger.Id, reason);
+    }
+
+    private void ObserveCouncilTurnEnd()
+    {
+        if (!_policy.observeCouncil) return;
+        var current = _seat.Reads.Fleets(_seat.Token, Me).ToDictionary(f => f.Id, StringComparer.Ordinal);
+        foreach (var (id, receipt) in _councilFleets.ToArray())
+        {
+            if (!current.TryGetValue(id, out var fleet))
+            {
+                FleetMilestone(id, receipt.Boarded ? "gone-after-boarding" : "gone-without-boarding");
+                _councilFleets.Remove(id);
+                continue;
+            }
+            if (fleet.UnderConstruction) continue;
+            if (!receipt.Complete)
+            {
+                receipt.Complete = true;
+                FleetMilestone(id, "completed");
+            }
+            int tile = _map.At(fleet.X, fleet.Y);
+            if (!receipt.ReadyAtPort && fleet.ConditionPercent >= 85 && fleet.SupplyTons >= fleet.Ships
+                && (_townAt.GetValueOrDefault(tile)?.Owner == Me || _map.Near(tile).Any(p => _townAt.GetValueOrDefault(p)?.Owner == Me)))
+            {
+                receipt.ReadyAtPort = true;
+                FleetMilestone(id, "ready-at-port");
+            }
+        }
+        foreach (var (passenger, reason) in _councilWaits)
+            if (!_councilBoardedThisTurn.Contains(passenger)) FleetMilestone(passenger, "wait-" + reason);
+        _councilWaits.Clear();
+        _councilBoardedThisTurn.Clear();
+        if (_councilChoice is { Kind: "defence" }) CouncilEvent("defence", "native-action-first");
+    }
+
+    private void FleetMilestone(string id, string kind) => Console.Error.WriteLine($"fleet-study,{_turn},{id},{kind}");
 }
