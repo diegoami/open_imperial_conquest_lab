@@ -34,6 +34,8 @@ All arms enter the pilot on the first seed for each nation. Only the named candi
 | protectFerries | false | Interrupt a threatened land army before its ferry assignment. |
 | heavyInfantrySchedule | false | Train two heavy infantry battalions and one archer battalion in that order. Wait when the next order cannot be afforded. |
 | observeRecruitment | false | Count standing recruit orders, hiring and observed army composition. Apply it to both arms of a recruiting trial. |
+| recoverFieldArmies | false | Let an exposed field army make an immediate safe merge or move beside an owned town for standard hiring. |
+| observeRecovery | false | Count threatened field armies, available recovery options, completed recoveries and subsequent mission activity. Apply it to both arms of a recovery trial. |
 | immediateJoin | true | Allow an interrupted party to join a compatible spent army immediately. |
 | counterattack | true | Allow a trapped interrupted party to try a counterattack. |
 | counterWin | 0.35 | Minimum chance for that counterattack, which must also improve expected retention. |

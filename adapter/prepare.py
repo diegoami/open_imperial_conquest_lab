@@ -68,6 +68,13 @@ edit(
 )
 edit(
     d + "March.cs",
+    "        if (FocusPlanning && Regroup(army, reach))",
+    """        if (RecoverFieldArmy(army)) return;
+
+        if (FocusPlanning && Regroup(army, reach))""",
+)
+edit(
+    d + "March.cs",
     "        var safe = ready.Where",
     """        int removed = ready.RemoveAll(x => ProjectedDanger(army,town,x.Key));
         if (removed > 0 && ready.Count == 0)
