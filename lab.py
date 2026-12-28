@@ -222,6 +222,11 @@ def run(cell, spec, root, stamp):
         ):
             raise ValueError(h)
         m, b = collect(p / "primary.log")
+        if policy["budgetAwareRecruitment"] and policy["observeRecruitment"]:
+            for kind in ("heavy_infantry", "light_infantry", "archers", "light_cavalry", "heavy_cavalry"):
+                accepted = sum(m.get(f"standing-budget-{band}-{kind}", 0) for band in ("tight", "moderate", "surplus"))
+                if accepted != m.get(f"trained-{kind}", 0):
+                    raise ValueError(f"Budget-aware recruitment is missing an order receipt: {cell}, {kind}")
         replacement = policy["archerReplacement"]
         if replacement != "off" and policy["observeRecruitment"]:
             replaced = m.get(f"standing-replaced-{replacement}", 0)

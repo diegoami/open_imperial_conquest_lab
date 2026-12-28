@@ -9,6 +9,7 @@ DEFAULTS = dict(
     protectFerries=False,
     heavyInfantrySchedule=False,
     archerReplacement="off",
+    budgetAwareRecruitment=False,
     observeRecruitment=False,
     recoverFieldArmies=False,
     observeRecovery=False,
@@ -86,5 +87,9 @@ def profiles(spec):
                     raise ValueError(f"{k} needs a boolean")
             elif type(v) not in (int, float) or not 0 <= v <= 1:
                 raise ValueError(f"{k} must be a probability")
+        if options.get("budgetAwareRecruitment") and (
+            options.get("heavyInfantrySchedule") or options.get("archerReplacement", "off") != "off"
+        ):
+            raise ValueError("Budget-aware recruitment needs its own standing recruitment arm")
         result[name] = DEFAULTS | options
     return result

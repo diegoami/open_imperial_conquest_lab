@@ -6,7 +6,7 @@ public sealed partial class Strategist
         bool protectRecruiters, bool protectFerries, bool immediateJoin,
         bool counterattack, double siegeSurvival, double siegeRetention, double counterWin,
         bool heavyInfantrySchedule, bool observeRecruitment, bool recoverFieldArmies, bool observeRecovery,
-        string archerReplacement);
+        string archerReplacement, bool budgetAwareRecruitment);
 
     private readonly Policy _policy = System.Text.Json.JsonSerializer.Deserialize<Policy>(
         Environment.GetEnvironmentVariable("LAB_POLICY") ?? throw new InvalidOperationException("Missing lab policy"))
@@ -63,6 +63,59 @@ public sealed partial class Strategist
         _archerSlots++;
         StandingEvent("archer-slot");
         if (replace) StandingEvent("archer-fallback");
+        return true;
+    }
+
+    private readonly Queue<string> _recentBudgetOrders = new();
+    private int? _lastRecruitmentCapTurn;
+
+    private bool TryBudgetStandingOrder(string city, int standingBudget, int ahead, int bills, int population,
+        out StandingOrder order)
+    {
+        var heavy = new StandingOrder("heavy_infantry", Kinds["heavy_infantry"].Size);
+        int projectedNet = Net - bills;
+        int budget = Math.Min(standingBudget, _money - _floor + 2 * Math.Min(0, projectedNet));
+        double support = Math.Min(Math.Clamp(budget / (3.0 * heavy.Price), 0, 1),
+            Math.Clamp(projectedNet / (3.0 * heavy.QuarterlyPay), 0, 1));
+        double heavyGoal = 0.15 + ((2.0 / 3) - 0.15) * support;
+        double archerGoal = 0.55 + ((1.0 / 3) - 0.55) * support;
+        int heavyOrders = _recentBudgetOrders.Count(kind => kind == "heavy_infantry");
+        int archerOrders = _recentBudgetOrders.Count(kind => kind == "archers");
+        double nextCount = _recentBudgetOrders.Count + 1;
+        double mobilizationScale = _lastRecruitmentCapTurn is { } cap && _turn - cap <= 6 ? 4 : 20;
+
+        double Value(StandingOrder option)
+        {
+            double need = option.Kind switch
+            {
+                "heavy_infantry" => heavyGoal - heavyOrders / nextCount,
+                "archers" => archerGoal - archerOrders / nextCount,
+                _ => 1 - heavyGoal - archerGoal - (_recentBudgetOrders.Count - heavyOrders - archerOrders) / nextCount,
+            };
+            double field = option.Troops * Kinds[option.Kind].Weight / 100.0;
+            int siege = option.Troops * (option.Kind == "archers" ? 3 : 1);
+            int mobilization = 1 + option.Troops / Math.Max(1, 3 * population);
+            double pressure = (1 - support) * (option.Price + 4 * option.QuarterlyPay) / 200.0;
+            return (field / 6_000 + 0.35 * siege / 12_000) * Math.Max(0.05, 0.25 + need)
+                / (1 + pressure + mobilization / mobilizationScale);
+        }
+
+        order = Kinds.Select(kind => new StandingOrder(kind.Key, kind.Value.Size))
+            .Where(option => option.BudgetCost(ahead) <= budget)
+            .OrderByDescending(Value).ThenBy(option => option.Price).ThenBy(option => option.Kind, StringComparer.Ordinal)
+            .FirstOrDefault();
+        if (order.Troops == 0)
+        {
+            StandingEvent("budget-no-affordable-order");
+            return false;
+        }
+        if (!SubmitStandingOrder(city, order)) return false;
+
+        _recentBudgetOrders.Enqueue(order.Kind);
+        if (_recentBudgetOrders.Count > 12) _recentBudgetOrders.Dequeue();
+        string band = support < 0.25 ? "tight" : support >= 0.75 ? "surplus" : "moderate";
+        StandingEvent($"budget-{band}-{order.Kind}");
+        if (heavy.BudgetCost(ahead) > budget) StandingEvent("budget-trained-while-heavy-unaffordable");
         return true;
     }
 

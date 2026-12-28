@@ -1,0 +1,57 @@
+{
+  "engine": "5d153a74391c5d6099d90db4b591c0542db7ad42",
+  "scenario": "classical-mediterranean",
+  "information": "player",
+  "general": "focus-v3",
+  "computer": "formula",
+  "repeat": "on",
+  "fixed": true,
+  "control": "guard",
+  "candidate": "budget-aware",
+  "evidence": "The native schedule uses rich and poor batches with further thresholds later. A low-income nation can wait for heavy infantry even when another standard battalion fits the budget. The adaptive arm reads current treasury and the player balance sheet and reprices each order as bills accumulate.",
+  "prediction": "Surplus supports more heavy infantry, and an affordable alternative takes its place when the heavy order exceeds the budget. Preserve siege strength and keep field destruction, debt eliminations and campaign outcomes at least as good as current Guard. Compare with fixed heavy-heavy-archer in development.",
+  "counterexample": "Retain available cash for projected shortfalls. Do not recruit when no order is affordable. Keep the standard battalion sizes, recruitment towns, mercenaries, recovery and Guard. The engine retains the global mobilization cap.",
+  "arms": [
+    "guard",
+    "budget-aware",
+    "fixed-heavy-heavy-archer"
+  ],
+  "profiles": {
+    "guard": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeRecruitment": true
+    },
+    "budget-aware": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeRecruitment": true,
+      "budgetAwareRecruitment": true
+    },
+    "fixed-heavy-heavy-archer": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeRecruitment": true,
+      "heavyInfantrySchedule": true
+    }
+  },
+  "seeds": {
+    "ptolemaic": [2096749453, 2017016125, 1763658526, 2016644241, 1074622444, 1549142999, 1175652581, 1535482525, 1345269005, 1196725473, 1969122393, 1752552392],
+    "seleucid": [1629626347, 1518751711, 1088368688, 1871800875, 1560343342, 1831871546, 1879793944, 1418770545, 1978000207, 1640531940, 1427675938, 1031445378],
+    "carthage": [1423830040, 1577155359, 1731287994, 1707884023, 2106062139, 1064630152, 1409175051, 1089086885, 1525074106, 1124025214, 1996598957, 2087280013],
+    "rome": [2005097870, 1841802280, 1736723543, 1673862035, 1389001613, 1759194993, 1161499951, 1679078267, 1374973542, 1260196857, 1482631554, 1773445215],
+    "greece": [1856766160, 1564811608, 1353464417, 1089689243, 1148100587, 2083963044, 1471170990, 1050358261, 1753248358, 1970407697, 1576833146, 1662612495],
+    "macedonia": [1622122865, 1967804504, 1941269253, 1024712023, 1690298339, 1954005016, 1069590249, 1317456045, 2081870029, 2015350057, 1701903142, 1704415875],
+    "media": [2144980207, 1250858959, 2061320109, 1329298899, 1373767694, 1250334746, 1203856941, 1888560116, 1429616646, 1328382684, 1814246849, 1332381340],
+    "armenia": [1616734597, 1339078702, 1950028991, 1830194706, 1543966756, 1554231784, 1411162066, 1206479981, 2025495649, 1723192602, 1164510808, 1524825594],
+    "bithynia": [1242329541, 2135086038, 1989617711, 1104885648, 1784270508, 1410233088, 2112535307, 1079735489, 1570364227, 1693356464, 1259878682, 1027288553],
+    "thracia": [1412093560, 1483749921, 1160650332, 1622505438, 1077814279, 1897800116, 1376724577, 1003111926, 2130220477, 1073909398, 1842778203, 1147607131],
+    "numidia": [1714511767, 1326196367, 1767590962, 1925187262, 1664422094, 1979756850, 2115584946, 1543477942, 1055340335, 1690014163, 1501425585, 1513480292]
+  }
+}
