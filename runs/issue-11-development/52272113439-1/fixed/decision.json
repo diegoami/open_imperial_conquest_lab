@@ -1,0 +1,121 @@
+{
+  "policy": "non-regression",
+  "review": [
+    "fewer wins",
+    "more lost seats",
+    "lower mean cities"
+  ],
+  "behaviourReviewRequired": true,
+  "pairs": 44,
+  "wonBoth": 1,
+  "gained": 1,
+  "lost": 6,
+  "neither": 36,
+  "cityDelta": -30.681818181818183,
+  "lower": -61.661138172442435,
+  "passed": false,
+  "control": "guard",
+  "candidate": "light-15000",
+  "comparisons": {
+    "heavy": {
+      "policy": "non-regression",
+      "review": [
+        "fewer wins",
+        "more lost seats",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 44,
+      "wonBoth": 3,
+      "gained": 1,
+      "lost": 4,
+      "neither": 36,
+      "cityDelta": -4.7272727272727275,
+      "lower": null,
+      "passed": false
+    },
+    "light-10000": {
+      "policy": "non-regression",
+      "review": [
+        "fewer wins",
+        "more lost seats",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 44,
+      "wonBoth": 2,
+      "gained": 0,
+      "lost": 5,
+      "neither": 37,
+      "cityDelta": -13.090909090909092,
+      "lower": null,
+      "passed": false
+    },
+    "light-12000": {
+      "policy": "non-regression",
+      "review": [
+        "fewer wins",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 44,
+      "wonBoth": 2,
+      "gained": 0,
+      "lost": 5,
+      "neither": 37,
+      "cityDelta": -22.113636363636363,
+      "lower": null,
+      "passed": false
+    },
+    "light-15000": {
+      "policy": "non-regression",
+      "review": [
+        "fewer wins",
+        "more lost seats",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 44,
+      "wonBoth": 1,
+      "gained": 1,
+      "lost": 6,
+      "neither": 36,
+      "cityDelta": -30.681818181818183,
+      "lower": null,
+      "passed": false
+    },
+    "light-6000": {
+      "policy": "non-regression",
+      "review": [
+        "fewer wins",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 44,
+      "wonBoth": 1,
+      "gained": 1,
+      "lost": 6,
+      "neither": 36,
+      "cityDelta": -8.340909090909092,
+      "lower": null,
+      "passed": false
+    },
+    "light-8000": {
+      "policy": "non-regression",
+      "review": [
+        "fewer wins",
+        "more lost seats",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 44,
+      "wonBoth": 4,
+      "gained": 0,
+      "lost": 3,
+      "neither": 37,
+      "cityDelta": -10.704545454545455,
+      "lower": null,
+      "passed": false
+    }
+  }
+}
