@@ -91,6 +91,21 @@ def collect(log):
             metrics["fall-" + u] += 1
         elif k == "town":
             metrics[u] += 1
+        elif k == "training":
+            troops, cost = map(int, v)
+            metrics["trained-" + u] += 1
+            metrics["trainedTroops"] += troops
+            metrics["trainingSpend"] += cost
+        elif k == "hiring":
+            metrics["hired-" + u] += 1
+        elif k == "roster":
+            for name, value in zip(
+                ("rosterSlots", "rosterHeavySlots", "rosterArcherSlots", "rosterTroops", "rosterHeavyTroops", "rosterArcherTroops"),
+                v,
+                strict=True,
+            ):
+                metrics[name] += int(value)
+            metrics["rosterObservations"] += 1
         elif k == "decision":
             metrics["-".join(v)] += 1
         elif k == "desert":
@@ -202,6 +217,12 @@ def run(cell, spec, root, stamp):
         ):
             raise ValueError(h)
         m, b = collect(p / "primary.log")
+        if policy["heavyInfantrySchedule"]:
+            counts = {k: v for k, v in m.items() if k.startswith("trained-")}
+            heavy = counts.get("trained-heavy_infantry", 0)
+            archers = counts.get("trained-archers", 0)
+            if sum(counts.values()) != heavy + archers or not 0 <= heavy - 2 * archers <= 2:
+                raise ValueError(f"Standing recruitment departed from the heavy infantry schedule: {counts}")
         if m.get("battles", 0) != v["fieldBattles"]:
             raise ValueError(cell)
         if m.get("cascade", 0) > m.get("defection", 0):

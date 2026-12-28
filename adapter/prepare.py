@@ -24,6 +24,26 @@ edit(
     "        _held = [.. Homes",
     "        ObserveDefence();\n        _held = [.. Homes",
 )
+edit(d + "Strategist.cs", "            var kind = NextKind();", "            var kind = StandingRecruitKind();")
+edit(
+    d + "Strategist.cs",
+    'if (kind == "heavy_infantry" && Left() < cost * (settings.Quality ? 1 : 2))',
+    'if (!_policy.heavyInfantrySchedule && kind == "heavy_infantry" && Left() < cost * (settings.Quality ? 1 : 2))',
+)
+edit(
+    d + "Strategist.cs",
+    "            _recruited++;",
+    """            _recruited++;
+            if (_policy.observeRecruitment)
+                Console.Error.WriteLine($"training,{_turn},{kind},{Kinds[kind].Size},{cost}");""",
+)
+edit(
+    d + "Strategist.cs",
+    "                _hired += offer.Troops;",
+    """                if (_policy.observeRecruitment)
+                    Console.Error.WriteLine($"hiring,{_turn},{offer.UnitTypeId}");
+                _hired += offer.Troops;""",
+)
 edit(
     d + "Strategist.cs",
     "        var outcome = _seat.Order(verb, json);",
