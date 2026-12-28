@@ -58,14 +58,14 @@ def first_phase(spec):
 
 
 def plan(spec, phase):
-    """A fixed trial plays control and candidate on every seed. No small pilot decides whether it goes on."""
+    """A fixed trial plays every listed arm on every seed. No small pilot decides whether it goes on."""
     if bool(spec.get("fixed")) != (phase == "fixed"):
         raise ValueError("Use --phase fixed for plans that say fixed, and only for those")
     for n, seeds in spec["seeds"].items():
         for s in ({"pilot": seeds[:1], "confirm": seeds[1:], "fixed": seeds}[phase]):
             for a in (
                 spec["arms"]
-                if phase == "pilot"
+                if phase in ("pilot", "fixed")
                 else [spec["control"], spec.get("candidate", "guard")]
             ):
                 yield n, s, a
@@ -87,6 +87,10 @@ def collect(log):
         if k == "end":
             ends[u] = v
             attacks[u] = 0
+        elif k == "fall":
+            metrics["fall-" + u] += 1
+        elif k == "town":
+            metrics[u] += 1
         elif k == "decision":
             metrics["-".join(v)] += 1
         elif k == "desert":
@@ -200,6 +204,21 @@ def run(cell, spec, root, stamp):
         m, b = collect(p / "primary.log")
         if m.get("battles", 0) != v["fieldBattles"]:
             raise ValueError(cell)
+        if m.get("cascade", 0) > m.get("defection", 0):
+            raise ValueError("A cascade must also log a defection")
+        if v["ending"].startswith("The Strategist lost control") and sum(
+            count for k, count in m.items() if k.startswith("fall-")
+        ) != 1:
+            raise ValueError("Missing or duplicate seat loss")
+        for line in (p / "primary.jsonl").read_text().splitlines()[1:-1]:
+            snapshot = json.loads(line)
+            if snapshot.get("round") in (100, 200) and "cities" in snapshot:
+                m["cities" + str(snapshot["round"])] = snapshot["cities"]
+        for turn in (100, 200):
+            if v["round"] <= turn:
+                m[f"cities{turn}"] = v["cities"]
+            if f"cities{turn}" not in m:
+                raise ValueError("Missing city checkpoint")
         steps = 0
         if v["winner"] == n:
             if invoke("verify", True) != (h, v):

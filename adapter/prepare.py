@@ -87,3 +87,22 @@ edit(
     """            labPolicy = Environment.GetEnvironmentVariable("LAB_POLICY"),
             engine = Identity.Engine(),""",
 )
+
+# Post-decision audit only. Count transfers out of the seat, including repeat losses.
+edit(
+    "src/IC2.Engine/Presentation/GameSession.cs",
+    "        var (reason, conqueror) = classified ?? FallReasonOf(fallen);",
+    """        var (reason, conqueror) = classified ?? FallReasonOf(fallen);
+        if (fallen.Id == ObserverStrategistNationId)
+            Console.Error.WriteLine($"fall,{State.Calendar.TurnIndex},{reason}");""",
+)
+capture = "src/IC2.Engine/Cities/Capture/CityCaptureResolver.cs"
+for event, kind in (("CityFallsToNation", "storm"), ("CityDefectsToNation", "defection")):
+    marker = f"        events.Publish(new {event}(city.Name, oldOwner.Name, newOwner.Name));"
+    edit(capture, marker, '''        if (oldOwner.Id == Environment.GetEnvironmentVariable("LAB_NATION"))
+            Console.Error.WriteLine($"town,{state.Calendar.TurnIndex},''' + kind + '''");
+''' + marker)
+marker = "                currentState = Defect(currentState, currentCandidate.Id, newOwnerId, ruleset, events);"
+edit(capture, marker, '''                if (oldOwnerId == Environment.GetEnvironmentVariable("LAB_NATION"))
+                    Console.Error.WriteLine($"town,{state.Calendar.TurnIndex},cascade");
+''' + marker)

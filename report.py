@@ -101,7 +101,7 @@ def report(root, cells, stamp):
     verdict = pair(rows, control, candidate, confirm, historical=historical)
     if not historical:
         verdict.update(control=control, candidate=candidate)
-        if not confirm:
+        if not confirm or len({r["arm"] for r in rows}) > 2:
             verdict["comparisons"] = {
                 a: pair(rows, control, a)
                 for a in sorted({r["arm"] for r in rows} - {control})
@@ -155,6 +155,10 @@ def report(root, cells, stamp):
             f"{verdict['pairs']} pairs, {verdict['wonBoth']} wins in both, {verdict['gained']} gained, {verdict['lost']} given up and {verdict['neither']} wins in neither. Mean city difference {verdict['cityDelta']:+.2f}. Gate {'passed' if verdict['passed'] else 'failed'}.",
         ]
     )
+    if len(arms) == 8 and all("cities100" in r["metrics"] for r in rows):
+        from guard_effects import SWITCHES, tables
+        if len({tuple(r["policy"][key] for key in SWITCHES) for r in rows}) == 8:
+            lines.extend(tables(rows, arms))
     if not historical:
         if verdict["review"]:
             lines.append("Review needed for " + ", ".join(verdict["review"]) + ".")
