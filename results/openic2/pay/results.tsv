@@ -1,0 +1,1981 @@
+nation	seed	arm	outcome	lostBy	turn	cities	destroyed	destroyedMen	battles	battlesWon	replayedTurns
+ptolemaic	4001	v0.1.6	WON		416	334	8	280976	105	95	416
+ptolemaic	4001	pay-decision	WON		385	334	10	387800	87	74	385
+ptolemaic	4001	pay-always	WON		416	334	8	280976	105	95	416
+seleucid	4001	v0.1.6	WON		406	334	3	84719	82	76	406
+seleucid	4001	pay-decision	WON		338	334	7	137797	85	75	338
+seleucid	4001	pay-always	WON		406	334	3	84719	82	76	406
+carthage	4001	v0.1.6	WON		478	334	11	203741	116	105	478
+carthage	4001	pay-decision	WON		478	334	11	203741	116	105	478
+carthage	4001	pay-always	WON		478	334	11	203741	116	105	478
+rome	4001	v0.1.6	time		480	152	12	375805	72	59	0
+rome	4001	pay-decision	time		480	258	6	158730	91	81	0
+rome	4001	pay-always	time		480	281	7	120899	111	98	0
+greece	4001	v0.1.6	time		480	297	7	146128	94	85	0
+greece	4001	pay-decision	time		480	314	8	332909	98	89	0
+greece	4001	pay-always	time		480	315	5	148000	98	91	0
+macedonia	4001	v0.1.6	time		480	218	5	74563	74	66	0
+macedonia	4001	pay-decision	time		480	164	9	325648	66	52	0
+macedonia	4001	pay-always	time		480	281	11	218137	128	111	0
+media	4001	v0.1.6	time		480	140	11	248763	92	77	0
+media	4001	pay-decision	time		480	315	13	499294	89	73	0
+media	4001	pay-always	WON		430	334	4	193538	74	68	430
+armenia	4001	v0.1.6	lost	unpaid	42	7	1	10926	2	1	0
+armenia	4001	pay-decision	lost	unpaid	42	7	1	10926	2	1	0
+armenia	4001	pay-always	lost	unpaid	42	7	1	10926	2	1	0
+bithynia	4001	v0.1.6	lost	unpaid	144	21	2	79568	9	6	0
+bithynia	4001	pay-decision	lost	unpaid	144	21	2	79568	9	6	0
+bithynia	4001	pay-always	lost	unpaid	144	21	2	79568	9	6	0
+thracia	4001	v0.1.6	time		480	103	9	165722	52	42	0
+thracia	4001	pay-decision	lost	unpaid	139	43	2	53046	9	6	0
+thracia	4001	pay-always	time		480	179	10	320314	70	57	0
+numidia	4001	v0.1.6	lost	conquered	201	0	4	67157	10	4	0
+numidia	4001	pay-decision	lost	unpaid	50	7	1	18777	4	2	0
+numidia	4001	pay-always	lost	unpaid	49	8	1	18777	4	2	0
+ptolemaic	4002	v0.1.6	time		480	325	17	589780	112	82	0
+ptolemaic	4002	pay-decision	WON		311	334	2	49795	81	78	311
+ptolemaic	4002	pay-always	time		480	325	17	589780	112	82	0
+seleucid	4002	v0.1.6	WON		433	334	13	436203	95	78	433
+seleucid	4002	pay-decision	time		480	327	7	201269	93	83	0
+seleucid	4002	pay-always	WON		433	334	13	436203	95	78	433
+carthage	4002	v0.1.6	WON		430	334	6	226138	82	75	430
+carthage	4002	pay-decision	WON		405	334	7	222809	82	74	405
+carthage	4002	pay-always	WON		430	334	6	226138	82	75	430
+rome	4002	v0.1.6	time		480	258	17	277914	110	91	0
+rome	4002	pay-decision	time		480	272	8	147852	123	112	0
+rome	4002	pay-always	lost	unpopular	314	141	12	271983	50	38	0
+greece	4002	v0.1.6	time		480	242	10	211586	84	71	0
+greece	4002	pay-decision	time		480	298	9	215852	114	101	0
+greece	4002	pay-always	time		480	298	9	215852	114	101	0
+macedonia	4002	v0.1.6	time		480	169	6	132983	90	81	0
+macedonia	4002	pay-decision	time		480	237	8	117541	102	92	0
+macedonia	4002	pay-always	time		480	225	6	82043	95	86	0
+media	4002	v0.1.6	lost	unpaid	222	34	8	292705	24	16	0
+media	4002	pay-decision	time		480	211	9	335778	77	64	0
+media	4002	pay-always	time		480	295	7	241143	75	65	0
+armenia	4002	v0.1.6	lost	unpaid	91	9	0	0	3	3	0
+armenia	4002	pay-decision	lost	unpaid	91	9	0	0	3	3	0
+armenia	4002	pay-always	lost	unpaid	91	9	0	0	3	3	0
+bithynia	4002	v0.1.6	time		480	114	13	199382	99	82	0
+bithynia	4002	pay-decision	time		480	140	11	210792	86	71	0
+bithynia	4002	pay-always	time		480	210	6	113347	72	66	0
+thracia	4002	v0.1.6	time		480	38	12	213949	57	43	0
+thracia	4002	pay-decision	time		480	235	4	114428	69	58	0
+thracia	4002	pay-always	lost	unpopular	369	16	6	190108	29	16	0
+numidia	4002	v0.1.6	time		480	177	5	100031	92	87	0
+numidia	4002	pay-decision	time		480	29	5	150772	79	71	0
+numidia	4002	pay-always	time		480	29	5	150772	79	71	0
+ptolemaic	4003	v0.1.6	WON		363	334	2	98274	79	74	363
+ptolemaic	4003	pay-decision	time		480	294	4	226121	87	80	0
+ptolemaic	4003	pay-always	WON		363	334	2	98274	79	74	363
+seleucid	4003	v0.1.6	time		480	295	9	235556	124	109	0
+seleucid	4003	pay-decision	WON		475	334	3	89427	114	107	475
+seleucid	4003	pay-always	time		480	295	9	235556	124	109	0
+carthage	4003	v0.1.6	WON		477	334	6	262860	91	82	477
+carthage	4003	pay-decision	WON		477	334	6	262860	91	82	477
+carthage	4003	pay-always	WON		477	334	6	262860	91	82	477
+rome	4003	v0.1.6	time		480	299	12	248457	116	103	0
+rome	4003	pay-decision	time		480	230	13	331865	110	94	0
+rome	4003	pay-always	time		480	197	14	257956	112	97	0
+greece	4003	v0.1.6	time		480	284	13	294662	107	88	0
+greece	4003	pay-decision	time		480	308	6	160013	132	123	0
+greece	4003	pay-always	time		480	308	4	99021	129	122	0
+macedonia	4003	v0.1.6	time		480	250	10	179998	138	125	0
+macedonia	4003	pay-decision	time		480	309	5	149401	98	91	0
+macedonia	4003	pay-always	lost	unpaid	372	143	3	52316	40	35	0
+media	4003	v0.1.6	time		480	235	4	139668	52	46	0
+media	4003	pay-decision	time		480	197	8	192720	96	87	0
+media	4003	pay-always	WON		434	334	5	167611	82	77	434
+armenia	4003	v0.1.6	lost	unpaid	42	8	0	0	1	1	0
+armenia	4003	pay-decision	lost	unpaid	42	8	0	0	1	1	0
+armenia	4003	pay-always	lost	unpaid	42	8	0	0	1	1	0
+bithynia	4003	v0.1.6	lost	unpaid	38	6	1	21780	4	3	0
+bithynia	4003	pay-decision	lost	unpaid	38	6	1	21780	4	3	0
+bithynia	4003	pay-always	lost	unpaid	38	6	1	21780	4	3	0
+thracia	4003	v0.1.6	time		480	223	11	193939	107	93	0
+thracia	4003	pay-decision	time		480	293	5	98294	117	106	0
+thracia	4003	pay-always	time		480	255	7	127917	93	85	0
+numidia	4003	v0.1.6	lost	conquered	88	0	3	74774	7	4	0
+numidia	4003	pay-decision	lost	unpaid	138	11	2	49890	7	5	0
+numidia	4003	pay-always	lost	unpaid	138	11	2	53108	7	5	0
+ptolemaic	4004	v0.1.6	WON		467	334	6	133693	75	65	467
+ptolemaic	4004	pay-decision	WON		427	334	6	236064	87	77	427
+ptolemaic	4004	pay-always	WON		467	334	6	133693	75	65	467
+seleucid	4004	v0.1.6	WON		471	334	8	325994	103	91	471
+seleucid	4004	pay-decision	WON		300	334	2	108896	79	73	300
+seleucid	4004	pay-always	WON		471	334	8	325994	103	91	471
+carthage	4004	v0.1.6	time		480	182	8	302353	92	79	0
+carthage	4004	pay-decision	time		480	182	8	302353	92	79	0
+carthage	4004	pay-always	time		480	182	8	302353	92	79	0
+rome	4004	v0.1.6	time		480	225	12	300120	108	93	0
+rome	4004	pay-decision	time		480	250	14	418881	99	82	0
+rome	4004	pay-always	time		480	316	8	260621	97	89	0
+greece	4004	v0.1.6	time		480	259	10	210568	127	114	0
+greece	4004	pay-decision	time		480	277	8	156574	120	105	0
+greece	4004	pay-always	time		480	188	9	148841	136	121	0
+macedonia	4004	v0.1.6	time		480	267	2	28887	117	113	0
+macedonia	4004	pay-decision	time		480	137	9	233689	73	62	0
+macedonia	4004	pay-always	time		480	134	10	256944	67	50	0
+media	4004	v0.1.6	time		480	183	6	151173	58	50	0
+media	4004	pay-decision	time		480	173	7	123751	64	56	0
+media	4004	pay-always	lost	unpaid	54	30	1	34495	4	3	0
+armenia	4004	v0.1.6	lost	unpaid	163	13	4	134283	13	9	0
+armenia	4004	pay-decision	lost	unpaid	78	19	2	27294	6	3	0
+armenia	4004	pay-always	lost	unpaid	109	28	2	31514	8	6	0
+bithynia	4004	v0.1.6	lost	unpaid	76	7	3	61441	6	3	0
+bithynia	4004	pay-decision	lost	unpaid	76	7	3	61441	6	3	0
+bithynia	4004	pay-always	lost	unpaid	76	7	3	61441	6	3	0
+thracia	4004	v0.1.6	time		480	236	5	95997	100	90	0
+thracia	4004	pay-decision	time		480	163	7	262112	123	113	0
+thracia	4004	pay-always	time		480	221	7	174204	106	92	0
+numidia	4004	v0.1.6	lost	conquered	113	0	3	87316	7	4	0
+numidia	4004	pay-decision	lost	conquered	172	0	4	108165	9	5	0
+numidia	4004	pay-always	time		480	32	5	171080	26	21	0
+ptolemaic	4005	v0.1.6	WON		425	334	13	429326	94	79	425
+ptolemaic	4005	pay-decision	WON		425	334	13	429326	94	79	425
+ptolemaic	4005	pay-always	WON		425	334	13	429326	94	79	425
+seleucid	4005	v0.1.6	WON		397	334	6	148958	97	87	397
+seleucid	4005	pay-decision	time		480	326	5	209729	82	71	0
+seleucid	4005	pay-always	WON		397	334	6	148958	97	87	397
+carthage	4005	v0.1.6	time		480	309	12	401610	127	110	0
+carthage	4005	pay-decision	WON		447	334	6	154810	106	98	447
+carthage	4005	pay-always	time		480	309	12	401610	127	110	0
+rome	4005	v0.1.6	time		480	265	9	191597	126	115	0
+rome	4005	pay-decision	time		480	199	11	285018	106	90	0
+rome	4005	pay-always	time		480	199	11	285018	106	90	0
+greece	4005	v0.1.6	time		480	241	8	154709	99	91	0
+greece	4005	pay-decision	time		480	272	9	258712	105	92	0
+greece	4005	pay-always	time		480	292	7	177195	130	120	0
+macedonia	4005	v0.1.6	lost	unpopular	370	64	5	179178	36	29	0
+macedonia	4005	pay-decision	lost	unpaid	214	23	2	33384	18	15	0
+macedonia	4005	pay-always	time		480	252	6	176668	100	90	0
+media	4005	v0.1.6	lost	unpopular	478	185	11	315136	95	81	0
+media	4005	pay-decision	time		480	311	11	272302	86	70	0
+media	4005	pay-always	time		480	227	9	272128	96	86	0
+armenia	4005	v0.1.6	lost	unpaid	33	7	0	0	1	1	0
+armenia	4005	pay-decision	lost	unpaid	33	7	0	0	1	1	0
+armenia	4005	pay-always	lost	unpaid	33	7	0	0	1	1	0
+bithynia	4005	v0.1.6	lost	unpopular	205	19	9	281641	24	14	0
+bithynia	4005	pay-decision	time		480	100	9	207534	86	75	0
+bithynia	4005	pay-always	time		480	163	7	165557	93	86	0
+thracia	4005	v0.1.6	lost	unpopular	346	30	9	306090	34	22	0
+thracia	4005	pay-decision	time		480	138	7	219329	52	44	0
+thracia	4005	pay-always	time		480	79	8	337593	66	53	0
+numidia	4005	v0.1.6	lost	conquered	267	0	1	24500	1	0	0
+numidia	4005	pay-decision	lost	conquered	386	0	2	35688	5	3	0
+numidia	4005	pay-always	lost	conquered	218	0	1	24500	1	0	0
+ptolemaic	4006	v0.1.6	WON		380	334	2	56494	78	72	380
+ptolemaic	4006	pay-decision	time		480	293	5	148788	95	86	0
+ptolemaic	4006	pay-always	WON		380	334	2	56494	78	72	380
+seleucid	4006	v0.1.6	WON		382	334	8	195933	76	65	382
+seleucid	4006	pay-decision	WON		473	334	5	217085	114	103	473
+seleucid	4006	pay-always	WON		382	334	8	195933	76	65	382
+carthage	4006	v0.1.6	WON		463	334	7	220721	98	89	463
+carthage	4006	pay-decision	WON		463	334	7	220721	98	89	463
+carthage	4006	pay-always	WON		463	334	7	220721	98	89	463
+rome	4006	v0.1.6	time		480	250	8	188391	103	93	0
+rome	4006	pay-decision	time		480	264	7	179264	104	92	0
+rome	4006	pay-always	lost	unpopular	438	136	10	233297	91	77	0
+greece	4006	v0.1.6	time		480	292	9	198913	104	94	0
+greece	4006	pay-decision	time		480	314	2	85029	127	117	0
+greece	4006	pay-always	time		480	325	8	150612	106	98	0
+macedonia	4006	v0.1.6	time		480	225	3	55021	93	87	0
+macedonia	4006	pay-decision	lost	conquered	181	0	6	87788	26	19	0
+macedonia	4006	pay-always	lost	unpaid	72	12	5	83499	9	3	0
+media	4006	v0.1.6	time		480	265	4	88120	90	81	0
+media	4006	pay-decision	lost	unpaid	252	31	13	352774	35	20	0
+media	4006	pay-always	time		480	161	13	418838	96	80	0
+armenia	4006	v0.1.6	lost	unpaid	78	9	1	10500	2	1	0
+armenia	4006	pay-decision	lost	unpaid	78	9	1	10500	2	1	0
+armenia	4006	pay-always	lost	unpaid	78	9	1	10500	2	1	0
+bithynia	4006	v0.1.6	lost	unpaid	31	15	0	0	4	4	0
+bithynia	4006	pay-decision	lost	unpaid	31	15	0	0	4	4	0
+bithynia	4006	pay-always	lost	unpaid	31	15	0	0	4	4	0
+thracia	4006	v0.1.6	time		480	222	10	265425	85	74	0
+thracia	4006	pay-decision	time		480	233	10	246844	95	85	0
+thracia	4006	pay-always	time		480	239	7	171508	81	70	0
+numidia	4006	v0.1.6	lost	unpaid	35	12	0	0	1	0	0
+numidia	4006	pay-decision	lost	unpaid	35	12	0	0	1	0	0
+numidia	4006	pay-always	lost	unpaid	35	12	0	0	1	0	0
+ptolemaic	4007	v0.1.6	WON		332	334	2	25884	72	67	332
+ptolemaic	4007	pay-decision	WON		392	334	7	250356	88	77	392
+ptolemaic	4007	pay-always	WON		332	334	2	25884	72	67	332
+seleucid	4007	v0.1.6	WON		383	334	5	150614	96	89	383
+seleucid	4007	pay-decision	WON		427	334	7	229512	97	89	427
+seleucid	4007	pay-always	WON		383	334	5	150614	96	89	383
+carthage	4007	v0.1.6	WON		440	334	4	91147	109	102	440
+carthage	4007	pay-decision	WON		440	334	4	91147	109	102	440
+carthage	4007	pay-always	WON		440	334	4	91147	109	102	440
+rome	4007	v0.1.6	lost	unpopular	264	127	5	116673	46	39	0
+rome	4007	pay-decision	time		480	227	9	137667	99	86	0
+rome	4007	pay-always	time		480	244	11	259185	118	103	0
+greece	4007	v0.1.6	time		480	275	12	237070	94	78	0
+greece	4007	pay-decision	time		480	317	11	306750	91	78	0
+greece	4007	pay-always	time		480	217	12	238575	91	76	0
+macedonia	4007	v0.1.6	lost	unpaid	55	32	1	26152	3	2	0
+macedonia	4007	pay-decision	lost	unpaid	59	34	1	9400	1	0	0
+macedonia	4007	pay-always	lost	unpaid	209	69	3	35532	21	18	0
+media	4007	v0.1.6	time		480	176	8	151198	75	67	0
+media	4007	pay-decision	time		480	170	7	203293	91	80	0
+media	4007	pay-always	time		480	155	8	150319	87	76	0
+armenia	4007	v0.1.6	lost	unpaid	55	6	1	11081	2	1	0
+armenia	4007	pay-decision	lost	unpaid	55	6	1	11081	2	1	0
+armenia	4007	pay-always	lost	unpaid	55	6	1	11081	2	1	0
+bithynia	4007	v0.1.6	lost	unpaid	207	12	2	59692	8	4	0
+bithynia	4007	pay-decision	lost	unpaid	207	12	2	59692	8	4	0
+bithynia	4007	pay-always	lost	unpaid	207	12	2	59692	8	4	0
+thracia	4007	v0.1.6	lost	unpopular	252	27	11	345674	20	8	0
+thracia	4007	pay-decision	lost	unpopular	252	27	11	345674	20	8	0
+thracia	4007	pay-always	time		480	133	5	133947	34	27	0
+numidia	4007	v0.1.6	lost	unpaid	36	12	1	51881	1	0	0
+numidia	4007	pay-decision	lost	unpaid	36	12	1	51881	1	0	0
+numidia	4007	pay-always	lost	unpaid	36	12	1	51881	1	0	0
+ptolemaic	4008	v0.1.6	WON		341	334	7	275179	63	56	341
+ptolemaic	4008	pay-decision	WON		414	334	7	260289	90	80	414
+ptolemaic	4008	pay-always	WON		341	334	7	275179	63	56	341
+seleucid	4008	v0.1.6	time		480	308	5	172638	104	96	0
+seleucid	4008	pay-decision	WON		459	334	5	99422	96	90	459
+seleucid	4008	pay-always	time		480	308	5	172638	104	96	0
+carthage	4008	v0.1.6	time		480	315	10	211009	116	100	0
+carthage	4008	pay-decision	time		480	315	10	211009	116	100	0
+carthage	4008	pay-always	time		480	315	10	211009	116	100	0
+rome	4008	v0.1.6	time		480	226	16	270006	106	90	0
+rome	4008	pay-decision	time		480	238	10	232662	110	90	0
+rome	4008	pay-always	time		480	307	6	161723	95	87	0
+greece	4008	v0.1.6	time		480	280	10	215331	91	76	0
+greece	4008	pay-decision	time		480	297	6	125681	115	106	0
+greece	4008	pay-always	time		480	315	9	231259	104	88	0
+macedonia	4008	v0.1.6	time		480	228	5	176520	129	117	0
+macedonia	4008	pay-decision	lost	unpaid	78	14	1	49432	5	3	0
+macedonia	4008	pay-always	time		480	135	7	146154	90	78	0
+media	4008	v0.1.6	time		480	204	9	216045	75	64	0
+media	4008	pay-decision	time		480	246	10	302556	84	69	0
+media	4008	pay-always	time		480	174	12	340045	74	60	0
+armenia	4008	v0.1.6	lost	unpaid	49	8	0	0	0	0	0
+armenia	4008	pay-decision	lost	unpaid	49	8	0	0	0	0	0
+armenia	4008	pay-always	lost	unpaid	49	8	0	0	0	0	0
+bithynia	4008	v0.1.6	time		480	158	3	59917	106	102	0
+bithynia	4008	pay-decision	time		480	169	3	60265	107	104	0
+bithynia	4008	pay-always	time		480	192	5	193244	88	80	0
+thracia	4008	v0.1.6	time		480	144	3	146344	39	36	0
+thracia	4008	pay-decision	time		480	232	6	154899	66	58	0
+thracia	4008	pay-always	time		480	212	10	356482	91	80	0
+numidia	4008	v0.1.6	lost	conquered	71	0	0	0	1	0	0
+numidia	4008	pay-decision	lost	conquered	71	0	0	0	1	0	0
+numidia	4008	pay-always	lost	conquered	71	0	0	0	1	0	0
+ptolemaic	4009	v0.1.6	WON		420	334	7	265584	87	77	420
+ptolemaic	4009	pay-decision	WON		433	334	8	272826	76	65	433
+ptolemaic	4009	pay-always	WON		420	334	7	265584	87	77	420
+seleucid	4009	v0.1.6	WON		404	334	10	235651	94	80	404
+seleucid	4009	pay-decision	WON		445	334	4	74319	104	95	445
+seleucid	4009	pay-always	WON		404	334	10	235651	94	80	404
+carthage	4009	v0.1.6	time		480	311	9	250233	104	92	0
+carthage	4009	pay-decision	time		480	311	9	250233	104	92	0
+carthage	4009	pay-always	time		480	311	9	250233	104	92	0
+rome	4009	v0.1.6	time		480	235	9	127517	91	80	0
+rome	4009	pay-decision	lost	unpopular	154	36	3	135112	18	14	0
+rome	4009	pay-always	time		480	174	5	169490	92	83	0
+greece	4009	v0.1.6	time		480	261	6	254617	113	103	0
+greece	4009	pay-decision	time		480	163	11	261793	101	84	0
+greece	4009	pay-always	time		480	311	7	173670	97	88	0
+macedonia	4009	v0.1.6	time		480	233	4	98413	80	74	0
+macedonia	4009	pay-decision	lost	unpaid	88	7	2	32901	6	2	0
+macedonia	4009	pay-always	lost	unpopular	191	19	5	141028	13	5	0
+media	4009	v0.1.6	time		480	186	7	186448	87	79	0
+media	4009	pay-decision	time		480	244	12	429892	81	65	0
+media	4009	pay-always	time		480	315	9	232177	81	71	0
+armenia	4009	v0.1.6	time		480	228	8	238522	77	66	0
+armenia	4009	pay-decision	time		480	263	5	148085	79	73	0
+armenia	4009	pay-always	time		480	287	8	184551	83	71	0
+bithynia	4009	v0.1.6	time		480	151	9	216996	98	88	0
+bithynia	4009	pay-decision	time		480	236	9	237997	85	74	0
+bithynia	4009	pay-always	time		480	131	5	145237	96	88	0
+thracia	4009	v0.1.6	lost	unpopular	220	17	7	179815	20	13	0
+thracia	4009	pay-decision	time		480	234	11	370310	82	70	0
+thracia	4009	pay-always	time		480	97	4	128637	63	58	0
+numidia	4009	v0.1.6	lost	conquered	89	0	3	67023	4	1	0
+numidia	4009	pay-decision	lost	conquered	89	0	3	67023	4	1	0
+numidia	4009	pay-always	lost	conquered	89	0	3	67023	4	1	0
+ptolemaic	4010	v0.1.6	WON		385	334	9	373383	85	75	385
+ptolemaic	4010	pay-decision	WON		385	334	9	373383	85	75	385
+ptolemaic	4010	pay-always	WON		385	334	9	373383	85	75	385
+seleucid	4010	v0.1.6	time		480	323	2	60471	95	86	0
+seleucid	4010	pay-decision	WON		479	334	11	317330	111	98	479
+seleucid	4010	pay-always	time		480	323	2	60471	95	86	0
+carthage	4010	v0.1.6	WON		408	334	8	245100	101	91	408
+carthage	4010	pay-decision	WON		408	334	8	245100	101	91	408
+carthage	4010	pay-always	WON		408	334	8	245100	101	91	408
+rome	4010	v0.1.6	time		480	144	6	167295	89	82	0
+rome	4010	pay-decision	time		480	304	3	32502	109	103	0
+rome	4010	pay-always	time		480	304	3	32502	109	103	0
+greece	4010	v0.1.6	time		480	282	7	179901	107	98	0
+greece	4010	pay-decision	time		480	244	12	316929	117	100	0
+greece	4010	pay-always	time		480	244	12	316929	117	100	0
+macedonia	4010	v0.1.6	lost	conquered	377	0	11	187694	35	22	0
+macedonia	4010	pay-decision	lost	unpaid	66	24	2	21327	11	9	0
+macedonia	4010	pay-always	lost	unpaid	143	12	5	144226	13	8	0
+media	4010	v0.1.6	time		480	250	4	85653	75	67	0
+media	4010	pay-decision	WON		474	334	12	358263	95	83	474
+media	4010	pay-always	lost	unpopular	376	29	8	141838	44	34	0
+armenia	4010	v0.1.6	lost	unpaid	72	8	2	51863	3	1	0
+armenia	4010	pay-decision	lost	unpaid	72	8	2	51863	3	1	0
+armenia	4010	pay-always	lost	unpaid	72	8	2	51863	3	1	0
+bithynia	4010	v0.1.6	time		480	197	7	148016	85	75	0
+bithynia	4010	pay-decision	time		480	177	6	142695	83	74	0
+bithynia	4010	pay-always	time		480	177	6	142695	83	74	0
+thracia	4010	v0.1.6	time		480	202	5	94821	101	91	0
+thracia	4010	pay-decision	lost	unpopular	134	10	1	40648	6	5	0
+thracia	4010	pay-always	lost	unpopular	152	37	3	92111	15	10	0
+numidia	4010	v0.1.6	lost	conquered	150	0	3	44333	14	11	0
+numidia	4010	pay-decision	lost	conquered	416	0	2	93873	17	13	0
+numidia	4010	pay-always	lost	unpaid	43	9	0	0	4	3	0
+ptolemaic	4011	v0.1.6	lost	unpopular	346	233	7	222106	70	61	0
+ptolemaic	4011	pay-decision	lost	unpopular	346	233	7	222106	70	61	0
+ptolemaic	4011	pay-always	lost	unpopular	346	233	7	222106	70	61	0
+seleucid	4011	v0.1.6	WON		364	334	2	19725	73	69	364
+seleucid	4011	pay-decision	WON		347	334	5	148813	83	76	347
+seleucid	4011	pay-always	WON		364	334	2	19725	73	69	364
+carthage	4011	v0.1.6	time		480	324	10	246719	94	79	0
+carthage	4011	pay-decision	time		480	324	10	246719	94	79	0
+carthage	4011	pay-always	time		480	324	10	246719	94	79	0
+rome	4011	v0.1.6	lost	unpopular	242	116	6	133903	41	33	0
+rome	4011	pay-decision	time		480	228	14	390110	107	86	0
+rome	4011	pay-always	time		480	308	10	247630	112	101	0
+greece	4011	v0.1.6	time		480	223	3	57392	111	104	0
+greece	4011	pay-decision	time		480	274	11	272269	98	84	0
+greece	4011	pay-always	time		480	265	13	379202	127	112	0
+macedonia	4011	v0.1.6	time		480	239	7	112658	124	113	0
+macedonia	4011	pay-decision	time		480	304	4	117784	103	94	0
+macedonia	4011	pay-always	time		480	307	8	290773	120	110	0
+media	4011	v0.1.6	time		480	175	8	224321	69	60	0
+media	4011	pay-decision	time		480	145	9	258586	75	65	0
+media	4011	pay-always	time		480	254	8	195696	86	75	0
+armenia	4011	v0.1.6	time		480	195	4	113393	92	82	0
+armenia	4011	pay-decision	lost	unpopular	369	78	6	204357	59	49	0
+armenia	4011	pay-always	time		480	274	9	259915	73	63	0
+bithynia	4011	v0.1.6	lost	unpaid	125	32	3	84224	7	4	0
+bithynia	4011	pay-decision	lost	unpaid	125	32	3	84224	7	4	0
+bithynia	4011	pay-always	lost	unpaid	38	10	1	25521	3	2	0
+thracia	4011	v0.1.6	lost	unpopular	177	14	2	32544	6	1	0
+thracia	4011	pay-decision	time		480	76	8	196335	59	47	0
+thracia	4011	pay-always	time		480	140	4	122837	60	56	0
+numidia	4011	v0.1.6	lost	unpaid	38	8	1	68693	1	0	0
+numidia	4011	pay-decision	lost	unpaid	38	8	1	68693	1	0	0
+numidia	4011	pay-always	lost	unpaid	38	8	1	68693	1	0	0
+ptolemaic	4012	v0.1.6	WON		444	334	5	170360	80	73	444
+ptolemaic	4012	pay-decision	WON		370	334	5	159161	82	75	370
+ptolemaic	4012	pay-always	WON		444	334	5	170360	80	73	444
+seleucid	4012	v0.1.6	time		480	327	8	269387	91	81	0
+seleucid	4012	pay-decision	WON		416	334	7	263588	81	72	416
+seleucid	4012	pay-always	time		480	327	8	269387	91	81	0
+carthage	4012	v0.1.6	time		480	248	13	315143	100	86	0
+carthage	4012	pay-decision	time		480	248	13	315143	100	86	0
+carthage	4012	pay-always	time		480	248	13	315143	100	86	0
+rome	4012	v0.1.6	time		480	276	13	238666	125	101	0
+rome	4012	pay-decision	time		480	276	13	193866	105	86	0
+rome	4012	pay-always	time		480	292	6	195118	98	91	0
+greece	4012	v0.1.6	time		480	305	5	197526	86	80	0
+greece	4012	pay-decision	time		480	291	11	302707	96	84	0
+greece	4012	pay-always	time		480	237	9	276354	121	107	0
+macedonia	4012	v0.1.6	time		480	241	12	255173	107	94	0
+macedonia	4012	pay-decision	time		480	296	11	262622	122	105	0
+macedonia	4012	pay-always	time		480	231	9	175414	109	97	0
+media	4012	v0.1.6	time		480	175	7	195478	85	78	0
+media	4012	pay-decision	time		480	245	11	235560	88	73	0
+media	4012	pay-always	time		480	236	7	134328	87	75	0
+armenia	4012	v0.1.6	lost	unpaid	205	14	1	20103	2	1	0
+armenia	4012	pay-decision	lost	unpaid	205	14	1	20103	2	1	0
+armenia	4012	pay-always	lost	unpaid	138	10	2	55315	3	1	0
+bithynia	4012	v0.1.6	lost	unpaid	14	8	0	0	1	1	0
+bithynia	4012	pay-decision	lost	unpaid	14	8	0	0	1	1	0
+bithynia	4012	pay-always	lost	unpaid	14	8	0	0	1	1	0
+thracia	4012	v0.1.6	lost	unpaid	233	12	2	32882	5	3	0
+thracia	4012	pay-decision	lost	unpaid	233	12	2	32882	5	3	0
+thracia	4012	pay-always	time		480	143	6	254037	45	38	0
+numidia	4012	v0.1.6	lost	conquered	86	0	2	25633	3	1	0
+numidia	4012	pay-decision	lost	conquered	86	0	2	25633	3	1	0
+numidia	4012	pay-always	lost	conquered	86	0	2	25633	3	1	0
+ptolemaic	4013	v0.1.6	WON		417	334	7	327347	77	67	417
+ptolemaic	4013	pay-decision	time		480	328	8	291140	81	72	0
+ptolemaic	4013	pay-always	WON		417	334	7	327347	77	67	417
+seleucid	4013	v0.1.6	WON		371	334	6	281906	80	71	371
+seleucid	4013	pay-decision	WON		376	334	6	240073	87	79	376
+seleucid	4013	pay-always	WON		371	334	6	281906	80	71	371
+carthage	4013	v0.1.6	time		480	182	14	386042	96	78	0
+carthage	4013	pay-decision	time		480	308	14	377152	116	99	0
+carthage	4013	pay-always	time		480	182	14	386042	96	78	0
+rome	4013	v0.1.6	time		480	250	6	107542	100	93	0
+rome	4013	pay-decision	time		480	309	12	279577	103	90	0
+rome	4013	pay-always	time		480	296	11	285007	111	97	0
+greece	4013	v0.1.6	time		480	252	7	159218	119	108	0
+greece	4013	pay-decision	time		480	266	9	150934	92	78	0
+greece	4013	pay-always	time		480	292	7	161384	102	93	0
+macedonia	4013	v0.1.6	lost	unpaid	37	22	0	0	0	0	0
+macedonia	4013	pay-decision	time		480	232	4	193601	65	58	0
+macedonia	4013	pay-always	lost	unpaid	41	22	0	0	0	0	0
+media	4013	v0.1.6	time		480	193	4	106872	89	84	0
+media	4013	pay-decision	time		480	113	13	350670	81	66	0
+media	4013	pay-always	time		480	249	5	180791	84	77	0
+armenia	4013	v0.1.6	time		480	118	6	116815	79	70	0
+armenia	4013	pay-decision	time		480	36	6	112410	45	36	0
+armenia	4013	pay-always	lost	unpaid	365	19	7	170127	29	21	0
+bithynia	4013	v0.1.6	lost	unpaid	15	7	0	0	1	1	0
+bithynia	4013	pay-decision	lost	unpaid	15	7	0	0	1	1	0
+bithynia	4013	pay-always	lost	unpaid	15	7	0	0	1	1	0
+thracia	4013	v0.1.6	lost	unpaid	82	19	1	48000	5	2	0
+thracia	4013	pay-decision	lost	unpopular	187	22	4	86502	16	8	0
+thracia	4013	pay-always	lost	unpaid	115	23	3	99039	11	5	0
+numidia	4013	v0.1.6	lost	unpaid	32	13	1	51251	1	0	0
+numidia	4013	pay-decision	lost	unpaid	32	13	1	51251	1	0	0
+numidia	4013	pay-always	lost	unpaid	32	13	1	51251	1	0	0
+ptolemaic	4014	v0.1.6	WON		454	334	6	154669	101	92	454
+ptolemaic	4014	pay-decision	WON		450	334	14	372899	113	95	450
+ptolemaic	4014	pay-always	WON		454	334	6	154669	101	92	454
+seleucid	4014	v0.1.6	WON		382	334	4	129811	102	96	382
+seleucid	4014	pay-decision	WON		429	334	5	115460	93	86	429
+seleucid	4014	pay-always	WON		382	334	4	129811	102	96	382
+carthage	4014	v0.1.6	time		480	187	15	376991	119	104	0
+carthage	4014	pay-decision	time		480	187	15	376991	119	104	0
+carthage	4014	pay-always	time		480	187	15	376991	119	104	0
+rome	4014	v0.1.6	time		480	295	6	102070	113	104	0
+rome	4014	pay-decision	time		480	225	8	204023	106	95	0
+rome	4014	pay-always	time		480	286	6	201763	127	116	0
+greece	4014	v0.1.6	time		480	324	4	120123	113	104	0
+greece	4014	pay-decision	time		480	277	7	159102	117	108	0
+greece	4014	pay-always	time		480	300	9	178265	107	95	0
+macedonia	4014	v0.1.6	time		480	136	6	132123	70	63	0
+macedonia	4014	pay-decision	time		480	130	4	124072	87	79	0
+macedonia	4014	pay-always	time		480	282	7	136589	143	133	0
+media	4014	v0.1.6	time		480	262	9	261593	91	81	0
+media	4014	pay-decision	lost	unpaid	246	23	5	140829	40	33	0
+media	4014	pay-always	time		480	219	8	271904	88	79	0
+armenia	4014	v0.1.6	lost	unpaid	120	13	2	41448	11	9	0
+armenia	4014	pay-decision	lost	unpaid	120	13	2	41448	11	9	0
+armenia	4014	pay-always	lost	unpaid	120	13	2	41448	11	9	0
+bithynia	4014	v0.1.6	lost	unpaid	43	11	1	23088	5	3	0
+bithynia	4014	pay-decision	lost	unpaid	43	11	1	23088	5	3	0
+bithynia	4014	pay-always	lost	unpaid	43	11	1	23088	5	3	0
+thracia	4014	v0.1.6	time		480	262	7	96936	119	108	0
+thracia	4014	pay-decision	time		480	232	6	135232	120	111	0
+thracia	4014	pay-always	lost	unpopular	336	126	6	224413	46	37	0
+numidia	4014	v0.1.6	lost	unpopular	301	7	7	172318	13	6	0
+numidia	4014	pay-decision	time		480	18	9	234244	27	18	0
+numidia	4014	pay-always	time		480	18	9	234244	27	18	0
+ptolemaic	4015	v0.1.6	WON		334	334	5	201785	66	59	334
+ptolemaic	4015	pay-decision	WON		417	334	8	313940	88	78	417
+ptolemaic	4015	pay-always	WON		334	334	5	201785	66	59	334
+seleucid	4015	v0.1.6	time		480	321	9	277107	112	99	0
+seleucid	4015	pay-decision	WON		447	334	7	296046	79	70	447
+seleucid	4015	pay-always	time		480	321	9	277107	112	99	0
+carthage	4015	v0.1.6	WON		469	334	7	221421	119	109	469
+carthage	4015	pay-decision	WON		464	334	10	298090	109	96	464
+carthage	4015	pay-always	WON		469	334	7	221421	119	109	469
+rome	4015	v0.1.6	time		480	189	5	107259	96	86	0
+rome	4015	pay-decision	time		480	291	9	206110	110	99	0
+rome	4015	pay-always	time		480	291	9	206110	110	99	0
+greece	4015	v0.1.6	time		480	277	6	223513	110	99	0
+greece	4015	pay-decision	time		480	312	11	298578	112	99	0
+greece	4015	pay-always	time		480	327	6	186839	110	100	0
+macedonia	4015	v0.1.6	lost	unpopular	287	113	6	75850	51	43	0
+macedonia	4015	pay-decision	time		480	140	8	84040	91	80	0
+macedonia	4015	pay-always	time		480	137	13	259026	49	35	0
+media	4015	v0.1.6	lost	unpaid	36	24	0	0	0	0	0
+media	4015	pay-decision	lost	unpaid	36	24	0	0	0	0	0
+media	4015	pay-always	lost	unpopular	77	63	0	0	8	5	0
+armenia	4015	v0.1.6	lost	unpopular	185	24	6	213563	18	10	0
+armenia	4015	pay-decision	lost	unpaid	365	26	6	147877	27	21	0
+armenia	4015	pay-always	lost	unpaid	148	30	4	150073	9	5	0
+bithynia	4015	v0.1.6	time		480	130	13	285986	106	92	0
+bithynia	4015	pay-decision	time		480	163	6	107873	100	91	0
+bithynia	4015	pay-always	time		480	143	11	236628	107	92	0
+thracia	4015	v0.1.6	lost	unpaid	69	6	1	48500	2	0	0
+thracia	4015	pay-decision	lost	unpaid	69	6	1	48500	2	0	0
+thracia	4015	pay-always	lost	unpaid	69	6	1	48500	2	0	0
+numidia	4015	v0.1.6	time		480	24	10	212244	92	79	0
+numidia	4015	pay-decision	time		480	40	10	186742	90	79	0
+numidia	4015	pay-always	time		480	40	10	186742	90	79	0
+ptolemaic	4016	v0.1.6	time		480	325	6	224835	87	77	0
+ptolemaic	4016	pay-decision	WON		449	334	6	211219	86	77	449
+ptolemaic	4016	pay-always	time		480	325	6	224835	87	77	0
+seleucid	4016	v0.1.6	WON		321	334	7	149914	83	74	321
+seleucid	4016	pay-decision	WON		340	334	1	7074	81	80	340
+seleucid	4016	pay-always	WON		321	334	7	149914	83	74	321
+carthage	4016	v0.1.6	time		480	190	14	414848	87	70	0
+carthage	4016	pay-decision	time		480	190	14	414848	87	70	0
+carthage	4016	pay-always	time		480	190	14	414848	87	70	0
+rome	4016	v0.1.6	time		480	281	7	129500	112	101	0
+rome	4016	pay-decision	time		480	171	13	250714	108	91	0
+rome	4016	pay-always	lost	unpopular	157	79	1	13192	28	26	0
+greece	4016	v0.1.6	time		480	255	7	149395	98	87	0
+greece	4016	pay-decision	time		480	262	10	299434	103	91	0
+greece	4016	pay-always	time		480	269	8	231502	100	88	0
+macedonia	4016	v0.1.6	time		480	152	4	94115	68	63	0
+macedonia	4016	pay-decision	time		480	235	8	190964	85	71	0
+macedonia	4016	pay-always	lost	unpaid	219	16	4	40737	34	28	0
+media	4016	v0.1.6	time		480	153	11	168672	90	75	0
+media	4016	pay-decision	lost	unpaid	228	40	7	98206	48	40	0
+media	4016	pay-always	time		480	290	9	199058	110	98	0
+armenia	4016	v0.1.6	lost	unpaid	21	9	0	0	0	0	0
+armenia	4016	pay-decision	lost	unpaid	21	9	0	0	0	0	0
+armenia	4016	pay-always	lost	unpaid	21	9	0	0	0	0	0
+bithynia	4016	v0.1.6	time		480	159	4	60644	97	92	0
+bithynia	4016	pay-decision	time		480	200	8	239893	65	53	0
+bithynia	4016	pay-always	time		480	201	6	199477	99	89	0
+thracia	4016	v0.1.6	lost	unpopular	244	26	4	109864	22	18	0
+thracia	4016	pay-decision	lost	unpaid	428	23	4	89675	43	36	0
+thracia	4016	pay-always	lost	unpaid	320	23	4	87099	24	16	0
+numidia	4016	v0.1.6	time		480	12	8	185870	16	7	0
+numidia	4016	pay-decision	lost	unpaid	102	7	3	102105	5	1	0
+numidia	4016	pay-always	lost	unpaid	102	7	3	102105	5	1	0
+ptolemaic	4017	v0.1.6	time		480	322	3	91400	96	92	0
+ptolemaic	4017	pay-decision	time		480	327	4	111554	84	77	0
+ptolemaic	4017	pay-always	time		480	322	3	91400	96	92	0
+seleucid	4017	v0.1.6	time		480	302	5	255451	89	81	0
+seleucid	4017	pay-decision	time		480	328	9	291461	102	90	0
+seleucid	4017	pay-always	time		480	302	5	255451	89	81	0
+carthage	4017	v0.1.6	WON		467	334	14	411557	111	97	467
+carthage	4017	pay-decision	WON		467	334	14	411557	111	97	467
+carthage	4017	pay-always	WON		467	334	14	411557	111	97	467
+rome	4017	v0.1.6	time		480	279	10	187806	126	110	0
+rome	4017	pay-decision	time		480	319	8	208033	115	104	0
+rome	4017	pay-always	time		480	319	8	208033	115	104	0
+greece	4017	v0.1.6	time		480	225	10	189795	128	115	0
+greece	4017	pay-decision	time		480	327	11	302885	117	104	0
+greece	4017	pay-always	time		480	327	11	302885	117	104	0
+macedonia	4017	v0.1.6	time		480	223	6	169053	121	114	0
+macedonia	4017	pay-decision	time		480	328	8	235057	96	85	0
+macedonia	4017	pay-always	time		480	285	9	305707	106	95	0
+media	4017	v0.1.6	lost	unpopular	421	81	10	185649	86	74	0
+media	4017	pay-decision	time		480	313	11	489692	62	49	0
+media	4017	pay-always	time		480	199	6	135446	85	75	0
+armenia	4017	v0.1.6	time		480	151	10	175777	100	87	0
+armenia	4017	pay-decision	time		480	180	13	368528	96	79	0
+armenia	4017	pay-always	time		480	174	7	183483	107	96	0
+bithynia	4017	v0.1.6	time		480	238	9	192689	96	86	0
+bithynia	4017	pay-decision	time		480	165	9	172335	95	85	0
+bithynia	4017	pay-always	time		480	186	7	232448	106	96	0
+thracia	4017	v0.1.6	time		480	283	10	168333	83	72	0
+thracia	4017	pay-decision	time		480	288	6	133202	108	97	0
+thracia	4017	pay-always	lost	unpaid	89	14	4	121453	8	4	0
+numidia	4017	v0.1.6	lost	unpaid	27	9	1	23632	1	0	0
+numidia	4017	pay-decision	lost	unpaid	27	9	1	23632	1	0	0
+numidia	4017	pay-always	lost	unpaid	27	9	1	23632	1	0	0
+ptolemaic	4018	v0.1.6	time		480	328	12	468768	97	84	0
+ptolemaic	4018	pay-decision	time		480	316	10	405495	95	83	0
+ptolemaic	4018	pay-always	time		480	328	12	468768	97	84	0
+seleucid	4018	v0.1.6	time		480	320	12	249732	123	108	0
+seleucid	4018	pay-decision	WON		437	334	7	220185	95	83	437
+seleucid	4018	pay-always	time		480	320	12	249732	123	108	0
+carthage	4018	v0.1.6	time		480	326	13	419054	93	77	0
+carthage	4018	pay-decision	time		480	326	13	419054	93	77	0
+carthage	4018	pay-always	time		480	326	13	419054	93	77	0
+rome	4018	v0.1.6	time		480	293	5	140689	106	102	0
+rome	4018	pay-decision	time		480	135	4	194394	73	68	0
+rome	4018	pay-always	time		480	171	15	561654	90	69	0
+greece	4018	v0.1.6	time		480	239	7	170298	86	76	0
+greece	4018	pay-decision	time		480	228	7	162398	94	77	0
+greece	4018	pay-always	time		480	194	6	138126	92	82	0
+macedonia	4018	v0.1.6	time		480	252	5	83938	107	98	0
+macedonia	4018	pay-decision	time		480	33	6	112158	54	42	0
+macedonia	4018	pay-always	lost	unpaid	27	16	0	0	3	3	0
+media	4018	v0.1.6	time		480	170	14	333442	76	58	0
+media	4018	pay-decision	lost	unpaid	156	33	2	54590	20	17	0
+media	4018	pay-always	lost	unpaid	78	20	2	24725	8	6	0
+armenia	4018	v0.1.6	lost	unpaid	174	12	1	16001	9	8	0
+armenia	4018	pay-decision	lost	unpaid	174	12	1	16001	9	8	0
+armenia	4018	pay-always	lost	unpaid	156	12	1	16001	9	8	0
+bithynia	4018	v0.1.6	time		480	146	1	6786	105	102	0
+bithynia	4018	pay-decision	lost	unpaid	326	36	5	52519	80	74	0
+bithynia	4018	pay-always	time		480	114	6	110006	115	107	0
+thracia	4018	v0.1.6	time		480	148	10	311334	55	45	0
+thracia	4018	pay-decision	lost	conquered	194	0	6	120325	12	4	0
+thracia	4018	pay-always	lost	conquered	194	0	6	120325	12	4	0
+numidia	4018	v0.1.6	lost	unpaid	66	8	2	66163	2	0	0
+numidia	4018	pay-decision	lost	unpaid	66	8	2	66163	2	0	0
+numidia	4018	pay-always	lost	unpaid	66	8	2	66163	2	0	0
+ptolemaic	4019	v0.1.6	WON		368	334	2	61877	65	63	368
+ptolemaic	4019	pay-decision	WON		349	334	2	19467	58	55	349
+ptolemaic	4019	pay-always	WON		368	334	2	61877	65	63	368
+seleucid	4019	v0.1.6	lost	unpopular	325	197	12	429327	71	58	0
+seleucid	4019	pay-decision	WON		478	334	9	258579	93	83	478
+seleucid	4019	pay-always	lost	unpopular	325	197	12	429327	71	58	0
+carthage	4019	v0.1.6	WON		378	334	8	210370	91	82	378
+carthage	4019	pay-decision	WON		378	334	8	210370	91	82	378
+carthage	4019	pay-always	WON		378	334	8	210370	91	82	378
+rome	4019	v0.1.6	lost	unpopular	93	42	1	9049	5	4	0
+rome	4019	pay-decision	lost	unpopular	93	42	1	9049	5	4	0
+rome	4019	pay-always	lost	unpopular	94	29	2	34394	10	7	0
+greece	4019	v0.1.6	time		480	274	8	139050	91	77	0
+greece	4019	pay-decision	time		480	313	12	224249	135	120	0
+greece	4019	pay-always	time		480	313	12	224249	135	120	0
+macedonia	4019	v0.1.6	time		480	248	4	146749	94	86	0
+macedonia	4019	pay-decision	lost	unpopular	129	39	2	49846	13	9	0
+macedonia	4019	pay-always	WON		400	334	2	57830	93	87	400
+media	4019	v0.1.6	time		480	198	5	164005	90	85	0
+media	4019	pay-decision	time		480	228	14	451271	84	68	0
+media	4019	pay-always	time		480	191	8	276033	71	61	0
+armenia	4019	v0.1.6	lost	unpaid	43	7	0	0	2	2	0
+armenia	4019	pay-decision	lost	unpaid	43	7	0	0	2	2	0
+armenia	4019	pay-always	lost	unpaid	43	7	0	0	2	2	0
+bithynia	4019	v0.1.6	lost	unpaid	60	22	1	29850	6	5	0
+bithynia	4019	pay-decision	lost	unpaid	60	22	1	29850	6	5	0
+bithynia	4019	pay-always	lost	unpaid	60	22	1	29850	6	5	0
+thracia	4019	v0.1.6	time		480	256	7	199732	70	58	0
+thracia	4019	pay-decision	lost	unpopular	426	186	10	250996	80	67	0
+thracia	4019	pay-always	time		480	247	7	172895	99	89	0
+numidia	4019	v0.1.6	time		480	23	7	135896	59	51	0
+numidia	4019	pay-decision	time		480	27	7	118045	62	53	0
+numidia	4019	pay-always	time		480	27	7	118045	62	53	0
+ptolemaic	4020	v0.1.6	WON		406	334	5	155402	84	74	406
+ptolemaic	4020	pay-decision	WON		406	334	4	143087	104	99	406
+ptolemaic	4020	pay-always	WON		406	334	5	155402	84	74	406
+seleucid	4020	v0.1.6	WON		430	334	5	100430	104	97	430
+seleucid	4020	pay-decision	WON		302	334	2	26073	80	78	302
+seleucid	4020	pay-always	WON		430	334	5	100430	104	97	430
+carthage	4020	v0.1.6	time		480	222	18	366750	127	105	0
+carthage	4020	pay-decision	time		480	222	18	366750	127	105	0
+carthage	4020	pay-always	time		480	222	18	366750	127	105	0
+rome	4020	v0.1.6	time		480	162	7	194572	86	73	0
+rome	4020	pay-decision	time		480	304	13	247267	91	73	0
+rome	4020	pay-always	time		480	281	9	313121	126	112	0
+greece	4020	v0.1.6	time		480	303	8	167459	92	81	0
+greece	4020	pay-decision	WON		475	334	7	140730	107	100	475
+greece	4020	pay-always	WON		475	334	7	140730	107	100	475
+macedonia	4020	v0.1.6	time		480	225	12	306992	117	103	0
+macedonia	4020	pay-decision	time		480	254	12	316699	115	99	0
+macedonia	4020	pay-always	time		480	223	12	268567	122	105	0
+media	4020	v0.1.6	time		480	176	6	147315	83	75	0
+media	4020	pay-decision	time		480	283	9	285392	84	72	0
+media	4020	pay-always	time		480	218	7	233955	81	73	0
+armenia	4020	v0.1.6	time		480	133	10	217546	72	61	0
+armenia	4020	pay-decision	time		480	83	5	89376	50	44	0
+armenia	4020	pay-always	time		480	42	12	264285	77	63	0
+bithynia	4020	v0.1.6	lost	unpaid	301	17	10	283645	30	20	0
+bithynia	4020	pay-decision	lost	unpaid	301	17	10	283645	30	20	0
+bithynia	4020	pay-always	lost	unpaid	301	17	10	283645	30	20	0
+thracia	4020	v0.1.6	lost	unpopular	149	21	8	198975	12	2	0
+thracia	4020	pay-decision	time		480	227	9	229258	104	92	0
+thracia	4020	pay-always	lost	unpopular	95	20	2	91939	5	0	0
+numidia	4020	v0.1.6	lost	unpaid	41	9	0	0	1	1	0
+numidia	4020	pay-decision	lost	unpaid	41	9	0	0	1	1	0
+numidia	4020	pay-always	lost	unpaid	41	9	0	0	1	1	0
+ptolemaic	4021	v0.1.6	WON		398	334	1	61352	77	73	398
+ptolemaic	4021	pay-decision	WON		468	334	8	316020	87	75	468
+ptolemaic	4021	pay-always	WON		398	334	1	61352	77	73	398
+seleucid	4021	v0.1.6	time		480	278	10	360610	109	94	0
+seleucid	4021	pay-decision	time		480	304	5	184998	86	76	0
+seleucid	4021	pay-always	time		480	278	10	360610	109	94	0
+carthage	4021	v0.1.6	WON		458	334	4	121738	111	104	458
+carthage	4021	pay-decision	WON		458	334	4	121738	111	104	458
+carthage	4021	pay-always	WON		458	334	4	121738	111	104	458
+rome	4021	v0.1.6	time		480	210	5	81077	88	80	0
+rome	4021	pay-decision	time		480	171	10	240285	112	96	0
+rome	4021	pay-always	time		480	230	6	100433	126	118	0
+greece	4021	v0.1.6	time		480	232	9	147097	115	103	0
+greece	4021	pay-decision	time		480	200	10	211965	121	105	0
+greece	4021	pay-always	time		480	325	6	133373	125	116	0
+macedonia	4021	v0.1.6	time		480	194	5	154841	101	95	0
+macedonia	4021	pay-decision	time		480	236	2	60899	105	102	0
+macedonia	4021	pay-always	time		480	267	6	93565	124	114	0
+media	4021	v0.1.6	time		480	176	8	244911	75	66	0
+media	4021	pay-decision	time		480	260	10	296171	100	89	0
+media	4021	pay-always	WON		400	334	5	196469	68	63	400
+armenia	4021	v0.1.6	lost	unpaid	39	10	1	23146	3	2	0
+armenia	4021	pay-decision	lost	unpaid	39	10	1	23146	3	2	0
+armenia	4021	pay-always	lost	unpaid	39	10	1	23146	3	2	0
+bithynia	4021	v0.1.6	time		480	189	6	154227	87	79	0
+bithynia	4021	pay-decision	time		480	270	4	84242	98	92	0
+bithynia	4021	pay-always	time		480	270	4	84242	98	92	0
+thracia	4021	v0.1.6	time		480	88	10	304812	46	36	0
+thracia	4021	pay-decision	time		480	66	9	323352	48	39	0
+thracia	4021	pay-always	time		480	160	5	174997	69	63	0
+numidia	4021	v0.1.6	lost	unpaid	138	8	2	51034	4	2	0
+numidia	4021	pay-decision	lost	unpopular	134	7	4	107335	6	2	0
+numidia	4021	pay-always	lost	unpopular	134	7	4	107335	6	2	0
+ptolemaic	4022	v0.1.6	WON		374	334	6	308168	85	78	374
+ptolemaic	4022	pay-decision	WON		473	334	9	243449	84	69	473
+ptolemaic	4022	pay-always	WON		374	334	6	308168	85	78	374
+seleucid	4022	v0.1.6	WON		337	334	2	76159	78	73	337
+seleucid	4022	pay-decision	time		480	317	3	145650	84	74	0
+seleucid	4022	pay-always	WON		337	334	2	76159	78	73	337
+carthage	4022	v0.1.6	time		480	318	14	215541	98	85	0
+carthage	4022	pay-decision	WON		460	334	8	149104	87	79	460
+carthage	4022	pay-always	time		480	318	14	215541	98	85	0
+rome	4022	v0.1.6	time		480	298	4	84320	108	103	0
+rome	4022	pay-decision	time		480	243	5	93892	88	79	0
+rome	4022	pay-always	time		480	244	9	275030	87	75	0
+greece	4022	v0.1.6	time		480	261	7	131210	87	77	0
+greece	4022	pay-decision	time		480	143	5	110942	63	55	0
+greece	4022	pay-always	lost	unpopular	232	114	2	91846	27	24	0
+macedonia	4022	v0.1.6	time		480	265	6	135063	118	110	0
+macedonia	4022	pay-decision	time		480	261	11	262286	123	106	0
+macedonia	4022	pay-always	time		480	235	17	305742	120	103	0
+media	4022	v0.1.6	time		480	259	10	378004	78	67	0
+media	4022	pay-decision	time		480	221	12	370257	101	87	0
+media	4022	pay-always	time		480	208	5	140009	64	58	0
+armenia	4022	v0.1.6	time		480	248	8	204482	94	85	0
+armenia	4022	pay-decision	time		480	294	7	136691	108	100	0
+armenia	4022	pay-always	time		480	174	8	291421	85	71	0
+bithynia	4022	v0.1.6	time		480	243	4	76303	89	85	0
+bithynia	4022	pay-decision	time		480	293	9	392801	91	79	0
+bithynia	4022	pay-always	lost	unpaid	38	9	0	0	3	3	0
+thracia	4022	v0.1.6	lost	unpopular	209	14	4	88917	17	10	0
+thracia	4022	pay-decision	time		480	149	10	255199	71	56	0
+thracia	4022	pay-always	lost	unpopular	279	20	7	211665	24	13	0
+numidia	4022	v0.1.6	lost	unpaid	61	8	0	0	2	2	0
+numidia	4022	pay-decision	lost	unpaid	61	8	0	0	2	2	0
+numidia	4022	pay-always	lost	unpaid	61	8	0	0	2	2	0
+ptolemaic	4023	v0.1.6	WON		346	334	1	29055	67	64	346
+ptolemaic	4023	pay-decision	WON		321	334	3	137796	66	62	321
+ptolemaic	4023	pay-always	WON		346	334	1	29055	67	64	346
+seleucid	4023	v0.1.6	WON		420	334	6	214814	93	86	420
+seleucid	4023	pay-decision	WON		420	334	6	214814	93	86	420
+seleucid	4023	pay-always	WON		420	334	6	214814	93	86	420
+carthage	4023	v0.1.6	time		480	244	8	241063	113	100	0
+carthage	4023	pay-decision	WON		474	334	11	513164	97	85	474
+carthage	4023	pay-always	time		480	244	8	241063	113	100	0
+rome	4023	v0.1.6	time		480	261	6	112467	122	112	0
+rome	4023	pay-decision	time		480	240	9	140089	134	117	0
+rome	4023	pay-always	lost	unpopular	328	135	5	83006	101	91	0
+greece	4023	v0.1.6	time		480	286	5	133143	108	100	0
+greece	4023	pay-decision	time		480	267	5	63239	108	99	0
+greece	4023	pay-always	time		480	323	6	125745	120	109	0
+macedonia	4023	v0.1.6	time		480	243	12	234269	93	78	0
+macedonia	4023	pay-decision	time		480	224	8	194938	120	111	0
+macedonia	4023	pay-always	time		480	278	7	151894	111	100	0
+media	4023	v0.1.6	time		480	228	10	243699	84	71	0
+media	4023	pay-decision	time		480	201	10	278332	65	53	0
+media	4023	pay-always	time		480	155	11	345198	67	53	0
+armenia	4023	v0.1.6	lost	unpaid	30	10	0	0	1	1	0
+armenia	4023	pay-decision	lost	unpaid	30	10	0	0	1	1	0
+armenia	4023	pay-always	lost	unpaid	30	10	0	0	1	1	0
+bithynia	4023	v0.1.6	lost	conquered	201	0	4	82474	13	9	0
+bithynia	4023	pay-decision	lost	conquered	201	0	4	82474	13	9	0
+bithynia	4023	pay-always	lost	conquered	201	0	4	82474	13	9	0
+thracia	4023	v0.1.6	time		480	293	7	135714	102	93	0
+thracia	4023	pay-decision	time		480	271	8	125131	114	105	0
+thracia	4023	pay-always	time		480	216	4	78833	89	80	0
+numidia	4023	v0.1.6	lost	unpaid	113	11	3	71712	8	5	0
+numidia	4023	pay-decision	lost	conquered	79	0	4	103977	7	2	0
+numidia	4023	pay-always	lost	conquered	79	0	4	103977	7	2	0
+ptolemaic	4024	v0.1.6	WON		409	334	11	420512	84	72	409
+ptolemaic	4024	pay-decision	WON		409	334	11	420512	84	72	409
+ptolemaic	4024	pay-always	WON		409	334	11	420512	84	72	409
+seleucid	4024	v0.1.6	time		480	316	9	338956	98	87	0
+seleucid	4024	pay-decision	WON		408	334	5	191279	84	77	408
+seleucid	4024	pay-always	time		480	316	9	338956	98	87	0
+carthage	4024	v0.1.6	time		480	327	10	231582	105	96	0
+carthage	4024	pay-decision	time		480	327	10	231582	105	96	0
+carthage	4024	pay-always	time		480	327	10	231582	105	96	0
+rome	4024	v0.1.6	time		480	271	11	237067	118	102	0
+rome	4024	pay-decision	time		480	249	10	243783	101	87	0
+rome	4024	pay-always	time		480	261	12	313080	146	128	0
+greece	4024	v0.1.6	time		480	245	7	190511	93	81	0
+greece	4024	pay-decision	time		480	246	9	244723	94	79	0
+greece	4024	pay-always	time		480	246	9	244723	94	79	0
+macedonia	4024	v0.1.6	time		480	297	8	214617	106	98	0
+macedonia	4024	pay-decision	lost	unpopular	471	211	8	174022	120	107	0
+macedonia	4024	pay-always	lost	unpopular	438	119	7	143223	58	50	0
+media	4024	v0.1.6	lost	unpaid	29	16	1	34744	4	3	0
+media	4024	pay-decision	lost	unpaid	29	16	1	34744	4	3	0
+media	4024	pay-always	lost	unpaid	27	15	0	0	3	3	0
+armenia	4024	v0.1.6	time		480	191	6	179831	80	71	0
+armenia	4024	pay-decision	time		480	166	9	212962	87	78	0
+armenia	4024	pay-always	time		480	156	9	219331	81	71	0
+bithynia	4024	v0.1.6	lost	unpaid	60	11	0	0	4	4	0
+bithynia	4024	pay-decision	lost	unpaid	60	11	0	0	4	4	0
+bithynia	4024	pay-always	lost	unpaid	60	11	0	0	4	4	0
+thracia	4024	v0.1.6	time		480	258	9	209191	101	92	0
+thracia	4024	pay-decision	time		480	268	14	265968	126	110	0
+thracia	4024	pay-always	lost	unpaid	140	22	1	7835	6	5	0
+numidia	4024	v0.1.6	lost	unpaid	186	10	0	0	9	9	0
+numidia	4024	pay-decision	time		480	71	1	26595	48	46	0
+numidia	4024	pay-always	lost	unpaid	166	12	1	38694	8	7	0
+ptolemaic	4025	v0.1.6	WON		376	334	8	341524	78	70	376
+ptolemaic	4025	pay-decision	WON		403	334	3	33724	92	83	403
+ptolemaic	4025	pay-always	WON		376	334	8	341524	78	70	376
+seleucid	4025	v0.1.6	WON		472	334	7	321053	113	99	472
+seleucid	4025	pay-decision	WON		452	334	7	210939	103	92	452
+seleucid	4025	pay-always	WON		472	334	7	321053	113	99	472
+carthage	4025	v0.1.6	time		480	256	16	576416	93	73	0
+carthage	4025	pay-decision	time		480	256	16	576416	93	73	0
+carthage	4025	pay-always	time		480	256	16	576416	93	73	0
+rome	4025	v0.1.6	time		480	284	5	145191	102	94	0
+rome	4025	pay-decision	time		480	228	12	243511	114	98	0
+rome	4025	pay-always	lost	unpopular	458	197	0	0	98	92	0
+greece	4025	v0.1.6	time		480	294	8	211283	105	93	0
+greece	4025	pay-decision	time		480	300	9	185596	108	97	0
+greece	4025	pay-always	time		480	237	12	393215	119	104	0
+macedonia	4025	v0.1.6	time		480	213	8	157785	99	91	0
+macedonia	4025	pay-decision	time		480	274	5	111505	84	73	0
+macedonia	4025	pay-always	time		480	241	7	211734	107	96	0
+media	4025	v0.1.6	time		480	24	6	174590	79	73	0
+media	4025	pay-decision	lost	unpaid	360	41	5	178632	52	47	0
+media	4025	pay-always	time		480	271	7	270898	86	78	0
+armenia	4025	v0.1.6	time		480	111	6	122187	103	95	0
+armenia	4025	pay-decision	time		480	155	13	346197	92	78	0
+armenia	4025	pay-always	time		480	176	7	177354	95	87	0
+bithynia	4025	v0.1.6	WON		463	334	4	47509	106	98	463
+bithynia	4025	pay-decision	time		480	256	10	385344	113	99	0
+bithynia	4025	pay-always	time		480	256	10	385344	113	99	0
+thracia	4025	v0.1.6	time		480	230	15	403050	90	73	0
+thracia	4025	pay-decision	time		480	244	7	239273	90	80	0
+thracia	4025	pay-always	lost	unpopular	107	26	2	39930	5	1	0
+numidia	4025	v0.1.6	lost	conquered	72	0	2	55425	4	2	0
+numidia	4025	pay-decision	lost	conquered	72	0	2	55425	4	2	0
+numidia	4025	pay-always	lost	conquered	72	0	2	55425	4	2	0
+ptolemaic	4026	v0.1.6	WON		422	334	5	130154	92	80	422
+ptolemaic	4026	pay-decision	WON		422	334	11	278025	85	71	422
+ptolemaic	4026	pay-always	WON		422	334	5	130154	92	80	422
+seleucid	4026	v0.1.6	WON		431	334	9	323482	94	80	431
+seleucid	4026	pay-decision	WON		446	334	7	263659	94	84	446
+seleucid	4026	pay-always	WON		431	334	9	323482	94	80	431
+carthage	4026	v0.1.6	WON		439	334	8	136656	83	74	439
+carthage	4026	pay-decision	WON		439	334	8	136656	83	74	439
+carthage	4026	pay-always	WON		439	334	8	136656	83	74	439
+rome	4026	v0.1.6	time		480	303	15	433329	98	80	0
+rome	4026	pay-decision	time		480	262	12	329191	97	80	0
+rome	4026	pay-always	time		480	284	11	298490	96	81	0
+greece	4026	v0.1.6	time		480	240	12	232322	107	93	0
+greece	4026	pay-decision	time		480	250	9	261964	110	99	0
+greece	4026	pay-always	time		480	247	6	262435	100	91	0
+macedonia	4026	v0.1.6	time		480	278	4	86904	123	117	0
+macedonia	4026	pay-decision	lost	unpopular	456	127	10	156309	64	53	0
+macedonia	4026	pay-always	lost	conquered	188	0	6	111670	15	8	0
+media	4026	v0.1.6	time		480	211	6	237651	62	53	0
+media	4026	pay-decision	time		480	325	9	180356	114	104	0
+media	4026	pay-always	time		480	289	14	382588	120	104	0
+armenia	4026	v0.1.6	lost	unpaid	51	8	0	0	3	1	0
+armenia	4026	pay-decision	lost	unpaid	51	8	0	0	3	1	0
+armenia	4026	pay-always	lost	unpaid	51	8	0	0	3	1	0
+bithynia	4026	v0.1.6	lost	unpaid	22	10	0	0	1	1	0
+bithynia	4026	pay-decision	lost	unpaid	22	10	0	0	1	1	0
+bithynia	4026	pay-always	lost	unpaid	22	10	0	0	1	1	0
+thracia	4026	v0.1.6	lost	conquered	64	0	4	113238	7	2	0
+thracia	4026	pay-decision	lost	unpaid	86	13	1	33020	8	6	0
+thracia	4026	pay-always	lost	unpaid	86	13	1	33020	8	6	0
+numidia	4026	v0.1.6	time		480	27	5	96112	38	32	0
+numidia	4026	pay-decision	lost	unpaid	78	11	0	0	4	4	0
+numidia	4026	pay-always	lost	unpaid	78	11	0	0	4	4	0
+ptolemaic	4027	v0.1.6	WON		393	334	4	114177	83	76	393
+ptolemaic	4027	pay-decision	WON		445	334	7	268405	95	83	445
+ptolemaic	4027	pay-always	WON		393	334	4	114177	83	76	393
+seleucid	4027	v0.1.6	WON		428	334	8	202814	102	94	428
+seleucid	4027	pay-decision	time		480	326	6	195682	99	92	0
+seleucid	4027	pay-always	WON		428	334	8	202814	102	94	428
+carthage	4027	v0.1.6	time		480	248	6	226659	98	90	0
+carthage	4027	pay-decision	time		480	248	6	226659	98	90	0
+carthage	4027	pay-always	time		480	248	6	226659	98	90	0
+rome	4027	v0.1.6	time		480	230	5	70956	87	77	0
+rome	4027	pay-decision	time		480	259	12	303253	106	88	0
+rome	4027	pay-always	time		480	138	7	118127	73	63	0
+greece	4027	v0.1.6	time		480	192	7	149186	117	111	0
+greece	4027	pay-decision	time		480	318	7	149051	124	115	0
+greece	4027	pay-always	lost	unpopular	458	138	15	513843	72	54	0
+macedonia	4027	v0.1.6	lost	unpopular	341	139	3	55055	45	40	0
+macedonia	4027	pay-decision	time		480	270	5	71651	117	110	0
+macedonia	4027	pay-always	time		480	227	8	199460	80	69	0
+media	4027	v0.1.6	lost	unpaid	150	31	1	31739	14	13	0
+media	4027	pay-decision	lost	unpopular	130	23	6	178349	12	5	0
+media	4027	pay-always	lost	unpopular	197	36	6	205769	25	16	0
+armenia	4027	v0.1.6	time		480	77	8	200373	49	40	0
+armenia	4027	pay-decision	time		480	29	12	264422	45	33	0
+armenia	4027	pay-always	time		480	137	13	379340	64	50	0
+bithynia	4027	v0.1.6	lost	unpaid	15	8	0	0	1	1	0
+bithynia	4027	pay-decision	lost	unpaid	15	8	0	0	1	1	0
+bithynia	4027	pay-always	lost	unpaid	15	8	0	0	1	1	0
+thracia	4027	v0.1.6	lost	unpopular	291	35	6	146544	34	25	0
+thracia	4027	pay-decision	lost	unpopular	136	13	3	91270	7	3	0
+thracia	4027	pay-always	lost	unpopular	126	12	3	102833	8	3	0
+numidia	4027	v0.1.6	time		480	15	6	145899	30	22	0
+numidia	4027	pay-decision	time		480	15	6	145899	30	22	0
+numidia	4027	pay-always	time		480	19	6	139653	49	40	0
+ptolemaic	4028	v0.1.6	WON		432	334	5	136904	74	63	432
+ptolemaic	4028	pay-decision	lost	unpopular	299	195	6	197141	61	53	0
+ptolemaic	4028	pay-always	WON		432	334	5	136904	74	63	432
+seleucid	4028	v0.1.6	WON		463	334	6	175230	89	79	463
+seleucid	4028	pay-decision	WON		358	334	3	50686	84	80	358
+seleucid	4028	pay-always	WON		463	334	6	175230	89	79	463
+carthage	4028	v0.1.6	time		480	324	14	479465	94	78	0
+carthage	4028	pay-decision	time		480	324	14	479465	94	78	0
+carthage	4028	pay-always	time		480	324	14	479465	94	78	0
+rome	4028	v0.1.6	time		480	167	6	166848	104	96	0
+rome	4028	pay-decision	time		480	236	12	254791	102	91	0
+rome	4028	pay-always	time		480	139	9	220822	95	79	0
+greece	4028	v0.1.6	time		480	304	8	119370	107	99	0
+greece	4028	pay-decision	time		480	296	10	353763	94	81	0
+greece	4028	pay-always	time		480	296	10	353763	94	81	0
+macedonia	4028	v0.1.6	lost	unpopular	277	7	9	191959	23	13	0
+macedonia	4028	pay-decision	lost	unpaid	41	14	0	0	4	4	0
+macedonia	4028	pay-always	lost	unpaid	34	17	0	0	2	2	0
+media	4028	v0.1.6	time		480	327	4	48471	79	76	0
+media	4028	pay-decision	time		480	263	8	280738	91	82	0
+media	4028	pay-always	time		480	301	6	169423	88	80	0
+armenia	4028	v0.1.6	lost	unpaid	66	8	0	0	2	1	0
+armenia	4028	pay-decision	lost	unpaid	66	8	0	0	2	1	0
+armenia	4028	pay-always	lost	unpaid	66	8	0	0	2	1	0
+bithynia	4028	v0.1.6	time		480	175	4	73871	99	92	0
+bithynia	4028	pay-decision	time		480	192	4	73494	98	92	0
+bithynia	4028	pay-always	time		480	207	10	284856	114	104	0
+thracia	4028	v0.1.6	lost	unpaid	123	6	2	73794	4	1	0
+thracia	4028	pay-decision	lost	unpaid	123	6	2	73794	4	1	0
+thracia	4028	pay-always	time		480	264	9	322347	81	67	0
+numidia	4028	v0.1.6	time		480	44	7	148672	77	65	0
+numidia	4028	pay-decision	time		480	40	4	119457	78	73	0
+numidia	4028	pay-always	time		480	42	4	114108	80	71	0
+ptolemaic	4029	v0.1.6	WON		389	334	9	259135	99	88	389
+ptolemaic	4029	pay-decision	WON		362	334	5	157217	78	71	362
+ptolemaic	4029	pay-always	WON		389	334	9	259135	99	88	389
+seleucid	4029	v0.1.6	time		480	219	14	248390	115	99	0
+seleucid	4029	pay-decision	time		480	219	14	248390	115	99	0
+seleucid	4029	pay-always	time		480	219	14	248390	115	99	0
+carthage	4029	v0.1.6	time		480	317	12	335628	104	90	0
+carthage	4029	pay-decision	time		480	228	16	504253	115	94	0
+carthage	4029	pay-always	time		480	317	12	335628	104	90	0
+rome	4029	v0.1.6	time		480	210	9	177158	99	86	0
+rome	4029	pay-decision	time		480	245	9	214225	112	99	0
+rome	4029	pay-always	time		480	236	13	296862	105	90	0
+greece	4029	v0.1.6	time		480	254	12	205545	127	115	0
+greece	4029	pay-decision	time		480	321	11	391223	112	99	0
+greece	4029	pay-always	time		480	321	11	391223	112	99	0
+macedonia	4029	v0.1.6	time		480	234	4	80435	105	98	0
+macedonia	4029	pay-decision	time		480	287	9	258854	90	75	0
+macedonia	4029	pay-always	lost	unpopular	168	63	8	327035	21	13	0
+media	4029	v0.1.6	time		480	249	7	150104	71	62	0
+media	4029	pay-decision	time		480	239	10	282242	99	88	0
+media	4029	pay-always	time		480	227	8	305648	101	91	0
+armenia	4029	v0.1.6	lost	unpaid	38	11	2	46434	2	0	0
+armenia	4029	pay-decision	lost	unpaid	38	11	2	46434	2	0	0
+armenia	4029	pay-always	lost	unpaid	38	11	2	46434	2	0	0
+bithynia	4029	v0.1.6	time		480	155	4	106887	106	100	0
+bithynia	4029	pay-decision	time		480	211	7	302980	106	93	0
+bithynia	4029	pay-always	time		480	211	7	302980	106	93	0
+thracia	4029	v0.1.6	time		480	238	9	187110	118	105	0
+thracia	4029	pay-decision	time		480	238	9	152069	117	102	0
+thracia	4029	pay-always	time		480	245	8	225729	118	105	0
+numidia	4029	v0.1.6	lost	unpaid	48	9	0	0	1	1	0
+numidia	4029	pay-decision	lost	unpaid	48	9	0	0	1	1	0
+numidia	4029	pay-always	lost	unpaid	48	9	0	0	1	1	0
+ptolemaic	4030	v0.1.6	WON		393	334	3	101598	75	70	393
+ptolemaic	4030	pay-decision	WON		379	334	2	76669	68	64	379
+ptolemaic	4030	pay-always	WON		393	334	3	101598	75	70	393
+seleucid	4030	v0.1.6	WON		417	334	4	172062	91	86	417
+seleucid	4030	pay-decision	WON		332	334	2	90287	93	90	332
+seleucid	4030	pay-always	WON		417	334	4	172062	91	86	417
+carthage	4030	v0.1.6	time		480	282	11	423978	108	91	0
+carthage	4030	pay-decision	time		480	282	11	423978	108	91	0
+carthage	4030	pay-always	time		480	282	11	423978	108	91	0
+rome	4030	v0.1.6	time		480	294	7	233812	91	84	0
+rome	4030	pay-decision	time		480	235	11	322720	98	82	0
+rome	4030	pay-always	time		480	328	10	268412	103	90	0
+greece	4030	v0.1.6	time		480	276	6	177239	94	86	0
+greece	4030	pay-decision	time		480	307	9	210310	120	108	0
+greece	4030	pay-always	time		480	307	9	210310	120	108	0
+macedonia	4030	v0.1.6	time		480	246	7	135660	104	94	0
+macedonia	4030	pay-decision	lost	unpaid	31	16	1	14935	4	3	0
+macedonia	4030	pay-always	lost	unpaid	31	16	1	14935	4	3	0
+media	4030	v0.1.6	lost	unpaid	37	25	0	0	2	1	0
+media	4030	pay-decision	lost	unpaid	37	25	0	0	2	1	0
+media	4030	pay-always	time		480	94	11	277745	63	51	0
+armenia	4030	v0.1.6	lost	unpopular	176	21	3	134859	8	5	0
+armenia	4030	pay-decision	time		480	142	12	330426	95	81	0
+armenia	4030	pay-always	time		480	186	4	173037	75	70	0
+bithynia	4030	v0.1.6	time		480	180	3	175233	66	62	0
+bithynia	4030	pay-decision	time		480	155	4	143156	96	89	0
+bithynia	4030	pay-always	lost	unpaid	289	30	6	240083	42	35	0
+thracia	4030	v0.1.6	time		480	243	12	217427	104	89	0
+thracia	4030	pay-decision	time		480	306	3	69333	125	119	0
+thracia	4030	pay-always	time		480	250	6	122299	114	105	0
+numidia	4030	v0.1.6	lost	unpaid	234	14	3	76608	12	9	0
+numidia	4030	pay-decision	time		480	29	7	179392	33	24	0
+numidia	4030	pay-always	lost	unpopular	178	6	4	115116	7	2	0
+ptolemaic	4031	v0.1.6	time		480	320	5	203165	92	83	0
+ptolemaic	4031	pay-decision	time		480	325	5	192285	97	91	0
+ptolemaic	4031	pay-always	time		480	320	5	203165	92	83	0
+seleucid	4031	v0.1.6	time		480	306	10	375061	108	94	0
+seleucid	4031	pay-decision	time		480	306	10	375061	108	94	0
+seleucid	4031	pay-always	time		480	306	10	375061	108	94	0
+carthage	4031	v0.1.6	time		480	327	12	389968	119	106	0
+carthage	4031	pay-decision	time		480	327	12	389968	119	106	0
+carthage	4031	pay-always	time		480	327	12	389968	119	106	0
+rome	4031	v0.1.6	lost	unpopular	430	223	7	146347	85	77	0
+rome	4031	pay-decision	time		480	227	9	263332	104	91	0
+rome	4031	pay-always	time		480	207	8	186083	95	84	0
+greece	4031	v0.1.6	WON		478	334	7	210670	102	95	478
+greece	4031	pay-decision	time		480	288	11	359164	105	89	0
+greece	4031	pay-always	time		480	248	9	288831	142	125	0
+macedonia	4031	v0.1.6	lost	unpaid	136	10	5	161862	17	10	0
+macedonia	4031	pay-decision	time		480	243	7	161113	111	102	0
+macedonia	4031	pay-always	lost	unpopular	406	142	18	380483	89	70	0
+media	4031	v0.1.6	time		480	210	6	232090	91	83	0
+media	4031	pay-decision	time		480	220	8	351016	85	76	0
+media	4031	pay-always	time		480	275	7	159552	91	83	0
+armenia	4031	v0.1.6	lost	unpaid	79	20	0	0	7	7	0
+armenia	4031	pay-decision	lost	unpaid	79	20	0	0	7	7	0
+armenia	4031	pay-always	lost	unpaid	79	20	0	0	7	7	0
+bithynia	4031	v0.1.6	lost	conquered	26	0	1	20514	3	1	0
+bithynia	4031	pay-decision	lost	conquered	26	0	1	20514	3	1	0
+bithynia	4031	pay-always	lost	conquered	26	0	1	20514	3	1	0
+thracia	4031	v0.1.6	time		480	136	6	189853	59	50	0
+thracia	4031	pay-decision	time		480	78	9	193619	65	53	0
+thracia	4031	pay-always	lost	unpopular	140	11	6	157889	8	1	0
+numidia	4031	v0.1.6	lost	conquered	74	0	0	0	3	2	0
+numidia	4031	pay-decision	lost	conquered	74	0	0	0	3	2	0
+numidia	4031	pay-always	lost	conquered	74	0	0	0	3	2	0
+ptolemaic	4032	v0.1.6	WON		419	334	5	113155	93	82	419
+ptolemaic	4032	pay-decision	WON		437	334	12	283019	90	71	437
+ptolemaic	4032	pay-always	WON		419	334	5	113155	93	82	419
+seleucid	4032	v0.1.6	time		480	306	5	141888	102	94	0
+seleucid	4032	pay-decision	WON		391	334	4	168870	91	86	391
+seleucid	4032	pay-always	time		480	306	5	141888	102	94	0
+carthage	4032	v0.1.6	WON		315	334	5	190333	66	60	315
+carthage	4032	pay-decision	WON		315	334	5	190333	66	60	315
+carthage	4032	pay-always	WON		315	334	5	190333	66	60	315
+rome	4032	v0.1.6	time		480	263	7	136682	111	101	0
+rome	4032	pay-decision	lost	unpopular	369	131	7	180930	47	37	0
+rome	4032	pay-always	time		480	248	9	190767	111	99	0
+greece	4032	v0.1.6	time		480	278	5	98221	101	91	0
+greece	4032	pay-decision	time		480	322	5	155468	113	106	0
+greece	4032	pay-always	lost	unpopular	266	133	12	265332	44	31	0
+macedonia	4032	v0.1.6	time		480	235	7	124923	125	116	0
+macedonia	4032	pay-decision	lost	unpaid	222	73	3	96178	36	33	0
+macedonia	4032	pay-always	time		480	283	9	256039	109	97	0
+media	4032	v0.1.6	time		480	201	5	163043	78	69	0
+media	4032	pay-decision	time		480	188	6	216774	80	68	0
+media	4032	pay-always	time		480	284	14	432723	76	60	0
+armenia	4032	v0.1.6	lost	unpaid	33	9	0	0	0	0	0
+armenia	4032	pay-decision	lost	unpaid	33	9	0	0	0	0	0
+armenia	4032	pay-always	lost	unpaid	33	9	0	0	0	0	0
+bithynia	4032	v0.1.6	lost	unpaid	66	11	2	51393	7	5	0
+bithynia	4032	pay-decision	lost	unpaid	66	11	2	51393	7	5	0
+bithynia	4032	pay-always	lost	unpaid	66	11	2	51393	7	5	0
+thracia	4032	v0.1.6	time		480	251	7	130792	92	80	0
+thracia	4032	pay-decision	lost	unpopular	310	142	2	40202	43	38	0
+thracia	4032	pay-always	time		480	235	4	120768	88	79	0
+numidia	4032	v0.1.6	lost	unpaid	42	7	1	24500	1	0	0
+numidia	4032	pay-decision	lost	unpaid	42	7	1	24500	1	0	0
+numidia	4032	pay-always	lost	unpaid	42	7	1	24500	1	0	0
+ptolemaic	4033	v0.1.6	WON		356	334	6	242741	78	69	356
+ptolemaic	4033	pay-decision	WON		463	334	15	641477	97	77	463
+ptolemaic	4033	pay-always	WON		356	334	6	242741	78	69	356
+seleucid	4033	v0.1.6	WON		285	334	1	53190	54	52	285
+seleucid	4033	pay-decision	WON		413	334	8	281822	88	77	413
+seleucid	4033	pay-always	WON		285	334	1	53190	54	52	285
+carthage	4033	v0.1.6	time		480	326	5	214754	85	79	0
+carthage	4033	pay-decision	time		480	326	5	214754	85	79	0
+carthage	4033	pay-always	time		480	326	5	214754	85	79	0
+rome	4033	v0.1.6	time		480	229	9	202498	118	105	0
+rome	4033	pay-decision	time		480	234	9	250522	119	108	0
+rome	4033	pay-always	time		480	234	9	250522	119	108	0
+greece	4033	v0.1.6	time		480	202	7	155615	103	92	0
+greece	4033	pay-decision	time		480	263	4	107494	111	105	0
+greece	4033	pay-always	time		480	243	8	138948	120	108	0
+macedonia	4033	v0.1.6	lost	unpopular	409	203	9	200076	81	69	0
+macedonia	4033	pay-decision	time		480	294	8	80385	127	119	0
+macedonia	4033	pay-always	time		480	226	6	195768	112	103	0
+media	4033	v0.1.6	time		480	253	9	289820	87	75	0
+media	4033	pay-decision	time		480	301	8	199026	76	67	0
+media	4033	pay-always	time		480	178	11	372769	95	82	0
+armenia	4033	v0.1.6	lost	unpaid	48	11	0	0	1	1	0
+armenia	4033	pay-decision	lost	unpaid	48	11	0	0	1	1	0
+armenia	4033	pay-always	lost	unpaid	48	11	0	0	1	1	0
+bithynia	4033	v0.1.6	time		480	157	3	65156	78	73	0
+bithynia	4033	pay-decision	time		480	161	7	219446	95	85	0
+bithynia	4033	pay-always	time		480	270	7	214346	86	73	0
+thracia	4033	v0.1.6	time		480	223	6	104434	100	90	0
+thracia	4033	pay-decision	lost	unpopular	354	200	2	29395	76	68	0
+thracia	4033	pay-always	lost	unpopular	284	112	3	93838	45	39	0
+numidia	4033	v0.1.6	lost	conquered	289	0	4	90571	17	12	0
+numidia	4033	pay-decision	time		480	32	3	47206	35	31	0
+numidia	4033	pay-always	time		480	33	5	130879	56	50	0
+ptolemaic	4034	v0.1.6	WON		459	334	3	112485	83	78	459
+ptolemaic	4034	pay-decision	WON		427	334	3	114516	88	83	427
+ptolemaic	4034	pay-always	WON		459	334	3	112485	83	78	459
+seleucid	4034	v0.1.6	time		480	311	10	302948	115	101	0
+seleucid	4034	pay-decision	time		480	317	7	134586	111	97	0
+seleucid	4034	pay-always	time		480	311	10	302948	115	101	0
+carthage	4034	v0.1.6	time		480	326	6	334652	104	95	0
+carthage	4034	pay-decision	time		480	326	6	334652	104	95	0
+carthage	4034	pay-always	time		480	326	6	334652	104	95	0
+rome	4034	v0.1.6	time		480	218	4	89944	100	94	0
+rome	4034	pay-decision	time		480	146	6	233232	64	55	0
+rome	4034	pay-always	lost	unpopular	469	189	10	311127	83	67	0
+greece	4034	v0.1.6	time		480	322	5	84275	103	95	0
+greece	4034	pay-decision	time		480	272	6	170890	104	94	0
+greece	4034	pay-always	time		480	291	7	142304	96	87	0
+macedonia	4034	v0.1.6	time		480	181	8	162540	106	98	0
+macedonia	4034	pay-decision	time		480	144	9	190013	80	70	0
+macedonia	4034	pay-always	lost	unpaid	35	15	0	0	1	1	0
+media	4034	v0.1.6	time		480	160	8	111765	69	60	0
+media	4034	pay-decision	time		480	215	10	259920	84	72	0
+media	4034	pay-always	time		480	307	9	294955	88	79	0
+armenia	4034	v0.1.6	time		480	317	3	121478	79	76	0
+armenia	4034	pay-decision	time		480	294	9	353490	90	80	0
+armenia	4034	pay-always	time		480	268	10	420185	85	73	0
+bithynia	4034	v0.1.6	time		480	153	10	252684	109	97	0
+bithynia	4034	pay-decision	time		480	165	9	198730	114	101	0
+bithynia	4034	pay-always	time		480	176	9	397588	81	70	0
+thracia	4034	v0.1.6	time		480	134	5	111762	52	44	0
+thracia	4034	pay-decision	time		480	113	5	142873	59	50	0
+thracia	4034	pay-always	lost	unpopular	282	8	7	213610	13	5	0
+numidia	4034	v0.1.6	time		480	72	6	91755	98	90	0
+numidia	4034	pay-decision	time		480	51	8	101252	100	91	0
+numidia	4034	pay-always	time		480	51	8	101252	100	91	0
+ptolemaic	4035	v0.1.6	WON		424	334	5	197760	75	68	424
+ptolemaic	4035	pay-decision	time		480	326	8	269466	90	79	0
+ptolemaic	4035	pay-always	WON		424	334	5	197760	75	68	424
+seleucid	4035	v0.1.6	time		480	327	6	267228	98	90	0
+seleucid	4035	pay-decision	WON		366	334	5	161038	89	84	366
+seleucid	4035	pay-always	time		480	327	6	267228	98	90	0
+carthage	4035	v0.1.6	time		480	306	11	237117	116	99	0
+carthage	4035	pay-decision	time		480	306	11	237117	116	99	0
+carthage	4035	pay-always	time		480	306	11	237117	116	99	0
+rome	4035	v0.1.6	time		480	287	9	190255	102	92	0
+rome	4035	pay-decision	time		480	251	12	364363	120	108	0
+rome	4035	pay-always	time		480	251	14	393145	90	76	0
+greece	4035	v0.1.6	time		480	274	7	93435	125	116	0
+greece	4035	pay-decision	time		480	215	10	255858	125	111	0
+greece	4035	pay-always	time		480	270	7	158413	126	111	0
+macedonia	4035	v0.1.6	lost	conquered	124	0	6	179541	12	5	0
+macedonia	4035	pay-decision	lost	unpaid	33	13	0	0	1	1	0
+macedonia	4035	pay-always	lost	unpaid	33	13	0	0	1	1	0
+media	4035	v0.1.6	time		480	188	8	191107	88	79	0
+media	4035	pay-decision	time		480	301	8	310088	101	91	0
+media	4035	pay-always	time		480	276	8	271108	75	67	0
+armenia	4035	v0.1.6	lost	conquered	68	0	2	43041	3	1	0
+armenia	4035	pay-decision	lost	conquered	68	0	2	43041	3	1	0
+armenia	4035	pay-always	lost	conquered	68	0	2	43041	3	1	0
+bithynia	4035	v0.1.6	lost	unpaid	47	11	1	48012	4	3	0
+bithynia	4035	pay-decision	time		480	158	5	100676	110	101	0
+bithynia	4035	pay-always	lost	unpaid	217	24	1	5387	39	38	0
+thracia	4035	v0.1.6	time		480	127	2	61578	50	45	0
+thracia	4035	pay-decision	lost	conquered	128	0	2	31468	8	4	0
+thracia	4035	pay-always	time		480	119	8	177992	75	61	0
+numidia	4035	v0.1.6	lost	unpaid	78	6	0	0	3	3	0
+numidia	4035	pay-decision	lost	unpaid	78	6	0	0	3	3	0
+numidia	4035	pay-always	lost	unpaid	66	7	0	0	3	3	0
+ptolemaic	4036	v0.1.6	WON		385	334	3	71163	84	79	385
+ptolemaic	4036	pay-decision	WON		385	334	3	71163	84	79	385
+ptolemaic	4036	pay-always	WON		385	334	3	71163	84	79	385
+seleucid	4036	v0.1.6	WON		415	334	3	183653	74	68	415
+seleucid	4036	pay-decision	time		480	322	5	178160	73	68	0
+seleucid	4036	pay-always	WON		415	334	3	183653	74	68	415
+carthage	4036	v0.1.6	time		480	291	7	175256	101	93	0
+carthage	4036	pay-decision	time		480	291	7	175256	101	93	0
+carthage	4036	pay-always	time		480	291	7	175256	101	93	0
+rome	4036	v0.1.6	time		480	189	7	188782	65	52	0
+rome	4036	pay-decision	lost	unpopular	321	129	7	184361	61	50	0
+rome	4036	pay-always	time		480	297	5	205064	110	97	0
+greece	4036	v0.1.6	time		480	306	5	186586	106	100	0
+greece	4036	pay-decision	time		480	285	6	214226	110	102	0
+greece	4036	pay-always	time		480	300	6	265842	106	92	0
+macedonia	4036	v0.1.6	time		480	225	10	192602	89	79	0
+macedonia	4036	pay-decision	time		480	291	5	103900	114	106	0
+macedonia	4036	pay-always	time		480	253	12	268623	101	87	0
+media	4036	v0.1.6	time		480	181	13	300579	72	59	0
+media	4036	pay-decision	time		480	255	12	284419	77	62	0
+media	4036	pay-always	time		480	231	15	389475	85	67	0
+armenia	4036	v0.1.6	lost	unpaid	68	9	0	0	3	3	0
+armenia	4036	pay-decision	lost	unpaid	68	9	0	0	3	3	0
+armenia	4036	pay-always	lost	unpaid	68	9	0	0	3	3	0
+bithynia	4036	v0.1.6	time		480	145	8	203486	99	86	0
+bithynia	4036	pay-decision	lost	conquered	275	0	8	241716	24	16	0
+bithynia	4036	pay-always	time		480	267	10	237663	115	105	0
+thracia	4036	v0.1.6	lost	unpaid	222	32	1	46800	12	9	0
+thracia	4036	pay-decision	lost	unpopular	364	34	7	172152	43	32	0
+thracia	4036	pay-always	lost	unpaid	260	29	3	93397	9	5	0
+numidia	4036	v0.1.6	lost	unpaid	34	13	0	0	0	0	0
+numidia	4036	pay-decision	lost	unpaid	34	13	0	0	0	0	0
+numidia	4036	pay-always	lost	unpaid	34	13	0	0	0	0	0
+ptolemaic	4037	v0.1.6	WON		335	334	3	77663	72	68	335
+ptolemaic	4037	pay-decision	WON		331	334	3	61309	76	71	331
+ptolemaic	4037	pay-always	WON		335	334	3	77663	72	68	335
+seleucid	4037	v0.1.6	time		480	327	8	250440	86	78	0
+seleucid	4037	pay-decision	WON		442	334	6	149302	102	94	442
+seleucid	4037	pay-always	time		480	327	8	250440	86	78	0
+carthage	4037	v0.1.6	time		480	327	8	190699	93	81	0
+carthage	4037	pay-decision	time		480	327	8	190699	93	81	0
+carthage	4037	pay-always	time		480	327	8	190699	93	81	0
+rome	4037	v0.1.6	lost	unpopular	414	133	4	121687	60	52	0
+rome	4037	pay-decision	time		480	278	5	99261	115	108	0
+rome	4037	pay-always	time		480	135	8	144648	86	69	0
+greece	4037	v0.1.6	time		480	206	6	186829	112	102	0
+greece	4037	pay-decision	time		480	258	8	175157	100	89	0
+greece	4037	pay-always	time		480	149	10	310596	84	71	0
+macedonia	4037	v0.1.6	lost	unpopular	158	30	3	56423	17	12	0
+macedonia	4037	pay-decision	time		480	272	6	127898	100	90	0
+macedonia	4037	pay-always	lost	unpopular	199	17	4	100110	31	27	0
+media	4037	v0.1.6	time		480	231	3	94060	76	73	0
+media	4037	pay-decision	time		480	272	9	212774	73	62	0
+media	4037	pay-always	time		480	53	10	209794	57	41	0
+armenia	4037	v0.1.6	lost	conquered	52	0	1	25689	2	1	0
+armenia	4037	pay-decision	lost	conquered	52	0	1	25689	2	1	0
+armenia	4037	pay-always	lost	conquered	52	0	1	25689	2	1	0
+bithynia	4037	v0.1.6	time		480	138	12	299023	107	93	0
+bithynia	4037	pay-decision	lost	unpaid	127	10	2	58496	20	16	0
+bithynia	4037	pay-always	lost	unpaid	323	8	7	89096	64	56	0
+thracia	4037	v0.1.6	lost	unpopular	349	60	10	268926	57	42	0
+thracia	4037	pay-decision	time		480	134	8	146695	74	63	0
+thracia	4037	pay-always	time		480	236	5	148407	124	117	0
+numidia	4037	v0.1.6	lost	conquered	250	0	3	72818	13	9	0
+numidia	4037	pay-decision	time		480	39	6	208435	44	34	0
+numidia	4037	pay-always	lost	unpaid	104	11	0	0	2	2	0
+ptolemaic	4038	v0.1.6	WON		385	334	4	139604	70	64	385
+ptolemaic	4038	pay-decision	time		480	318	6	218416	81	71	0
+ptolemaic	4038	pay-always	WON		385	334	4	139604	70	64	385
+seleucid	4038	v0.1.6	WON		380	334	1	58180	91	86	380
+seleucid	4038	pay-decision	time		480	306	9	206996	115	100	0
+seleucid	4038	pay-always	WON		380	334	1	58180	91	86	380
+carthage	4038	v0.1.6	time		480	292	11	323148	113	102	0
+carthage	4038	pay-decision	time		480	292	11	323148	113	102	0
+carthage	4038	pay-always	time		480	292	11	323148	113	102	0
+rome	4038	v0.1.6	time		480	241	6	101015	111	100	0
+rome	4038	pay-decision	lost	unpopular	382	140	10	274050	57	46	0
+rome	4038	pay-always	time		480	244	12	317528	89	73	0
+greece	4038	v0.1.6	time		480	198	17	348387	120	100	0
+greece	4038	pay-decision	time		480	265	5	118448	118	110	0
+greece	4038	pay-always	time		480	283	7	242314	109	99	0
+macedonia	4038	v0.1.6	lost	unpaid	108	20	2	38988	18	16	0
+macedonia	4038	pay-decision	time		480	241	9	331387	99	86	0
+macedonia	4038	pay-always	time		480	234	10	103671	106	94	0
+media	4038	v0.1.6	time		480	307	5	147707	94	88	0
+media	4038	pay-decision	time		480	291	8	298809	94	83	0
+media	4038	pay-always	time		480	292	10	274748	116	96	0
+armenia	4038	v0.1.6	lost	unpaid	16	7	0	0	0	0	0
+armenia	4038	pay-decision	lost	unpaid	16	7	0	0	0	0	0
+armenia	4038	pay-always	lost	unpaid	16	7	0	0	0	0	0
+bithynia	4038	v0.1.6	time		480	154	8	263367	83	73	0
+bithynia	4038	pay-decision	time		480	206	9	255117	105	95	0
+bithynia	4038	pay-always	time		480	181	9	314414	77	66	0
+thracia	4038	v0.1.6	time		480	300	6	142422	108	101	0
+thracia	4038	pay-decision	time		480	240	15	461788	105	86	0
+thracia	4038	pay-always	time		480	205	5	150669	64	55	0
+numidia	4038	v0.1.6	lost	unpaid	170	16	0	0	6	6	0
+numidia	4038	pay-decision	time		480	51	8	152127	78	68	0
+numidia	4038	pay-always	lost	unpopular	475	26	6	110808	73	64	0
+ptolemaic	4039	v0.1.6	WON		364	334	6	211580	81	74	364
+ptolemaic	4039	pay-decision	WON		345	334	6	130801	69	62	345
+ptolemaic	4039	pay-always	WON		364	334	6	211580	81	74	364
+seleucid	4039	v0.1.6	WON		396	334	5	59046	90	82	396
+seleucid	4039	pay-decision	time		480	318	6	133153	94	83	0
+seleucid	4039	pay-always	WON		396	334	5	59046	90	82	396
+carthage	4039	v0.1.6	time		480	250	13	424229	93	80	0
+carthage	4039	pay-decision	time		480	210	11	330068	97	86	0
+carthage	4039	pay-always	time		480	250	13	424229	93	80	0
+rome	4039	v0.1.6	time		480	263	10	272627	142	129	0
+rome	4039	pay-decision	time		480	225	8	188123	110	102	0
+rome	4039	pay-always	time		480	262	10	290900	83	70	0
+greece	4039	v0.1.6	time		480	288	5	149148	95	89	0
+greece	4039	pay-decision	time		480	321	8	243438	130	117	0
+greece	4039	pay-always	time		480	275	10	380419	130	118	0
+macedonia	4039	v0.1.6	lost	conquered	240	0	6	131589	28	18	0
+macedonia	4039	pay-decision	lost	conquered	220	0	7	171128	18	10	0
+macedonia	4039	pay-always	lost	conquered	220	0	7	171128	18	10	0
+media	4039	v0.1.6	time		480	188	12	318723	73	61	0
+media	4039	pay-decision	time		480	272	9	212404	81	70	0
+media	4039	pay-always	time		480	188	7	116707	91	81	0
+armenia	4039	v0.1.6	lost	conquered	111	0	2	25967	3	0	0
+armenia	4039	pay-decision	lost	conquered	111	0	2	25967	3	0	0
+armenia	4039	pay-always	lost	conquered	111	0	2	25967	3	0	0
+bithynia	4039	v0.1.6	lost	unpaid	345	17	4	65173	66	61	0
+bithynia	4039	pay-decision	time		480	191	6	192130	87	80	0
+bithynia	4039	pay-always	time		480	155	3	54346	96	92	0
+thracia	4039	v0.1.6	time		480	232	8	99108	114	106	0
+thracia	4039	pay-decision	time		480	241	7	181506	130	119	0
+thracia	4039	pay-always	time		480	281	3	79217	101	96	0
+numidia	4039	v0.1.6	time		480	175	2	59750	88	86	0
+numidia	4039	pay-decision	lost	unpaid	254	12	5	114701	17	11	0
+numidia	4039	pay-always	lost	unpaid	254	12	5	114701	17	11	0
+ptolemaic	4040	v0.1.6	WON		366	334	5	189756	78	69	366
+ptolemaic	4040	pay-decision	WON		447	334	6	199533	91	78	447
+ptolemaic	4040	pay-always	WON		366	334	5	189756	78	69	366
+seleucid	4040	v0.1.6	time		480	325	8	123271	113	100	0
+seleucid	4040	pay-decision	time		480	328	8	247338	120	109	0
+seleucid	4040	pay-always	time		480	325	8	123271	113	100	0
+carthage	4040	v0.1.6	time		480	315	13	375998	101	84	0
+carthage	4040	pay-decision	time		480	315	13	375998	101	84	0
+carthage	4040	pay-always	time		480	315	13	375998	101	84	0
+rome	4040	v0.1.6	time		480	219	12	217928	116	100	0
+rome	4040	pay-decision	time		480	222	11	277842	89	75	0
+rome	4040	pay-always	time		480	315	8	243744	102	94	0
+greece	4040	v0.1.6	time		480	232	7	204469	103	94	0
+greece	4040	pay-decision	time		480	254	6	160513	102	93	0
+greece	4040	pay-always	time		480	252	7	195295	97	84	0
+macedonia	4040	v0.1.6	time		480	260	10	226949	111	100	0
+macedonia	4040	pay-decision	lost	unpaid	126	61	4	97040	20	15	0
+macedonia	4040	pay-always	time		480	273	5	71347	125	118	0
+media	4040	v0.1.6	time		480	284	4	104328	90	85	0
+media	4040	pay-decision	time		480	233	5	179909	76	67	0
+media	4040	pay-always	lost	unpaid	156	35	3	61195	20	17	0
+armenia	4040	v0.1.6	lost	unpaid	38	8	0	0	2	2	0
+armenia	4040	pay-decision	lost	unpaid	38	8	0	0	2	2	0
+armenia	4040	pay-always	lost	unpaid	38	8	0	0	2	2	0
+bithynia	4040	v0.1.6	lost	unpaid	55	7	1	4891	4	3	0
+bithynia	4040	pay-decision	lost	unpaid	55	7	1	4891	4	3	0
+bithynia	4040	pay-always	lost	unpaid	55	7	1	4891	4	3	0
+thracia	4040	v0.1.6	time		480	102	6	85895	67	60	0
+thracia	4040	pay-decision	lost	unpaid	165	21	2	67394	9	6	0
+thracia	4040	pay-always	time		480	250	5	134869	107	98	0
+numidia	4040	v0.1.6	lost	conquered	54	0	2	64886	3	0	0
+numidia	4040	pay-decision	lost	conquered	54	0	2	64886	3	0	0
+numidia	4040	pay-always	lost	conquered	54	0	2	64886	3	0	0
+ptolemaic	4041	v0.1.6	WON		391	334	3	46093	88	84	391
+ptolemaic	4041	pay-decision	WON		391	334	3	46093	88	84	391
+ptolemaic	4041	pay-always	WON		391	334	3	46093	88	84	391
+seleucid	4041	v0.1.6	WON		430	334	9	290330	86	76	430
+seleucid	4041	pay-decision	WON		442	334	6	162526	82	72	442
+seleucid	4041	pay-always	WON		430	334	9	290330	86	76	430
+carthage	4041	v0.1.6	time		480	319	9	301461	108	98	0
+carthage	4041	pay-decision	time		480	319	9	301461	108	98	0
+carthage	4041	pay-always	time		480	319	9	301461	108	98	0
+rome	4041	v0.1.6	time		480	269	3	102581	118	112	0
+rome	4041	pay-decision	time		480	258	5	117397	85	75	0
+rome	4041	pay-always	time		480	272	15	366726	112	91	0
+greece	4041	v0.1.6	time		480	222	8	218150	107	96	0
+greece	4041	pay-decision	time		480	307	9	264240	98	88	0
+greece	4041	pay-always	time		480	307	9	264240	98	88	0
+macedonia	4041	v0.1.6	time		480	239	4	102709	111	102	0
+macedonia	4041	pay-decision	time		480	145	8	227297	76	64	0
+macedonia	4041	pay-always	time		480	67	10	193515	63	50	0
+media	4041	v0.1.6	time		480	194	7	169216	80	73	0
+media	4041	pay-decision	time		480	258	15	582362	105	88	0
+media	4041	pay-always	time		480	242	10	270172	107	94	0
+armenia	4041	v0.1.6	time		480	262	5	150375	72	67	0
+armenia	4041	pay-decision	lost	unpaid	324	43	4	137813	38	33	0
+armenia	4041	pay-always	time		480	234	9	304174	73	63	0
+bithynia	4041	v0.1.6	lost	unpaid	14	8	0	0	1	1	0
+bithynia	4041	pay-decision	lost	unpaid	14	8	0	0	1	1	0
+bithynia	4041	pay-always	lost	unpaid	14	8	0	0	1	1	0
+thracia	4041	v0.1.6	lost	conquered	67	0	4	123793	6	1	0
+thracia	4041	pay-decision	lost	unpopular	405	6	12	246427	25	13	0
+thracia	4041	pay-always	time		480	29	10	223212	42	30	0
+numidia	4041	v0.1.6	lost	unpaid	71	12	0	0	6	6	0
+numidia	4041	pay-decision	lost	unpaid	71	12	0	0	6	6	0
+numidia	4041	pay-always	lost	unpaid	71	12	0	0	6	6	0
+ptolemaic	4042	v0.1.6	WON		469	334	6	252272	95	86	469
+ptolemaic	4042	pay-decision	WON		469	334	6	252272	95	86	469
+ptolemaic	4042	pay-always	WON		469	334	6	252272	95	86	469
+seleucid	4042	v0.1.6	WON		331	334	4	134374	71	64	331
+seleucid	4042	pay-decision	time		480	319	11	429355	89	75	0
+seleucid	4042	pay-always	WON		331	334	4	134374	71	64	331
+carthage	4042	v0.1.6	time		480	273	11	320081	94	83	0
+carthage	4042	pay-decision	time		480	273	11	320081	94	83	0
+carthage	4042	pay-always	time		480	273	11	320081	94	83	0
+rome	4042	v0.1.6	time		480	271	10	200574	78	66	0
+rome	4042	pay-decision	time		480	298	8	177317	102	92	0
+rome	4042	pay-always	time		480	276	12	269690	104	89	0
+greece	4042	v0.1.6	time		480	265	8	136895	106	97	0
+greece	4042	pay-decision	time		480	298	10	160529	124	107	0
+greece	4042	pay-always	time		480	298	10	160529	124	107	0
+macedonia	4042	v0.1.6	lost	unpaid	222	23	7	223868	14	6	0
+macedonia	4042	pay-decision	time		480	137	8	117261	57	48	0
+macedonia	4042	pay-always	time		480	250	8	172885	91	81	0
+media	4042	v0.1.6	time		480	193	5	196470	73	67	0
+media	4042	pay-decision	time		480	142	9	208088	96	82	0
+media	4042	pay-always	lost	unpaid	36	20	0	0	2	2	0
+armenia	4042	v0.1.6	lost	unpaid	84	10	0	0	5	5	0
+armenia	4042	pay-decision	lost	unpaid	84	10	0	0	5	5	0
+armenia	4042	pay-always	lost	unpaid	84	10	0	0	5	5	0
+bithynia	4042	v0.1.6	lost	unpaid	244	10	9	99685	30	20	0
+bithynia	4042	pay-decision	lost	unpaid	258	28	1	11589	22	20	0
+bithynia	4042	pay-always	WON		409	334	5	56621	84	76	409
+thracia	4042	v0.1.6	time		480	252	6	114163	90	81	0
+thracia	4042	pay-decision	time		480	227	7	159364	89	77	0
+thracia	4042	pay-always	time		480	239	9	284038	82	71	0
+numidia	4042	v0.1.6	lost	unpaid	208	19	4	120935	6	2	0
+numidia	4042	pay-decision	lost	unpopular	207	19	4	108699	6	2	0
+numidia	4042	pay-always	lost	unpopular	224	26	3	94774	8	4	0
+ptolemaic	4043	v0.1.6	time		480	316	2	23948	94	91	0
+ptolemaic	4043	pay-decision	time		480	325	3	77738	71	63	0
+ptolemaic	4043	pay-always	time		480	316	2	23948	94	91	0
+seleucid	4043	v0.1.6	time		480	327	9	234423	117	106	0
+seleucid	4043	pay-decision	time		480	326	13	449192	97	80	0
+seleucid	4043	pay-always	time		480	327	9	234423	117	106	0
+carthage	4043	v0.1.6	WON		435	334	7	246819	99	90	435
+carthage	4043	pay-decision	WON		435	334	7	246819	99	90	435
+carthage	4043	pay-always	WON		435	334	7	246819	99	90	435
+rome	4043	v0.1.6	time		480	298	9	253458	120	108	0
+rome	4043	pay-decision	time		480	223	6	122973	104	90	0
+rome	4043	pay-always	time		480	276	10	151146	113	98	0
+greece	4043	v0.1.6	time		480	302	2	41287	121	115	0
+greece	4043	pay-decision	time		480	248	8	136944	123	106	0
+greece	4043	pay-always	time		480	274	10	234478	123	111	0
+macedonia	4043	v0.1.6	time		480	224	4	60214	109	105	0
+macedonia	4043	pay-decision	time		480	287	9	152370	111	97	0
+macedonia	4043	pay-always	time		480	253	9	277471	100	88	0
+media	4043	v0.1.6	lost	unpaid	36	16	0	0	1	0	0
+media	4043	pay-decision	lost	unpaid	36	16	0	0	1	0	0
+media	4043	pay-always	time		480	225	9	215159	90	78	0
+armenia	4043	v0.1.6	lost	unpaid	25	8	0	0	2	1	0
+armenia	4043	pay-decision	lost	unpaid	25	8	0	0	2	1	0
+armenia	4043	pay-always	lost	unpaid	25	8	0	0	2	1	0
+bithynia	4043	v0.1.6	lost	conquered	32	0	1	20714	3	1	0
+bithynia	4043	pay-decision	lost	conquered	32	0	1	20714	3	1	0
+bithynia	4043	pay-always	lost	conquered	32	0	1	20714	3	1	0
+thracia	4043	v0.1.6	lost	unpopular	435	7	9	177185	41	29	0
+thracia	4043	pay-decision	time		480	158	3	49012	70	66	0
+thracia	4043	pay-always	time		480	132	6	222817	60	51	0
+numidia	4043	v0.1.6	lost	unpaid	88	9	1	21894	4	2	0
+numidia	4043	pay-decision	lost	conquered	110	0	1	19446	4	1	0
+numidia	4043	pay-always	lost	unpaid	198	6	2	68554	10	7	0
+ptolemaic	4044	v0.1.6	WON		399	334	4	78698	99	94	399
+ptolemaic	4044	pay-decision	WON		439	334	9	241748	78	65	439
+ptolemaic	4044	pay-always	WON		399	334	4	78698	99	94	399
+seleucid	4044	v0.1.6	time		480	323	7	209938	102	91	0
+seleucid	4044	pay-decision	time		480	323	7	209938	102	91	0
+seleucid	4044	pay-always	time		480	323	7	209938	102	91	0
+carthage	4044	v0.1.6	time		480	276	8	266989	102	91	0
+carthage	4044	pay-decision	time		480	276	8	266989	102	91	0
+carthage	4044	pay-always	time		480	276	8	266989	102	91	0
+rome	4044	v0.1.6	time		480	246	5	97201	135	127	0
+rome	4044	pay-decision	time		480	303	12	325617	122	107	0
+rome	4044	pay-always	time		480	225	12	304507	134	119	0
+greece	4044	v0.1.6	time		480	196	6	126182	100	92	0
+greece	4044	pay-decision	time		480	249	8	241196	119	109	0
+greece	4044	pay-always	time		480	255	14	327612	118	101	0
+macedonia	4044	v0.1.6	time		480	292	4	58369	115	106	0
+macedonia	4044	pay-decision	time		480	208	4	64448	103	95	0
+macedonia	4044	pay-always	lost	unpaid	70	12	0	0	4	4	0
+media	4044	v0.1.6	time		480	200	8	145871	84	75	0
+media	4044	pay-decision	time		480	149	8	203278	67	58	0
+media	4044	pay-always	time		480	270	10	331636	101	90	0
+armenia	4044	v0.1.6	time		480	268	3	49668	90	84	0
+armenia	4044	pay-decision	time		480	315	5	124399	78	70	0
+armenia	4044	pay-always	time		480	289	5	95321	102	92	0
+bithynia	4044	v0.1.6	lost	conquered	63	0	1	17500	5	3	0
+bithynia	4044	pay-decision	lost	conquered	63	0	1	17500	5	3	0
+bithynia	4044	pay-always	lost	conquered	63	0	1	17500	5	3	0
+thracia	4044	v0.1.6	time		480	235	12	262951	98	80	0
+thracia	4044	pay-decision	lost	unpaid	393	8	13	246331	47	30	0
+thracia	4044	pay-always	lost	unpaid	418	10	13	242279	48	30	0
+numidia	4044	v0.1.6	lost	unpaid	37	6	0	0	3	3	0
+numidia	4044	pay-decision	lost	unpaid	37	6	0	0	3	3	0
+numidia	4044	pay-always	lost	unpaid	37	6	0	0	3	3	0
+ptolemaic	4045	v0.1.6	WON		341	334	5	178884	70	64	341
+ptolemaic	4045	pay-decision	WON		423	334	6	205289	92	81	423
+ptolemaic	4045	pay-always	WON		341	334	5	178884	70	64	341
+seleucid	4045	v0.1.6	time		480	315	6	215551	97	86	0
+seleucid	4045	pay-decision	time		480	315	6	215551	97	86	0
+seleucid	4045	pay-always	time		480	315	6	215551	97	86	0
+carthage	4045	v0.1.6	WON		442	334	7	159975	105	97	442
+carthage	4045	pay-decision	WON		442	334	7	159975	105	97	442
+carthage	4045	pay-always	WON		442	334	7	159975	105	97	442
+rome	4045	v0.1.6	time		480	295	7	206109	116	110	0
+rome	4045	pay-decision	time		480	285	8	212917	100	91	0
+rome	4045	pay-always	time		480	241	6	197237	89	80	0
+greece	4045	v0.1.6	time		480	241	13	298025	103	87	0
+greece	4045	pay-decision	time		480	285	14	368941	124	108	0
+greece	4045	pay-always	time		480	285	14	368941	124	108	0
+macedonia	4045	v0.1.6	time		480	293	5	83116	105	97	0
+macedonia	4045	pay-decision	time		480	230	11	288812	104	91	0
+macedonia	4045	pay-always	time		480	252	12	423633	93	78	0
+media	4045	v0.1.6	time		480	173	10	352330	64	51	0
+media	4045	pay-decision	time		480	258	10	256777	87	74	0
+media	4045	pay-always	time		480	266	9	338999	124	107	0
+armenia	4045	v0.1.6	lost	unpaid	46	17	0	0	1	1	0
+armenia	4045	pay-decision	lost	unpaid	46	17	0	0	1	1	0
+armenia	4045	pay-always	lost	unpaid	46	17	0	0	1	1	0
+bithynia	4045	v0.1.6	time		480	254	6	208250	85	77	0
+bithynia	4045	pay-decision	time		480	175	6	128054	84	76	0
+bithynia	4045	pay-always	time		480	187	6	172386	73	65	0
+thracia	4045	v0.1.6	lost	unpopular	313	30	9	169243	22	12	0
+thracia	4045	pay-decision	time		480	128	13	322072	64	44	0
+thracia	4045	pay-always	time		480	145	11	318346	57	37	0
+numidia	4045	v0.1.6	lost	unpaid	218	9	1	5270	4	3	0
+numidia	4045	pay-decision	time		480	26	6	153366	27	20	0
+numidia	4045	pay-always	time		480	29	2	26933	63	57	0
+ptolemaic	4046	v0.1.6	WON		400	334	5	209785	73	68	400
+ptolemaic	4046	pay-decision	WON		391	334	5	227601	85	76	391
+ptolemaic	4046	pay-always	WON		400	334	5	209785	73	68	400
+seleucid	4046	v0.1.6	WON		337	334	5	232009	83	77	337
+seleucid	4046	pay-decision	WON		433	334	3	83367	94	90	433
+seleucid	4046	pay-always	WON		337	334	5	232009	83	77	337
+carthage	4046	v0.1.6	time		480	268	12	221357	134	120	0
+carthage	4046	pay-decision	time		480	268	12	221357	134	120	0
+carthage	4046	pay-always	time		480	268	12	221357	134	120	0
+rome	4046	v0.1.6	lost	unpopular	452	186	10	149191	108	93	0
+rome	4046	pay-decision	time		480	140	7	135943	52	43	0
+rome	4046	pay-always	time		480	182	10	146084	102	90	0
+greece	4046	v0.1.6	time		480	303	7	243960	90	82	0
+greece	4046	pay-decision	time		480	294	10	248857	99	88	0
+greece	4046	pay-always	time		480	273	6	133564	109	103	0
+macedonia	4046	v0.1.6	lost	conquered	99	0	2	80089	4	2	0
+macedonia	4046	pay-decision	lost	unpaid	39	21	0	0	1	1	0
+macedonia	4046	pay-always	lost	unpaid	30	19	0	0	2	2	0
+media	4046	v0.1.6	lost	unpaid	165	19	3	127880	14	11	0
+media	4046	pay-decision	time		480	189	9	252692	72	63	0
+media	4046	pay-always	time		480	200	8	232494	89	80	0
+armenia	4046	v0.1.6	time		480	190	8	198126	85	75	0
+armenia	4046	pay-decision	time		480	246	12	378782	94	80	0
+armenia	4046	pay-always	time		480	309	5	102773	82	75	0
+bithynia	4046	v0.1.6	time		480	46	6	73543	79	69	0
+bithynia	4046	pay-decision	time		480	34	5	178131	69	58	0
+bithynia	4046	pay-always	time		480	30	6	197831	71	58	0
+thracia	4046	v0.1.6	time		480	147	10	308164	73	60	0
+thracia	4046	pay-decision	lost	unpaid	60	22	0	0	2	2	0
+thracia	4046	pay-always	lost	unpaid	55	21	0	0	2	2	0
+numidia	4046	v0.1.6	lost	unpaid	43	11	0	0	0	0	0
+numidia	4046	pay-decision	lost	unpaid	43	11	0	0	0	0	0
+numidia	4046	pay-always	lost	unpaid	43	11	0	0	0	0	0
+ptolemaic	4047	v0.1.6	time		480	317	9	346093	116	104	0
+ptolemaic	4047	pay-decision	WON		357	334	3	122261	78	74	357
+ptolemaic	4047	pay-always	time		480	317	9	346093	116	104	0
+seleucid	4047	v0.1.6	WON		431	334	10	313025	98	87	431
+seleucid	4047	pay-decision	time		480	315	10	336921	134	116	0
+seleucid	4047	pay-always	WON		431	334	10	313025	98	87	431
+carthage	4047	v0.1.6	time		480	306	19	493776	107	87	0
+carthage	4047	pay-decision	WON		472	334	13	391672	100	87	472
+carthage	4047	pay-always	time		480	306	19	493776	107	87	0
+rome	4047	v0.1.6	time		480	255	4	94017	101	91	0
+rome	4047	pay-decision	lost	unpopular	360	132	7	133093	50	41	0
+rome	4047	pay-always	time		480	309	8	137189	92	79	0
+greece	4047	v0.1.6	time		480	259	5	159910	104	91	0
+greece	4047	pay-decision	time		480	272	2	29290	114	107	0
+greece	4047	pay-always	time		480	279	9	214562	108	97	0
+macedonia	4047	v0.1.6	lost	unpopular	306	104	5	57032	43	37	0
+macedonia	4047	pay-decision	time		480	244	8	242476	85	75	0
+macedonia	4047	pay-always	lost	conquered	120	0	4	93446	21	16	0
+media	4047	v0.1.6	time		480	173	5	100337	85	77	0
+media	4047	pay-decision	time		480	302	10	298890	76	62	0
+media	4047	pay-always	time		480	182	9	187775	89	79	0
+armenia	4047	v0.1.6	time		480	145	6	110345	93	85	0
+armenia	4047	pay-decision	time		480	186	7	148494	105	95	0
+armenia	4047	pay-always	time		480	198	2	73799	94	92	0
+bithynia	4047	v0.1.6	lost	unpaid	288	23	0	0	37	35	0
+bithynia	4047	pay-decision	time		480	36	5	125211	66	59	0
+bithynia	4047	pay-always	time		480	111	6	82366	76	68	0
+thracia	4047	v0.1.6	time		480	213	3	100246	92	86	0
+thracia	4047	pay-decision	lost	unpopular	178	21	5	151720	16	11	0
+thracia	4047	pay-always	time		480	153	7	234162	62	51	0
+numidia	4047	v0.1.6	time		480	23	6	162712	61	50	0
+numidia	4047	pay-decision	time		480	30	8	226810	46	38	0
+numidia	4047	pay-always	time		480	30	8	226810	46	38	0
+ptolemaic	4048	v0.1.6	WON		351	334	10	408579	72	58	351
+ptolemaic	4048	pay-decision	WON		363	334	6	155865	83	75	363
+ptolemaic	4048	pay-always	WON		351	334	10	408579	72	58	351
+seleucid	4048	v0.1.6	time		480	312	13	316310	100	83	0
+seleucid	4048	pay-decision	time		480	282	9	288857	99	87	0
+seleucid	4048	pay-always	time		480	312	13	316310	100	83	0
+carthage	4048	v0.1.6	time		480	294	11	238392	110	95	0
+carthage	4048	pay-decision	time		480	294	11	238392	110	95	0
+carthage	4048	pay-always	time		480	294	11	238392	110	95	0
+rome	4048	v0.1.6	time		480	261	2	50783	97	92	0
+rome	4048	pay-decision	time		480	303	4	107874	111	101	0
+rome	4048	pay-always	time		480	251	6	154722	97	91	0
+greece	4048	v0.1.6	time		480	293	7	236854	86	80	0
+greece	4048	pay-decision	time		480	306	7	190412	96	88	0
+greece	4048	pay-always	time		480	263	6	202907	113	106	0
+macedonia	4048	v0.1.6	time		480	249	6	69501	119	109	0
+macedonia	4048	pay-decision	time		480	298	7	242217	82	69	0
+macedonia	4048	pay-always	time		480	258	7	148678	104	95	0
+media	4048	v0.1.6	time		480	238	4	113968	104	97	0
+media	4048	pay-decision	time		480	196	8	274682	85	76	0
+media	4048	pay-always	time		480	218	9	266737	98	87	0
+armenia	4048	v0.1.6	lost	unpaid	83	7	2	36741	2	0	0
+armenia	4048	pay-decision	lost	unpaid	83	7	2	36741	2	0	0
+armenia	4048	pay-always	lost	unpaid	83	7	2	36741	2	0	0
+bithynia	4048	v0.1.6	lost	unpaid	70	9	0	0	4	4	0
+bithynia	4048	pay-decision	lost	unpaid	70	9	0	0	4	4	0
+bithynia	4048	pay-always	lost	unpaid	70	9	0	0	4	4	0
+thracia	4048	v0.1.6	lost	unpopular	180	21	4	108766	14	6	0
+thracia	4048	pay-decision	lost	unpopular	180	21	4	108766	14	6	0
+thracia	4048	pay-always	time		480	221	3	113353	87	80	0
+numidia	4048	v0.1.6	lost	unpopular	140	7	3	103437	5	1	0
+numidia	4048	pay-decision	lost	unpopular	140	7	3	103437	5	1	0
+numidia	4048	pay-always	lost	conquered	139	0	3	73340	5	1	0
+ptolemaic	4049	v0.1.6	WON		351	334	4	111632	66	61	351
+ptolemaic	4049	pay-decision	WON		450	334	7	329325	108	98	450
+ptolemaic	4049	pay-always	WON		351	334	4	111632	66	61	351
+seleucid	4049	v0.1.6	WON		426	334	4	84904	81	75	426
+seleucid	4049	pay-decision	WON		448	334	7	314331	89	79	448
+seleucid	4049	pay-always	WON		426	334	4	84904	81	75	426
+carthage	4049	v0.1.6	time		480	190	16	461572	97	80	0
+carthage	4049	pay-decision	time		480	271	14	331442	106	90	0
+carthage	4049	pay-always	time		480	190	16	461572	97	80	0
+rome	4049	v0.1.6	time		480	243	9	204967	110	97	0
+rome	4049	pay-decision	time		480	231	12	354744	110	93	0
+rome	4049	pay-always	lost	unpopular	195	43	5	91379	32	26	0
+greece	4049	v0.1.6	time		480	241	8	224257	95	84	0
+greece	4049	pay-decision	time		480	261	6	98296	89	83	0
+greece	4049	pay-always	time		480	277	8	264651	96	80	0
+macedonia	4049	v0.1.6	time		480	262	3	48401	119	111	0
+macedonia	4049	pay-decision	time		480	267	9	242338	104	93	0
+macedonia	4049	pay-always	time		480	261	15	309298	84	65	0
+media	4049	v0.1.6	lost	unpopular	119	16	3	23885	14	9	0
+media	4049	pay-decision	lost	unpopular	119	16	3	23885	14	9	0
+media	4049	pay-always	time		480	155	10	266975	79	65	0
+armenia	4049	v0.1.6	time		480	173	4	103730	85	77	0
+armenia	4049	pay-decision	time		480	146	7	208439	68	59	0
+armenia	4049	pay-always	time		480	177	2	90131	66	60	0
+bithynia	4049	v0.1.6	lost	conquered	71	0	1	17821	5	4	0
+bithynia	4049	pay-decision	lost	conquered	71	0	1	17821	5	4	0
+bithynia	4049	pay-always	lost	conquered	71	0	1	17821	5	4	0
+thracia	4049	v0.1.6	lost	unpaid	239	29	5	133086	24	16	0
+thracia	4049	pay-decision	time		480	225	6	238680	77	71	0
+thracia	4049	pay-always	time		480	238	3	56813	101	97	0
+numidia	4049	v0.1.6	lost	conquered	57	0	1	21000	1	0	0
+numidia	4049	pay-decision	lost	conquered	57	0	1	21000	1	0	0
+numidia	4049	pay-always	lost	conquered	59	0	2	71611	2	0	0
+ptolemaic	4050	v0.1.6	WON		373	334	2	53304	63	60	373
+ptolemaic	4050	pay-decision	time		480	308	2	54719	100	94	0
+ptolemaic	4050	pay-always	WON		373	334	2	53304	63	60	373
+seleucid	4050	v0.1.6	time		480	317	9	263739	75	65	0
+seleucid	4050	pay-decision	time		480	317	9	263739	75	65	0
+seleucid	4050	pay-always	time		480	317	9	263739	75	65	0
+carthage	4050	v0.1.6	time		480	304	10	284428	124	114	0
+carthage	4050	pay-decision	time		480	304	10	284428	124	114	0
+carthage	4050	pay-always	time		480	304	10	284428	124	114	0
+rome	4050	v0.1.6	time		480	216	11	153717	97	82	0
+rome	4050	pay-decision	time		480	137	9	250131	94	79	0
+rome	4050	pay-always	time		480	227	6	99279	96	87	0
+greece	4050	v0.1.6	time		480	244	5	49675	101	92	0
+greece	4050	pay-decision	time		480	150	10	213311	69	56	0
+greece	4050	pay-always	time		480	280	5	80494	98	90	0
+macedonia	4050	v0.1.6	time		480	321	7	112675	132	122	0
+macedonia	4050	pay-decision	time		480	282	9	228222	144	133	0
+macedonia	4050	pay-always	time		480	324	5	135259	89	81	0
+media	4050	v0.1.6	time		480	167	6	167752	72	65	0
+media	4050	pay-decision	time		480	211	10	377451	72	60	0
+media	4050	pay-always	time		480	256	10	325376	91	79	0
+armenia	4050	v0.1.6	lost	unpaid	59	9	1	23324	4	2	0
+armenia	4050	pay-decision	time		480	39	9	212881	61	49	0
+armenia	4050	pay-always	time		480	107	10	251741	69	56	0
+bithynia	4050	v0.1.6	lost	unpaid	153	7	2	63307	12	9	0
+bithynia	4050	pay-decision	lost	unpaid	153	7	2	63307	12	9	0
+bithynia	4050	pay-always	lost	unpaid	132	11	2	72812	13	11	0
+thracia	4050	v0.1.6	lost	conquered	122	0	2	62500	3	0	0
+thracia	4050	pay-decision	lost	conquered	122	0	2	62500	3	0	0
+thracia	4050	pay-always	time		480	58	8	175502	41	30	0
+numidia	4050	v0.1.6	time		480	37	6	242452	45	36	0
+numidia	4050	pay-decision	lost	unpopular	357	7	7	178348	23	13	0
+numidia	4050	pay-always	lost	unpopular	231	9	5	151730	13	6	0
+ptolemaic	4051	v0.1.6	time		480	328	5	92389	76	68	0
+ptolemaic	4051	pay-decision	time		480	328	5	92389	76	68	0
+ptolemaic	4051	pay-always	time		480	328	5	92389	76	68	0
+seleucid	4051	v0.1.6	time		480	283	9	280091	117	101	0
+seleucid	4051	pay-decision	WON		366	334	3	89418	75	72	366
+seleucid	4051	pay-always	time		480	283	9	280091	117	101	0
+carthage	4051	v0.1.6	time		480	317	8	254599	105	94	0
+carthage	4051	pay-decision	time		480	317	8	254599	105	94	0
+carthage	4051	pay-always	time		480	317	8	254599	105	94	0
+rome	4051	v0.1.6	lost	unpopular	376	189	7	172903	71	61	0
+rome	4051	pay-decision	time		480	287	7	149677	104	94	0
+rome	4051	pay-always	time		480	139	9	181170	93	78	0
+greece	4051	v0.1.6	time		480	216	14	345009	115	99	0
+greece	4051	pay-decision	time		480	327	11	372677	121	105	0
+greece	4051	pay-always	lost	unpopular	295	145	7	187120	48	36	0
+macedonia	4051	v0.1.6	time		480	179	5	143987	111	101	0
+macedonia	4051	pay-decision	lost	unpaid	42	20	1	78808	1	0	0
+macedonia	4051	pay-always	time		480	231	6	191339	83	77	0
+media	4051	v0.1.6	time		480	218	4	123911	65	60	0
+media	4051	pay-decision	time		480	156	7	178354	86	77	0
+media	4051	pay-always	time		480	175	6	159593	73	63	0
+armenia	4051	v0.1.6	lost	unpaid	193	10	3	75218	8	4	0
+armenia	4051	pay-decision	lost	unpaid	193	10	3	75218	8	4	0
+armenia	4051	pay-always	lost	unpaid	193	10	3	75218	8	4	0
+bithynia	4051	v0.1.6	time		480	162	9	282775	85	72	0
+bithynia	4051	pay-decision	time		480	125	7	190864	86	78	0
+bithynia	4051	pay-always	time		480	163	8	225797	97	87	0
+thracia	4051	v0.1.6	time		480	153	9	227325	52	41	0
+thracia	4051	pay-decision	time		480	164	10	204642	83	72	0
+thracia	4051	pay-always	time		480	264	6	177669	91	84	0
+numidia	4051	v0.1.6	time		480	70	5	106222	81	73	0
+numidia	4051	pay-decision	time		480	177	6	132234	69	62	0
+numidia	4051	pay-always	time		480	127	6	165767	53	47	0
+ptolemaic	4052	v0.1.6	WON		311	334	3	129948	61	57	311
+ptolemaic	4052	pay-decision	WON		311	334	3	129948	61	57	311
+ptolemaic	4052	pay-always	WON		311	334	3	129948	61	57	311
+seleucid	4052	v0.1.6	time		480	308	5	116975	91	85	0
+seleucid	4052	pay-decision	WON		440	334	14	497024	111	96	440
+seleucid	4052	pay-always	time		480	308	5	116975	91	85	0
+carthage	4052	v0.1.6	time		480	285	11	493505	98	84	0
+carthage	4052	pay-decision	time		480	285	11	493505	98	84	0
+carthage	4052	pay-always	time		480	285	11	493505	98	84	0
+rome	4052	v0.1.6	time		480	319	7	77913	130	123	0
+rome	4052	pay-decision	time		480	320	9	155293	127	117	0
+rome	4052	pay-always	time		480	304	9	199776	114	105	0
+greece	4052	v0.1.6	time		480	279	3	68926	117	112	0
+greece	4052	pay-decision	time		480	294	8	192548	108	98	0
+greece	4052	pay-always	time		480	295	6	151736	118	110	0
+macedonia	4052	v0.1.6	time		480	202	16	395973	111	93	0
+macedonia	4052	pay-decision	time		480	231	3	85895	101	94	0
+macedonia	4052	pay-always	time		480	151	11	229410	54	37	0
+media	4052	v0.1.6	time		480	226	7	160900	82	73	0
+media	4052	pay-decision	time		480	176	10	331591	89	76	0
+media	4052	pay-always	time		480	317	8	167736	80	71	0
+armenia	4052	v0.1.6	time		480	215	5	102301	97	91	0
+armenia	4052	pay-decision	time		480	233	4	157674	85	79	0
+armenia	4052	pay-always	time		480	268	8	182971	89	79	0
+bithynia	4052	v0.1.6	time		480	186	5	73592	83	77	0
+bithynia	4052	pay-decision	time		480	123	6	97782	96	90	0
+bithynia	4052	pay-always	time		480	123	6	97782	96	90	0
+thracia	4052	v0.1.6	time		480	175	10	269321	66	54	0
+thracia	4052	pay-decision	lost	unpopular	275	20	9	153820	32	22	0
+thracia	4052	pay-always	time		480	134	11	285225	64	50	0
+numidia	4052	v0.1.6	lost	unpaid	48	7	0	0	5	5	0
+numidia	4052	pay-decision	lost	conquered	76	0	0	0	5	5	0
+numidia	4052	pay-always	time		480	32	8	160922	41	32	0
+ptolemaic	4053	v0.1.6	WON		427	334	6	166192	76	69	427
+ptolemaic	4053	pay-decision	WON		465	334	8	311768	97	87	465
+ptolemaic	4053	pay-always	WON		427	334	6	166192	76	69	427
+seleucid	4053	v0.1.6	time		480	294	8	257208	113	100	0
+seleucid	4053	pay-decision	WON		453	334	5	191333	116	106	453
+seleucid	4053	pay-always	time		480	294	8	257208	113	100	0
+carthage	4053	v0.1.6	time		480	317	15	425659	104	82	0
+carthage	4053	pay-decision	time		480	317	15	425659	104	82	0
+carthage	4053	pay-always	time		480	317	15	425659	104	82	0
+rome	4053	v0.1.6	time		480	241	2	21126	127	126	0
+rome	4053	pay-decision	time		480	295	5	105092	130	122	0
+rome	4053	pay-always	time		480	295	5	105092	130	122	0
+greece	4053	v0.1.6	time		480	293	4	97355	121	113	0
+greece	4053	pay-decision	time		480	326	4	202875	117	111	0
+greece	4053	pay-always	time		480	216	15	427776	69	51	0
+macedonia	4053	v0.1.6	lost	unpaid	72	14	1	61094	6	4	0
+macedonia	4053	pay-decision	lost	unpopular	151	65	6	123124	26	17	0
+macedonia	4053	pay-always	time		480	145	4	51431	44	37	0
+media	4053	v0.1.6	time		480	158	14	443153	83	64	0
+media	4053	pay-decision	lost	unpaid	54	18	0	0	8	7	0
+media	4053	pay-always	time		480	299	6	109856	70	64	0
+armenia	4053	v0.1.6	time		480	222	3	95096	87	83	0
+armenia	4053	pay-decision	time		480	242	9	289300	100	86	0
+armenia	4053	pay-always	time		480	204	8	272338	95	84	0
+bithynia	4053	v0.1.6	time		480	192	2	56662	95	90	0
+bithynia	4053	pay-decision	time		480	156	8	159095	98	86	0
+bithynia	4053	pay-always	time		480	178	4	61751	97	92	0
+thracia	4053	v0.1.6	time		480	239	6	67936	107	98	0
+thracia	4053	pay-decision	time		480	172	11	299103	79	65	0
+thracia	4053	pay-always	lost	unpaid	84	8	3	94988	5	2	0
+numidia	4053	v0.1.6	lost	unpaid	42	12	1	20110	1	0	0
+numidia	4053	pay-decision	lost	unpaid	42	12	1	20110	1	0	0
+numidia	4053	pay-always	lost	unpaid	42	12	1	20110	1	0	0
+ptolemaic	4054	v0.1.6	WON		434	334	11	354743	92	79	434
+ptolemaic	4054	pay-decision	WON		434	334	11	354743	92	79	434
+ptolemaic	4054	pay-always	WON		434	334	11	354743	92	79	434
+seleucid	4054	v0.1.6	time		480	318	8	204780	110	100	0
+seleucid	4054	pay-decision	WON		382	334	2	45755	78	72	382
+seleucid	4054	pay-always	time		480	318	8	204780	110	100	0
+carthage	4054	v0.1.6	WON		473	334	3	111399	102	95	473
+carthage	4054	pay-decision	WON		473	334	3	111399	102	95	473
+carthage	4054	pay-always	WON		473	334	3	111399	102	95	473
+rome	4054	v0.1.6	time		480	211	7	174343	92	85	0
+rome	4054	pay-decision	time		480	249	9	191558	116	105	0
+rome	4054	pay-always	time		480	224	10	228323	112	97	0
+greece	4054	v0.1.6	time		480	188	8	209930	117	104	0
+greece	4054	pay-decision	time		480	299	6	172568	87	79	0
+greece	4054	pay-always	time		480	235	11	342162	108	87	0
+macedonia	4054	v0.1.6	time		480	309	2	14276	96	92	0
+macedonia	4054	pay-decision	time		480	267	7	139503	114	104	0
+macedonia	4054	pay-always	time		480	244	3	108183	93	89	0
+media	4054	v0.1.6	time		480	244	7	239550	60	53	0
+media	4054	pay-decision	time		480	245	6	145645	87	81	0
+media	4054	pay-always	time		480	279	5	225464	64	59	0
+armenia	4054	v0.1.6	lost	unpaid	167	13	2	38852	12	9	0
+armenia	4054	pay-decision	lost	unpaid	167	13	2	38852	12	9	0
+armenia	4054	pay-always	time		480	44	10	152389	104	92	0
+bithynia	4054	v0.1.6	lost	unpaid	276	21	4	56830	22	17	0
+bithynia	4054	pay-decision	time		480	182	6	157350	85	78	0
+bithynia	4054	pay-always	lost	unpaid	231	20	4	94757	34	26	0
+thracia	4054	v0.1.6	lost	unpaid	61	16	0	0	2	2	0
+thracia	4054	pay-decision	lost	unpaid	61	16	0	0	2	2	0
+thracia	4054	pay-always	lost	unpaid	61	16	0	0	2	2	0
+numidia	4054	v0.1.6	time		480	116	7	113548	76	67	0
+numidia	4054	pay-decision	lost	unpaid	49	12	0	0	2	2	0
+numidia	4054	pay-always	lost	unpaid	49	12	0	0	2	2	0
+ptolemaic	4055	v0.1.6	WON		404	334	7	214316	91	80	404
+ptolemaic	4055	pay-decision	WON		430	334	5	146435	82	74	430
+ptolemaic	4055	pay-always	WON		404	334	7	214316	91	80	404
+seleucid	4055	v0.1.6	WON		473	334	10	317145	100	88	473
+seleucid	4055	pay-decision	time		480	326	9	279534	95	84	0
+seleucid	4055	pay-always	WON		473	334	10	317145	100	88	473
+carthage	4055	v0.1.6	time		480	311	9	253192	112	101	0
+carthage	4055	pay-decision	time		480	311	9	253192	112	101	0
+carthage	4055	pay-always	time		480	311	9	253192	112	101	0
+rome	4055	v0.1.6	time		480	290	9	293016	108	95	0
+rome	4055	pay-decision	time		480	315	9	181979	123	113	0
+rome	4055	pay-always	time		480	291	8	147316	108	98	0
+greece	4055	v0.1.6	time		480	259	9	161127	114	102	0
+greece	4055	pay-decision	time		480	295	12	221416	114	99	0
+greece	4055	pay-always	time		480	292	14	321749	107	91	0
+macedonia	4055	v0.1.6	time		480	264	8	164882	102	93	0
+macedonia	4055	pay-decision	time		480	249	9	189093	115	103	0
+macedonia	4055	pay-always	lost	unpaid	140	64	2	54113	17	14	0
+media	4055	v0.1.6	time		480	164	13	338064	86	69	0
+media	4055	pay-decision	lost	unpaid	300	36	5	82974	54	48	0
+media	4055	pay-always	time		480	242	7	181355	110	102	0
+armenia	4055	v0.1.6	time		480	225	9	192562	75	67	0
+armenia	4055	pay-decision	time		480	199	9	222200	61	49	0
+armenia	4055	pay-always	time		480	221	5	106182	61	56	0
+bithynia	4055	v0.1.6	lost	unpaid	78	13	2	97243	7	5	0
+bithynia	4055	pay-decision	time		480	162	2	42521	93	89	0
+bithynia	4055	pay-always	time		480	162	2	42521	93	89	0
+thracia	4055	v0.1.6	time		480	253	7	213894	111	100	0
+thracia	4055	pay-decision	lost	unpaid	238	22	10	282792	23	11	0
+thracia	4055	pay-always	time		480	172	8	251607	89	79	0
+numidia	4055	v0.1.6	lost	conquered	61	0	0	0	6	3	0
+numidia	4055	pay-decision	lost	conquered	61	0	0	0	6	3	0
+numidia	4055	pay-always	lost	conquered	61	0	0	0	6	3	0
+ptolemaic	4056	v0.1.6	time		480	311	6	212676	107	95	0
+ptolemaic	4056	pay-decision	WON		370	334	5	140988	80	71	370
+ptolemaic	4056	pay-always	time		480	311	6	212676	107	95	0
+seleucid	4056	v0.1.6	WON		385	334	6	142093	95	89	385
+seleucid	4056	pay-decision	WON		462	334	8	210929	106	95	462
+seleucid	4056	pay-always	WON		385	334	6	142093	95	89	385
+carthage	4056	v0.1.6	time		480	262	12	313727	94	82	0
+carthage	4056	pay-decision	time		480	262	12	313727	94	82	0
+carthage	4056	pay-always	time		480	262	12	313727	94	82	0
+rome	4056	v0.1.6	time		480	284	6	137763	102	93	0
+rome	4056	pay-decision	time		480	328	5	54301	109	104	0
+rome	4056	pay-always	time		480	297	10	220234	105	89	0
+greece	4056	v0.1.6	time		480	265	4	67729	115	110	0
+greece	4056	pay-decision	WON		457	334	10	213164	103	91	457
+greece	4056	pay-always	time		480	321	4	69147	107	101	0
+macedonia	4056	v0.1.6	time		480	273	6	112794	106	97	0
+macedonia	4056	pay-decision	time		480	236	8	191308	104	91	0
+macedonia	4056	pay-always	time		480	175	10	160460	129	115	0
+media	4056	v0.1.6	time		480	230	3	72367	89	82	0
+media	4056	pay-decision	time		480	259	5	123713	88	80	0
+media	4056	pay-always	lost	unpaid	43	16	0	0	3	2	0
+armenia	4056	v0.1.6	lost	unpaid	145	12	4	90345	9	5	0
+armenia	4056	pay-decision	time		480	90	5	160311	74	65	0
+armenia	4056	pay-always	lost	unpaid	156	19	4	90345	9	5	0
+bithynia	4056	v0.1.6	lost	conquered	420	0	4	46593	32	27	0
+bithynia	4056	pay-decision	lost	conquered	420	0	4	46593	32	27	0
+bithynia	4056	pay-always	time		480	213	5	93693	87	80	0
+thracia	4056	v0.1.6	lost	unpopular	361	136	7	145021	72	63	0
+thracia	4056	pay-decision	time		480	290	5	80225	90	83	0
+thracia	4056	pay-always	lost	unpopular	439	153	9	197180	59	49	0
+numidia	4056	v0.1.6	lost	conquered	85	0	2	27026	3	1	0
+numidia	4056	pay-decision	lost	conquered	85	0	2	27026	3	1	0
+numidia	4056	pay-always	lost	conquered	85	0	2	27026	3	1	0
+ptolemaic	4057	v0.1.6	time		480	286	5	209802	103	89	0
+ptolemaic	4057	pay-decision	WON		397	334	4	60827	81	75	397
+ptolemaic	4057	pay-always	time		480	286	5	209802	103	89	0
+seleucid	4057	v0.1.6	WON		443	334	6	217936	90	82	443
+seleucid	4057	pay-decision	WON		400	334	4	100732	100	94	400
+seleucid	4057	pay-always	WON		443	334	6	217936	90	82	443
+carthage	4057	v0.1.6	time		480	213	19	507401	108	87	0
+carthage	4057	pay-decision	time		480	213	19	507401	108	87	0
+carthage	4057	pay-always	time		480	213	19	507401	108	87	0
+rome	4057	v0.1.6	time		480	279	3	77010	89	83	0
+rome	4057	pay-decision	time		480	255	7	151851	112	104	0
+rome	4057	pay-always	time		480	311	7	254585	82	72	0
+greece	4057	v0.1.6	time		480	284	7	81337	109	101	0
+greece	4057	pay-decision	time		480	298	11	359448	107	93	0
+greece	4057	pay-always	time		480	301	14	415932	113	98	0
+macedonia	4057	v0.1.6	lost	unpaid	171	15	6	275233	16	9	0
+macedonia	4057	pay-decision	lost	unpaid	160	9	4	98211	19	15	0
+macedonia	4057	pay-always	time		480	294	8	190082	108	102	0
+media	4057	v0.1.6	time		480	193	7	174460	79	72	0
+media	4057	pay-decision	time		480	189	8	268948	85	73	0
+media	4057	pay-always	time		480	108	11	267959	73	62	0
+armenia	4057	v0.1.6	time		480	186	7	127941	77	68	0
+armenia	4057	pay-decision	time		480	159	8	206691	77	63	0
+armenia	4057	pay-always	time		480	25	7	148064	74	60	0
+bithynia	4057	v0.1.6	time		480	168	5	169262	83	74	0
+bithynia	4057	pay-decision	time		480	191	7	240623	82	72	0
+bithynia	4057	pay-always	time		480	132	5	123027	98	92	0
+thracia	4057	v0.1.6	time		480	282	7	97445	95	87	0
+thracia	4057	pay-decision	time		480	226	11	296532	103	88	0
+thracia	4057	pay-always	time		480	259	6	152560	109	96	0
+numidia	4057	v0.1.6	lost	unpaid	36	9	0	0	1	1	0
+numidia	4057	pay-decision	lost	unpaid	36	9	0	0	1	1	0
+numidia	4057	pay-always	lost	unpaid	36	9	0	0	1	1	0
+ptolemaic	4058	v0.1.6	WON		322	334	2	107873	63	58	322
+ptolemaic	4058	pay-decision	WON		322	334	2	107873	63	58	322
+ptolemaic	4058	pay-always	WON		322	334	2	107873	63	58	322
+seleucid	4058	v0.1.6	WON		338	334	1	25952	58	56	338
+seleucid	4058	pay-decision	time		480	328	5	177535	88	81	0
+seleucid	4058	pay-always	WON		338	334	1	25952	58	56	338
+carthage	4058	v0.1.6	time		480	219	15	508064	104	86	0
+carthage	4058	pay-decision	time		480	219	15	508064	104	86	0
+carthage	4058	pay-always	time		480	219	15	508064	104	86	0
+rome	4058	v0.1.6	time		480	223	9	198439	104	95	0
+rome	4058	pay-decision	WON		463	334	9	191484	109	100	463
+rome	4058	pay-always	WON		463	334	9	191484	109	100	463
+greece	4058	v0.1.6	time		480	243	7	205249	101	91	0
+greece	4058	pay-decision	time		480	255	9	264150	105	94	0
+greece	4058	pay-always	time		480	297	7	139490	116	104	0
+macedonia	4058	v0.1.6	time		480	215	7	162926	106	93	0
+macedonia	4058	pay-decision	time		480	218	7	111837	110	99	0
+macedonia	4058	pay-always	time		480	263	8	161787	113	104	0
+media	4058	v0.1.6	time		480	259	7	164475	89	80	0
+media	4058	pay-decision	time		480	192	15	643689	90	74	0
+media	4058	pay-always	time		480	175	8	248676	79	66	0
+armenia	4058	v0.1.6	lost	unpaid	192	34	2	34979	37	34	0
+armenia	4058	pay-decision	time		480	178	8	186565	88	76	0
+armenia	4058	pay-always	time		480	229	8	281766	84	74	0
+bithynia	4058	v0.1.6	lost	unpaid	77	9	2	51750	5	2	0
+bithynia	4058	pay-decision	time		480	112	6	124645	79	69	0
+bithynia	4058	pay-always	time		480	36	9	156817	70	60	0
+thracia	4058	v0.1.6	lost	unpopular	215	24	3	48939	13	8	0
+thracia	4058	pay-decision	lost	unpopular	180	29	1	37226	7	4	0
+thracia	4058	pay-always	time		480	63	6	226928	27	19	0
+numidia	4058	v0.1.6	lost	unpaid	38	14	1	23866	1	0	0
+numidia	4058	pay-decision	lost	unpaid	38	14	1	23866	1	0	0
+numidia	4058	pay-always	lost	unpaid	38	14	1	23866	1	0	0
+ptolemaic	4059	v0.1.6	WON		389	334	4	105603	80	72	389
+ptolemaic	4059	pay-decision	time		480	288	7	199791	88	74	0
+ptolemaic	4059	pay-always	WON		389	334	4	105603	80	72	389
+seleucid	4059	v0.1.6	WON		412	334	5	133154	88	82	412
+seleucid	4059	pay-decision	time		480	325	7	170274	110	100	0
+seleucid	4059	pay-always	WON		412	334	5	133154	88	82	412
+carthage	4059	v0.1.6	WON		444	334	12	323548	96	81	444
+carthage	4059	pay-decision	WON		444	334	12	323548	96	81	444
+carthage	4059	pay-always	WON		444	334	12	323548	96	81	444
+rome	4059	v0.1.6	time		480	274	5	141639	118	109	0
+rome	4059	pay-decision	time		480	265	5	89510	100	89	0
+rome	4059	pay-always	time		480	142	9	208925	74	62	0
+greece	4059	v0.1.6	time		480	262	12	308532	92	80	0
+greece	4059	pay-decision	time		480	311	8	228794	116	101	0
+greece	4059	pay-always	time		480	310	13	314605	131	113	0
+macedonia	4059	v0.1.6	time		480	172	8	132341	83	69	0
+macedonia	4059	pay-decision	time		480	247	5	89191	100	93	0
+macedonia	4059	pay-always	time		480	241	5	151572	97	89	0
+media	4059	v0.1.6	time		480	202	8	215689	79	70	0
+media	4059	pay-decision	time		480	249	9	179388	92	79	0
+media	4059	pay-always	time		480	306	5	149048	86	78	0
+armenia	4059	v0.1.6	lost	unpaid	274	14	5	183564	27	21	0
+armenia	4059	pay-decision	time		480	101	9	215823	77	67	0
+armenia	4059	pay-always	time		480	323	1	14000	86	83	0
+bithynia	4059	v0.1.6	time		480	241	3	67371	96	92	0
+bithynia	4059	pay-decision	time		480	95	5	64621	76	69	0
+bithynia	4059	pay-always	time		480	224	7	207266	59	50	0
+thracia	4059	v0.1.6	time		480	226	10	188942	127	116	0
+thracia	4059	pay-decision	lost	unpopular	247	12	5	119265	14	7	0
+thracia	4059	pay-always	lost	unpopular	247	12	5	119265	14	7	0
+numidia	4059	v0.1.6	lost	conquered	52	0	1	21718	1	0	0
+numidia	4059	pay-decision	lost	conquered	52	0	1	21718	1	0	0
+numidia	4059	pay-always	lost	conquered	52	0	1	21718	1	0	0
+ptolemaic	4060	v0.1.6	WON		471	334	13	318472	100	83	471
+ptolemaic	4060	pay-decision	WON		471	334	13	318472	100	83	471
+ptolemaic	4060	pay-always	WON		471	334	13	318472	100	83	471
+seleucid	4060	v0.1.6	time		480	317	3	117677	85	81	0
+seleucid	4060	pay-decision	WON		328	334	1	44245	86	83	328
+seleucid	4060	pay-always	time		480	317	3	117677	85	81	0
+carthage	4060	v0.1.6	time		480	262	14	483315	98	82	0
+carthage	4060	pay-decision	time		480	262	14	483315	98	82	0
+carthage	4060	pay-always	time		480	262	14	483315	98	82	0
+rome	4060	v0.1.6	time		480	240	7	135370	114	105	0
+rome	4060	pay-decision	lost	unpopular	426	130	16	376184	95	73	0
+rome	4060	pay-always	time		480	232	13	362278	109	90	0
+greece	4060	v0.1.6	time		480	164	7	158494	103	93	0
+greece	4060	pay-decision	time		480	237	17	460510	98	75	0
+greece	4060	pay-always	time		480	259	9	355190	98	85	0
+macedonia	4060	v0.1.6	time		480	215	4	64086	88	83	0
+macedonia	4060	pay-decision	time		480	223	8	205179	111	100	0
+macedonia	4060	pay-always	time		480	172	6	114743	111	101	0
+media	4060	v0.1.6	lost	unpaid	243	22	5	142734	19	15	0
+media	4060	pay-decision	lost	unpaid	270	29	3	91443	26	23	0
+media	4060	pay-always	lost	unpaid	35	16	0	0	3	2	0
+armenia	4060	v0.1.6	time		480	293	10	252976	91	77	0
+armenia	4060	pay-decision	time		480	181	11	256940	76	63	0
+armenia	4060	pay-always	time		480	181	11	256940	76	63	0
+bithynia	4060	v0.1.6	lost	unpaid	32	14	1	28820	3	2	0
+bithynia	4060	pay-decision	lost	unpaid	32	14	1	28820	3	2	0
+bithynia	4060	pay-always	lost	unpaid	32	14	1	28820	3	2	0
+thracia	4060	v0.1.6	lost	unpaid	63	8	0	0	2	2	0
+thracia	4060	pay-decision	lost	unpaid	63	8	0	0	2	2	0
+thracia	4060	pay-always	lost	conquered	90	0	1	12159	5	3	0
+numidia	4060	v0.1.6	lost	unpaid	56	7	0	0	3	3	0
+numidia	4060	pay-decision	lost	unpaid	56	8	0	0	3	3	0
+numidia	4060	pay-always	lost	unpaid	56	8	0	0	3	3	0
