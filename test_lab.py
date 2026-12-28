@@ -46,7 +46,7 @@ class LabTests(unittest.TestCase):
         log = self.root / "recruitment.log"
         log.write_text(
             "training,1,heavy_infantry,6000,600\n"
-            "training,1,archers,3500,68\n"
+            "training,1,archers,3500,68,17\n"
             "hiring,1,light_infantry\n"
             "roster,1,a,8,2,3,20000,6000,9000\n"
         )
@@ -54,6 +54,7 @@ class LabTests(unittest.TestCase):
         self.assertEqual(defences, [])
         self.assertEqual(metrics, {
             "trained-heavy_infantry": 1, "trained-archers": 1, "trainedTroops": 9500, "trainingSpend": 668,
+            "trainedSize-heavy_infantry-6000": 1, "trainedSize-archers-3500": 1, "trainingQuarterlyPay": 17,
             "hired-light_infantry": 1, "rosterObservations": 1, "rosterSlots": 8, "rosterHeavySlots": 2,
             "rosterArcherSlots": 3, "rosterTroops": 20000, "rosterHeavyTroops": 6000, "rosterArcherTroops": 9000,
         })
