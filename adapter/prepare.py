@@ -38,7 +38,33 @@ edit(
 )
 edit(
     d + "Strategist.cs",
-    """            if (Left() < cost + (ahead * Kinds[kind].Size / 200 * Kinds[kind].Pay) || !Order("recruit-standing", ("city_id", towns[_recruited / 20 % towns.Count].Id), ("unit_type_id", kind), ("troops", Kinds[kind].Size)))
+    "        var free = 40 - _seat.Reads.Nation(_seat.Token, Me)!.Training.Count;\n        for (var i = 0; i < free; i++)",
+    """        var free = 40 - _seat.Reads.Nation(_seat.Token, Me)!.Training.Count;
+        int population = _policy.budgetAwareRecruitment ? Homes.Sum(home => home.People) : 0;
+        for (var i = 0; i < free; i++)""",
+)
+edit(
+    d + "Strategist.cs",
+    """            var kind = StandingRecruitKind();
+            var cost = Kinds[kind].Size / 200 * Kinds[kind].Price;
+            if (settings.Quality && kind == "light_infantry")
+            {
+                kind = "heavy_infantry";
+                cost = Kinds[kind].Size / 200 * Kinds[kind].Price;
+            }
+
+            if (settings.Quality && kind == "heavy_infantry" && Left() < cost && Mine.Sum(army => army.Troops) >= 25_000)
+            {
+                break; // it saves
+            }
+
+            if (!_policy.heavyInfantrySchedule && kind == "heavy_infantry" && Left() < cost * (settings.Quality ? 1 : 2))
+            {
+                kind = "light_infantry";
+                cost = Kinds[kind].Size / 200 * Kinds[kind].Price;
+            }
+
+            if (Left() < cost + (ahead * Kinds[kind].Size / 200 * Kinds[kind].Pay) || !Order("recruit-standing", ("city_id", towns[_recruited / 20 % towns.Count].Id), ("unit_type_id", kind), ("troops", Kinds[kind].Size)))
             {
                 break;
             }
@@ -46,8 +72,31 @@ edit(
             _money -= cost;
             bills += Kinds[kind].Size / 200 * Kinds[kind].Pay;
             _recruited++;""",
-    """            var order = new StandingOrder(kind, Kinds[kind].Size);
-            if (!TryStandingOrder(towns[_recruited / 20 % towns.Count].Id, ref order, Left(), ahead)) break;
+    """            string city = towns[_recruited / 20 % towns.Count].Id;
+            StandingOrder order;
+            if (_policy.budgetAwareRecruitment)
+            {
+                if (!TryBudgetStandingOrder(city, Left(), ahead, bills, population, out order)) break;
+            }
+            else
+            {
+                var kind = StandingRecruitKind();
+                var cost = Kinds[kind].Size / 200 * Kinds[kind].Price;
+                if (settings.Quality && kind == "light_infantry")
+                {
+                    kind = "heavy_infantry";
+                    cost = Kinds[kind].Size / 200 * Kinds[kind].Price;
+                }
+
+                if (settings.Quality && kind == "heavy_infantry" && Left() < cost && Mine.Sum(army => army.Troops) >= 25_000)
+                    break;
+
+                if (!_policy.heavyInfantrySchedule && kind == "heavy_infantry" && Left() < cost * (settings.Quality ? 1 : 2))
+                    kind = "light_infantry";
+
+                order = new StandingOrder(kind, Kinds[kind].Size);
+                if (!TryStandingOrder(city, ref order, Left(), ahead)) break;
+            }
 
             _money -= order.Price;
             bills += order.QuarterlyPay;
@@ -77,7 +126,12 @@ edit(
             Console.Error.WriteLine($"outside,{_turn},{id},{json["amount"]}");
             if (_policy.localPayments) return false;
         }
-        var outcome = _seat.Order(verb, json);""",
+        var outcome = _seat.Order(verb, json);
+        if (_policy.budgetAwareRecruitment && verb == "recruit-standing" && outcome.Code == "recruitment.mobilization-at-cap")
+        {
+            _lastRecruitmentCapTurn = _turn;
+            StandingEvent("budget-cap-refused");
+        }""",
 )
 edit(
     d + "Recruiters.cs",
