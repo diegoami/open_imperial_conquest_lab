@@ -106,6 +106,19 @@ def report(root, cells, stamp):
                 a: pair(rows, control, a)
                 for a in sorted({r["arm"] for r in rows} - {control})
             }
+    selected = [r for r in rows if r["arm"] == candidate]
+    if selected[0].get("policy", {}).get("fourthArcher"):
+        baseline = [r for r in rows if r["arm"] == control]
+        def destroyed(group):
+            return sum(r["metrics"].get(k, 0) for r in group for k in ("caught", "lostAttacking"))
+        def rounds(group):
+            return sum(r["round"] for r in group)
+        if not any(r["metrics"].get("replaced") for r in selected):
+            verdict["review"].append("no executed replacement")
+        if destroyed(selected) * rounds(baseline) > destroyed(baseline) * rounds(selected):
+            verdict["review"].append("more armies destroyed per round")
+        verdict["campaignPassed"] = verdict["passed"]
+        verdict["passed"] = not verdict["review"]
     out = root / "tables"
     out.mkdir(exist_ok=True)
     (out / "results.jsonl").write_text(
