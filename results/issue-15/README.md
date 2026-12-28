@@ -26,10 +26,12 @@ All 1,760 campaigns match the frozen 440 starts and four policy combinations. Al
 | Mean final cities | 172.04 | 182.81 | 177.88 | 185.14 |
 | Mean cities at rounds 100 / 200 | 65.93 / 90.38 | 68.50 / 93.76 | 66.65 / 92.00 | 68.79 / 96.16 |
 | Mercenary deserters per campaign | 510,323 | 240,006 | 529,196 | 236,197 |
-| Mercenary deserters per 100 played rounds | 139,322 | 66,335 | 143,883 | 64,736 |
+| Mercenary deserters per 100 played rounds | 139,323 | 66,335 | 143,883 | 64,736 |
 | Armies destroyed defending / attacking | 3,232 / 726 | 3,337 / 715 | 2,912 / 667 | 3,097 / 751 |
 | Field armies destroyed per 100 played rounds | 2.456 | 2.545 | 2.212 | 2.397 |
 | Lost seats due to unpaid troops / unpopularity / conquest | 65 / 43 / 42 | 66 / 39 / 36 | 66 / 30 / 39 | 59 / 41 / 31 |
+| Towns lost by storm / defection | 19,685 / 1,705 | 20,246 / 1,477 | 19,773 / 1,473 | 19,808 / 1,505 |
+| Same-turn recoveries, merge / refit | — | — | 4,370 / 481 | 4,482 / 475 |
 
 The early-pay arms logged 69,013 and 68,048 accepted transfers, with 14.41 million and 14.26 million talents moved through the new pay pass, respectively. All observed early-pay attempts were accepted. These amounts describe transfers to army purses. They include money that would otherwise have been transferred at quarter end. All metrics are computed across played games. The higher field destruction rate with early pay accompanies substantially less loss to desertion.
 
