@@ -4,11 +4,27 @@ public sealed partial class Strategist
 {
     private sealed record Policy(bool localPayments, bool siegeProjection,
         bool protectRecruiters, bool protectFerries, bool immediateJoin,
-        bool counterattack, double siegeSurvival, double siegeRetention, double counterWin);
+        bool counterattack, double siegeSurvival, double siegeRetention, double counterWin,
+        bool heavyInfantrySchedule, bool observeRecruitment);
 
     private readonly Policy _policy = System.Text.Json.JsonSerializer.Deserialize<Policy>(
         Environment.GetEnvironmentVariable("LAB_POLICY") ?? throw new InvalidOperationException("Missing lab policy"))
         ?? throw new InvalidOperationException("Invalid lab policy");
+
+    private string StandingRecruitKind() => _policy.heavyInfantrySchedule
+        ? (_recruited % 3 == 2 ? "archers" : "heavy_infantry")
+        : NextKind();
+
+    private void ObserveRoster(Stack army)
+    {
+        if (!_policy.observeRecruitment || army.Units < 8) return;
+        var units = Roster(army).Units;
+        var heavySlots = units.Count(unit => unit.UnitTypeId == "heavy_infantry");
+        var archerSlots = units.Count(unit => unit.UnitTypeId == "archers");
+        var heavyTroops = units.Where(unit => unit.UnitTypeId == "heavy_infantry").Sum(unit => unit.Troops);
+        var archerTroops = units.Where(unit => unit.UnitTypeId == "archers").Sum(unit => unit.Troops);
+        Console.Error.WriteLine($"roster,{_turn},{army.Id},{units.Count},{heavySlots},{archerSlots},{army.Troops},{heavyTroops},{archerTroops}");
+    }
 
     // The Strategist issues direct transfers only. The fleet purse is a different source.
     private bool TownInReach(string id)
@@ -110,6 +126,7 @@ public sealed partial class Strategist
         ReadNations();
         foreach (var a in Mine)
         {
+            ObserveRoster(a);
             var threats = _armies.Values.Where(b => b.Nation != Me && _map.Distance(a.Tile,b.Tile)<=32)
                 .Select(b => $"{b.Id}:{b.Tile}:{_map.Distance(a.Tile,b.Tile)}:{_nations[b.Nation].RelationToYou}:{Forecast(a,b,false).Win:R}");
             Console.Error.WriteLine($"end,{_turn},{a.Id},{a.Tile},{Threatened(a.Tile,a)},{_did.GetValueOrDefault(a.Id,"reserved").Replace(',','/')},{string.Join('|',threats)}");
