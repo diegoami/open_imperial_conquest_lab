@@ -3,21 +3,21 @@
   "behaviour": "An army gets money only beside a town, and mercenaries whose pay is not in its purse at the end of the quarter desert. OpenIC2 0.1.6 pays ahead at every visit with Ptolemaic, Seleucid and Carthage, and with no other nation.",
   "prediction": "The eight other nations hold more cities and lose no more seats. The three nations play about as before.",
   "counterexample": "An army whose mercenaries are few, or a nation at the end of its credit, does not pay ahead.",
-  "note": "Development, seeds 1001 to 1030, 330 pairs against version 0.1.6: pay-decision 51 wins to 53, 92 lost seats to 93, +9.3 cities with a standard error of 3.5; pay-always 55 to 53, 92 to 93, +9.3 with 4.3. pay-decision was named the candidate before these games, and no number was changed after them. Primary comparison: pay-decision against v0.1.6. It passes with at most 10 wins fewer, at most 10 lost seats more and at most 3 cities fewer than the control, and if no single nation with wins in the control has both fewer wins and more lost seats beyond one standard error of its own paired differences. pay-always is there to show whether the decision itself helps. For Ptolemaic, Seleucid and Carthage it is the control. If pay-decision passes it goes in, whatever pay-always does, by the owner's wish that behaviour depends on circumstances, unless pay-always beats it by more than 10 wins, 10 lost seats or 6 cities.",
+  "note": "Development, seeds 1001 to 1030, 330 pairs against version 0.1.6: pay-decision 51 wins to 53, 92 lost seats to 93, +9.3 cities with a standard error of 3.5; pay-always 55 to 53, 92 to 93, +9.3 with 4.3. pay-decision was named the candidate before these games, and no number was changed after them. Primary comparison: pay-decision against v0.1.6. It passes with at most 10 wins fewer, at most 10 lost seats more and at most 3 cities fewer than the control, and if no single nation with wins in the control has both fewer wins and more lost seats beyond one standard error of its own paired differences. pay-always is there to show whether the decision itself helps. For Ptolemaic, Seleucid and Carthage it is the control. If pay-decision passes it goes in, whatever pay-always does, by the owner's wish that behaviour depends on circumstances, unless pay-always beats it by more than 10 wins, 10 lost seats or 6 cities. Restarted: a first run with engine 7a3e63c stopped after 567 of the games, because a game of the control crashed on a fault of the original (an army lost at sea was struck from the wrong fleet). The fault is corrected in all three versions. No result of the first run was looked at, all its games are played again, and nothing else in this plan has changed.",
   "control": "v0.1.6",
   "candidate": "pay-decision",
   "arms": {
     "v0.1.6": {
-      "engine": "7a3e63cca208e81bb701f8dc31252589eb0bafe4"
+      "engine": "8b3feb3a0c4618aba131a9c97f695314f05f6d0b"
     },
     "pay-decision": {
-      "engine": "7a3e63cca208e81bb701f8dc31252589eb0bafe4",
+      "engine": "8b3feb3a0c4618aba131a9c97f695314f05f6d0b",
       "options": [
         "--council-pays"
       ]
     },
     "pay-always": {
-      "engine": "7a3e63cca208e81bb701f8dc31252589eb0bafe4",
+      "engine": "8b3feb3a0c4618aba131a9c97f695314f05f6d0b",
       "options": [
         "--arm",
         "purse"
