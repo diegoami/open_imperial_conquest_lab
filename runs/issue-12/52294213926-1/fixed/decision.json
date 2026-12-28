@@ -1,0 +1,104 @@
+{
+  "policy": "non-regression",
+  "review": [
+    "fewer wins",
+    "more lost seats",
+    "lower mean cities"
+  ],
+  "behaviourReviewRequired": true,
+  "pairs": 132,
+  "wonBoth": 6,
+  "gained": 2,
+  "lost": 13,
+  "neither": 111,
+  "cityDelta": -35.984848484848484,
+  "lower": -54.87256263011017,
+  "passed": false,
+  "control": "early-guard",
+  "candidate": "early-budget-aware",
+  "comparisons": {
+    "budget-aware": {
+      "policy": "non-regression",
+      "review": [
+        "fewer wins",
+        "more lost seats",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 132,
+      "wonBoth": 3,
+      "gained": 1,
+      "lost": 16,
+      "neither": 112,
+      "cityDelta": -36.65151515151515,
+      "lower": null,
+      "passed": false
+    },
+    "early-budget-aware": {
+      "policy": "non-regression",
+      "review": [
+        "fewer wins",
+        "more lost seats",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 132,
+      "wonBoth": 6,
+      "gained": 2,
+      "lost": 13,
+      "neither": 111,
+      "cityDelta": -35.984848484848484,
+      "lower": null,
+      "passed": false
+    },
+    "early-fixed-heavy-heavy-archer": {
+      "policy": "non-regression",
+      "review": [
+        "more lost seats",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 132,
+      "wonBoth": 15,
+      "gained": 10,
+      "lost": 4,
+      "neither": 103,
+      "cityDelta": -28.90909090909091,
+      "lower": null,
+      "passed": false
+    },
+    "fixed-heavy-heavy-archer": {
+      "policy": "non-regression",
+      "review": [
+        "more lost seats",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 132,
+      "wonBoth": 11,
+      "gained": 10,
+      "lost": 8,
+      "neither": 103,
+      "cityDelta": -29.083333333333332,
+      "lower": null,
+      "passed": false
+    },
+    "guard": {
+      "policy": "non-regression",
+      "review": [
+        "fewer wins",
+        "more lost seats",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 132,
+      "wonBoth": 6,
+      "gained": 1,
+      "lost": 13,
+      "neither": 112,
+      "cityDelta": -15.712121212121213,
+      "lower": null,
+      "passed": false
+    }
+  }
+}
