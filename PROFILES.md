@@ -27,6 +27,8 @@ All arms enter the pilot on the first seed for each nation. Only the named candi
 | OIC option | Default | Effect |
 |---|---|---|
 | localPayments | false | Require an eligible adjacent town for direct treasury transfers. |
+| earlyPayments | false | After marching, top up mercenary purses beside an eligible town using one quarter of wages plus 20, up to 1,000 talents. Keep the existing quarter-end pay pass. |
+| observeMercenaryPay | false | Count end-of-turn pay opportunities, transfer outcomes and amounts. Apply to both arms of a pay trial. |
 | siegeProjection | false | Check the projected post-siege force on immediate attack squares. |
 | siegeSurvival | 0.55 | Minimum forecast defensive victory chance for siege projection. |
 | siegeRetention | 0.25 | Minimum expected fraction retained for siege projection. |
