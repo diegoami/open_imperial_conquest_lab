@@ -5,11 +5,54 @@ public sealed partial class Strategist
     private sealed record Policy(bool localPayments, bool siegeProjection,
         bool protectRecruiters, bool protectFerries, bool immediateJoin,
         bool counterattack, double siegeSurvival, double siegeRetention, double counterWin,
-        bool heavyInfantrySchedule, bool observeRecruitment, bool recoverFieldArmies, bool observeRecovery);
+        bool heavyInfantrySchedule, bool observeRecruitment, bool recoverFieldArmies, bool observeRecovery, int fourthArcher);
 
     private readonly Policy _policy = System.Text.Json.JsonSerializer.Deserialize<Policy>(
         Environment.GetEnvironmentVariable("LAB_POLICY") ?? throw new InvalidOperationException("Missing lab policy"))
         ?? throw new InvalidOperationException("Invalid lab policy");
+
+    private int _archerSlots;
+
+    private static (string Kind, int Men, int Cost, int Pay, string Result) TrainSlot(
+        string original, int priorArchers, int replacement, int budget, int ahead,
+        Func<string, int, bool> submit)
+    {
+        var status = "ordinary";
+        if (original == "archers" && priorArchers % 4 == 3 && replacement != 0)
+        {
+            var unit = replacement == -1 ? "heavy_infantry" : "light_infantry";
+            var size = replacement == -1 ? Kinds[unit].Size : replacement;
+            var price = size / 200 * Kinds[unit].Price;
+            var upkeep = size / 200 * Kinds[unit].Pay;
+            if (budget < price + ahead * upkeep) status = "budget";
+            else if (!submit(unit, size)) status = "refused";
+            else return (unit, size, price, upkeep, "replaced");
+        }
+        var facts = Kinds[original];
+        var cost = facts.Size / 200 * facts.Price;
+        var pay = facts.Size / 200 * facts.Pay;
+        var accepted = budget >= cost + ahead * facts.Size / 200 * facts.Pay && submit(original, facts.Size);
+        return (original, accepted ? facts.Size : 0, cost, pay, status);
+    }
+
+    // Exercise the same order path without submitting any game commands.
+    private static void CheckTraining()
+    {
+        foreach (var (size, price) in new[] { (6000,60), (8000,80), (10000,100), (12000,120), (15000,150) })
+        {
+            var paid = TrainSlot("archers", 3, size, price + 3 * (size / 200), 3,
+                (unit, men) => unit == "light_infantry" && men == size);
+            if (paid != ("light_infantry", size, price, size / 200, "replaced"))
+                throw new InvalidOperationException("Wrong replacement order");
+        }
+        if (TrainSlot("archers", 7, 15000, 68, 0, (_, _) => true) != ("archers",3500,68,17,"budget")
+            || TrainSlot("archers", 3, 8000, 500, 0, (unit, _) => unit == "archers") != ("archers",3500,68,17,"refused")
+            || TrainSlot("archers", 3, 8000, 500, 0, (_, _) => false).Men != 0
+            || TrainSlot("archers", 2, 8000, 500, 0, (_, _) => true).Kind != "archers"
+            || TrainSlot("light_infantry", 3, 8000, 500, 0, (_, _) => true).Men != 15000
+            || TrainSlot("archers", 3, -1, 600, 0, (_, _) => true) != ("heavy_infantry",6000,600,60,"replaced"))
+            throw new InvalidOperationException("Wrong schedule or fallback");
+    }
 
     private string StandingRecruitKind() => _policy.heavyInfantrySchedule
         ? (_recruited % 3 == 2 ? "archers" : "heavy_infantry")
@@ -19,6 +62,10 @@ public sealed partial class Strategist
     {
         if (!_policy.observeRecruitment || army.Units < 8) return;
         var units = Roster(army).Units;
+        var light = units.Where(unit => unit.UnitTypeId == "light_infantry").ToList();
+        Console.Error.WriteLine($"measure,{_turn},lightSlots,{light.Count}");
+        Console.Error.WriteLine($"measure,{_turn},lightMen,{light.Sum(unit => unit.Troops)}");
+        Console.Error.WriteLine($"measure,{_turn},fullStacks,{(units.Count == 20 ? 1 : 0)}");
         var heavySlots = units.Count(unit => unit.UnitTypeId == "heavy_infantry");
         var archerSlots = units.Count(unit => unit.UnitTypeId == "archers");
         var heavyTroops = units.Where(unit => unit.UnitTypeId == "heavy_infantry").Sum(unit => unit.Troops);
