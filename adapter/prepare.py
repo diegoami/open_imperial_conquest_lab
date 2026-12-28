@@ -30,13 +30,48 @@ edit(
     'if (kind == "heavy_infantry" && Left() < cost * (settings.Quality ? 1 : 2))',
     'if (!_policy.heavyInfantrySchedule && kind == "heavy_infantry" && Left() < cost * (settings.Quality ? 1 : 2))',
 )
-edit(
-    d + "Strategist.cs",
-    "            _recruited++;",
-    """            _recruited++;
+edit(d + "Strategist.cs", "        var towns = RecruitingTowns();",
+     """        if (_policy.observeRecruitment && _recruited == 0) CheckTraining();
+        var towns = RecruitingTowns();""")
+edit(d + "Strategist.cs", """            if (Left() < cost + (ahead * Kinds[kind].Size / 200 * Kinds[kind].Pay) || !Order("recruit-standing", ("city_id", towns[_recruited / 20 % towns.Count].Id), ("unit_type_id", kind), ("troops", Kinds[kind].Size)))
+            {
+                break;
+            }
+
+            _money -= cost;
+            bills += Kinds[kind].Size / 200 * Kinds[kind].Pay;
+            _recruited++;""",
+    """            var trained = TrainSlot(kind, _archerSlots, _policy.fourthArcher, Left(), ahead,
+                (unit, men) => Order("recruit-standing", ("city_id", towns[_recruited / 20 % towns.Count].Id),
+                    ("unit_type_id", unit), ("troops", men)));
+            if (_policy.observeRecruitment && kind == "archers" && _archerSlots % 4 == 3)
+            {
+                Console.Error.WriteLine($"measure,{_turn},opportunities,1");
+                Console.Error.WriteLine($"measure,{_turn},{trained.Result},1");
+                if (trained.Result == "replaced")
+                    Console.Error.WriteLine($"measure,{_turn},replacementMen,{trained.Men}");
+                else if (trained.Men > 0 && _policy.fourthArcher != 0)
+                    Console.Error.WriteLine($"measure,{_turn},fallbackTrained,1");
+            }
+            if (trained.Men == 0) break;
+            if (kind == "archers") _archerSlots++;
+            _money -= trained.Cost;
+            bills += trained.Pay;
+            _recruited++;
             if (_policy.observeRecruitment)
-                Console.Error.WriteLine($"training,{_turn},{kind},{Kinds[kind].Size},{cost}");""",
-)
+            {
+                Console.Error.WriteLine($"training,{_turn},{trained.Kind},{trained.Men},{trained.Cost}");
+                Console.Error.WriteLine($"measure,{_turn},quarterlyPayOrdered,{trained.Pay}");
+                Console.Error.WriteLine($"measure,{_turn},men-{trained.Kind}-{trained.Men},{trained.Men}");
+            }""")
+edit(d + "Strategist.cs",
+     '            Order("mobilize", ("slot", slot.SlotIndex), ("new_army_id", NewName()));',
+     """            var released = Order("mobilize", ("slot", slot.SlotIndex), ("new_army_id", NewName()));
+            if (_policy.observeRecruitment)
+            {
+                var tag = released ? "mobilized" : "releaseRefused";
+                Console.Error.WriteLine($"measure,{_turn},{tag}-{slot.UnitTypeId}-{slot.Troops},{slot.Troops}");
+            }""")
 edit(
     d + "Strategist.cs",
     "                _hired += offer.Troops;",
