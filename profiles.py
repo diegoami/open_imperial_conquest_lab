@@ -3,6 +3,7 @@
 import re
 
 DEFAULTS = dict(
+    fourthArcher=0,
     localPayments=False,
     siegeProjection=False,
     protectRecruiters=False,
@@ -76,7 +77,12 @@ def profiles(spec):
         if not isinstance(options, dict) or options.keys() - DEFAULTS.keys():
             raise ValueError(f"Unknown switch for {name}")
         for k, v in options.items():
-            if isinstance(DEFAULTS[k], bool):
+            if k == "fourthArcher":
+                if type(v) != int or v not in (-1, 0, 6000, 8000, 10000, 12000, 15000):
+                    raise ValueError("Unsupported replacement")
+                if v and (options.get("heavyInfantrySchedule") or not options.get("observeRecruitment")):
+                    raise ValueError("Observe replacements on the stock schedule only")
+            elif isinstance(DEFAULTS[k], bool):
                 if type(v) != bool:
                     raise ValueError(f"{k} needs a boolean")
             elif type(v) not in (int, float) or not 0 <= v <= 1:
