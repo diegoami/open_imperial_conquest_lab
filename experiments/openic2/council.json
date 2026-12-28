@@ -1,0 +1,56 @@
+{
+  "question": "Does a first decision layer, which weighs a fleet in advance, taxes and home defence against their cost in the situation at hand, play without regression against fixed limits?",
+  "behaviour": "Each rule has its own fixed limit and nobody compares them. Always-on versions of the same three behaviours helped in some situations and harmed in others.",
+  "prediction": "Wins, lost seats and cities about as today. Armenia loses fewer seats. Large nations win a little more.",
+  "counterexample": "A small nation short of money builds no fleet in advance, and an army near a good conquest does not turn back for one town.",
+  "note": "Development: 550 pairs with seeds 1001 to 1050, 82 wins to 81, 162 lost seats to 167, +2.5 cities with a standard error of 3.0. No number was changed after the first 220 pairs. Watch Carthage, Macedonia and Numidia, which did worse there. The owner's rule decides: more human judgement is accepted if there is no regression. With 660 pairs chance alone moves wins and lost seats by about 10 and mean cities by about 3. So the layer passes with at most 10 wins fewer, at most 10 lost seats more and at most 3 cities fewer than the control, and if no single nation with wins in the control has both fewer wins and more lost seats beyond one standard error of its own paired differences. The lab's stricter campaign check is reported too. Passing shows no regression, not a stronger player.",
+  "control": "v0.1.5-play",
+  "candidate": "council-tfd",
+  "arms": {
+    "v0.1.5-play": {
+      "engine": "1dc009ee84ac02591ff579f015211c2cefb99ab4"
+    },
+    "council-tfd": {
+      "engine": "1dc009ee84ac02591ff579f015211c2cefb99ab4",
+      "options": [
+        "--council",
+        "tfd"
+      ]
+    }
+  },
+  "options": [
+    "--fixes",
+    "all"
+  ],
+  "nationOptions": {
+    "ptolemaic": [
+      "--arm",
+      "purse"
+    ],
+    "seleucid": [
+      "--arm",
+      "purse"
+    ],
+    "carthage": [
+      "--arm",
+      "purse"
+    ]
+  },
+  "nations": [
+    "ptolemaic",
+    "seleucid",
+    "carthage",
+    "rome",
+    "greece",
+    "macedonia",
+    "media",
+    "armenia",
+    "bithynia",
+    "thracia",
+    "numidia"
+  ],
+  "seeds": [
+    3001,
+    3060
+  ]
+}
