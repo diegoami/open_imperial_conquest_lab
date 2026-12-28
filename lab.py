@@ -92,12 +92,17 @@ def collect(log):
         elif k == "town":
             metrics[u] += 1
         elif k == "training":
-            troops, cost = map(int, v)
+            troops, cost, *quarterly_pay = map(int, v)
             metrics["trained-" + u] += 1
+            metrics[f"trainedSize-{u}-{troops}"] += 1
             metrics["trainedTroops"] += troops
             metrics["trainingSpend"] += cost
+            if quarterly_pay:
+                metrics["trainingQuarterlyPay"] += quarterly_pay[0]
         elif k == "hiring":
             metrics["hired-" + u] += 1
+        elif k == "mobilized":
+            metrics["mobilizedTroops"] += int(v[0])
         elif k == "roster":
             for name, value in zip(
                 ("rosterSlots", "rosterHeavySlots", "rosterArcherSlots", "rosterTroops", "rosterHeavyTroops", "rosterArcherTroops"),
@@ -217,6 +222,18 @@ def run(cell, spec, root, stamp):
         ):
             raise ValueError(h)
         m, b = collect(p / "primary.log")
+        replacement = policy["archerReplacement"]
+        if replacement != "off" and policy["observeRecruitment"]:
+            replaced = m.get(f"standing-replaced-{replacement}", 0)
+            archer_slots = m.get("standing-archer-slot", 0)
+            fallbacks = m.get("standing-archer-fallback", 0)
+            kind, troops = ("heavy_infantry", "6000") if replacement == "heavy" else ("light_infantry", replacement[6:])
+            if (
+                replaced + fallbacks != archer_slots // 4
+                or replaced + m.get("trained-archers", 0) != archer_slots
+                or replaced > m.get(f"trainedSize-{kind}-{troops}", 0)
+            ):
+                raise ValueError(f"Standing recruitment departed from every-fourth archer replacement: {cell}")
         if policy["heavyInfantrySchedule"]:
             counts = {k: v for k, v in m.items() if k.startswith("trained-")}
             heavy = counts.get("trained-heavy_infantry", 0)

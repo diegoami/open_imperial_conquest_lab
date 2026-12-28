@@ -5,7 +5,8 @@ public sealed partial class Strategist
     private sealed record Policy(bool localPayments, bool siegeProjection,
         bool protectRecruiters, bool protectFerries, bool immediateJoin,
         bool counterattack, double siegeSurvival, double siegeRetention, double counterWin,
-        bool heavyInfantrySchedule, bool observeRecruitment, bool recoverFieldArmies, bool observeRecovery);
+        bool heavyInfantrySchedule, bool observeRecruitment, bool recoverFieldArmies, bool observeRecovery,
+        string archerReplacement);
 
     private readonly Policy _policy = System.Text.Json.JsonSerializer.Deserialize<Policy>(
         Environment.GetEnvironmentVariable("LAB_POLICY") ?? throw new InvalidOperationException("Missing lab policy"))
@@ -14,6 +15,56 @@ public sealed partial class Strategist
     private string StandingRecruitKind() => _policy.heavyInfantrySchedule
         ? (_recruited % 3 == 2 ? "archers" : "heavy_infantry")
         : NextKind();
+
+    private int _archerSlots;
+
+    private readonly record struct StandingOrder(string Kind, int Troops)
+    {
+        public int Price => Troops / 200 * Kinds[Kind].Price;
+        public int QuarterlyPay => Troops / 200 * Kinds[Kind].Pay;
+        public int BudgetCost(int ahead) => Price + (ahead * Troops / 200 * Kinds[Kind].Pay);
+    }
+
+    private bool SubmitStandingOrder(string city, StandingOrder order) => Order("recruit-standing",
+        ("city_id", city), ("unit_type_id", order.Kind), ("troops", order.Troops));
+
+    private void StandingEvent(string action)
+    {
+        if (_policy.observeRecruitment) Console.Error.WriteLine($"decision,{_turn},standing,standing,{action}");
+    }
+
+    private bool TryStandingOrder(string city, ref StandingOrder order, int budget, int ahead)
+    {
+        if (budget < order.BudgetCost(ahead)) return false;
+        if (order.Kind != "archers") return SubmitStandingOrder(city, order);
+
+        var type = _policy.archerReplacement;
+        bool replace = type is not (null or "off") && _archerSlots % 4 == 3;
+        if (replace)
+        {
+            StandingEvent("replacement-offered");
+            var alternative = type == "heavy" ? new StandingOrder("heavy_infantry", Kinds["heavy_infantry"].Size)
+                : new StandingOrder("light_infantry", int.Parse(type!.AsSpan("light-".Length), System.Globalization.CultureInfo.InvariantCulture));
+            if (budget < alternative.BudgetCost(ahead))
+                StandingEvent("replacement-unaffordable");
+            else if (SubmitStandingOrder(city, alternative))
+            {
+                order = alternative;
+                _archerSlots++;
+                StandingEvent("archer-slot");
+                StandingEvent("replaced-" + type);
+                return true;
+            }
+            else
+                StandingEvent("replacement-refused");
+        }
+
+        if (!SubmitStandingOrder(city, order)) return false;
+        _archerSlots++;
+        StandingEvent("archer-slot");
+        if (replace) StandingEvent("archer-fallback");
+        return true;
+    }
 
     private void ObserveRoster(Stack army)
     {

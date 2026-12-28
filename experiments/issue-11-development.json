@@ -1,0 +1,93 @@
+{
+  "engine": "5d153a74391c5d6099d90db4b591c0542db7ad42",
+  "scenario": "classical-mediterranean",
+  "information": "player",
+  "general": "focus-v3",
+  "computer": "formula",
+  "repeat": "on",
+  "fixed": true,
+  "control": "guard",
+  "candidate": "light-15000",
+  "evidence": "Issue 7 changed the complete schedule. OpenIC2 development compared smaller light infantry substitutions and found a campaign penalty. This trial uses the remake and preserves the same heavy infantry schedule, hiring and Guard rules.",
+  "prediction": "Replace every fourth affordable scheduled archer with one light infantry battalion. A substitution changes field and siege composition and can reduce early conquest pace. Measure actual hires, recruit mix and upkeep, armies destroyed per 100 rounds, city pace and whether campaigns hold up.",
+  "counterexample": "Retain the archer when the replacement exceeds the original order budget or the order is refused. Advance the archer slot only on successful training. Other scheduled orders still use the original policy.",
+  "arms": [
+    "guard",
+    "heavy",
+    "light-6000",
+    "light-8000",
+    "light-10000",
+    "light-12000",
+    "light-15000"
+  ],
+  "profiles": {
+    "guard": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeRecruitment": true
+    },
+    "heavy": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeRecruitment": true,
+      "archerReplacement": "heavy"
+    },
+    "light-6000": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeRecruitment": true,
+      "archerReplacement": "light-6000"
+    },
+    "light-8000": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeRecruitment": true,
+      "archerReplacement": "light-8000"
+    },
+    "light-10000": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeRecruitment": true,
+      "archerReplacement": "light-10000"
+    },
+    "light-12000": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeRecruitment": true,
+      "archerReplacement": "light-12000"
+    },
+    "light-15000": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeRecruitment": true,
+      "archerReplacement": "light-15000"
+    }
+  },
+  "seeds": {
+    "ptolemaic": [1040306781, 1475364132, 1762477369, 1354659487],
+    "seleucid": [1256104318, 1561048147, 1330956624, 1137474997],
+    "carthage": [1906806750, 1508114142, 1494931083, 1132444451],
+    "rome": [2009925141, 1162697336, 1755667617, 1705301895],
+    "greece": [1747464148, 1688586530, 1206316749, 1893201346],
+    "macedonia": [1445711771, 1482616490, 1728841448, 1051972566],
+    "media": [1756308722, 1167968172, 1039861689, 1490127837],
+    "armenia": [1234535394, 2090829704, 1373123717, 1188036259],
+    "bithynia": [1388441090, 1422029825, 1460369023, 1753978198],
+    "thracia": [1061820477, 1357649939, 1849079428, 1488852660],
+    "numidia": [2059104953, 1636086139, 1120245624, 1862841563]
+  }
+}

@@ -32,10 +32,28 @@ edit(
 )
 edit(
     d + "Strategist.cs",
-    "            _recruited++;",
-    """            _recruited++;
+    """            if (Left() < cost + (ahead * Kinds[kind].Size / 200 * Kinds[kind].Pay) || !Order("recruit-standing", ("city_id", towns[_recruited / 20 % towns.Count].Id), ("unit_type_id", kind), ("troops", Kinds[kind].Size)))
+            {
+                break;
+            }
+
+            _money -= cost;
+            bills += Kinds[kind].Size / 200 * Kinds[kind].Pay;
+            _recruited++;""",
+    """            var order = new StandingOrder(kind, Kinds[kind].Size);
+            if (!TryStandingOrder(towns[_recruited / 20 % towns.Count].Id, ref order, Left(), ahead)) break;
+
+            _money -= order.Price;
+            bills += order.QuarterlyPay;
+            _recruited++;
             if (_policy.observeRecruitment)
-                Console.Error.WriteLine($"training,{_turn},{kind},{Kinds[kind].Size},{cost}");""",
+                Console.Error.WriteLine($"training,{_turn},{order.Kind},{order.Troops},{order.Price},{order.QuarterlyPay}");""",
+)
+edit(
+    d + "Strategist.cs",
+    '            Order("mobilize", ("slot", slot.SlotIndex), ("new_army_id", NewName()));',
+    """            if (Order("mobilize", ("slot", slot.SlotIndex), ("new_army_id", NewName())) && _policy.observeRecruitment)
+                Console.Error.WriteLine($"mobilized,{_turn},{slot.UnitTypeId},{slot.Troops}");""",
 )
 edit(
     d + "Strategist.cs",
