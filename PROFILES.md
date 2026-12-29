@@ -66,3 +66,7 @@ python lab.py report --experiment experiments/smoke.json --output work/smoke/pil
 For a question that needs many games, add `"fixed": true` to the plan and use `--phase fixed`, or dispatch it on [CI](CI.md) with 16 shards. Control and candidate then play every seed, and no pilot decides whether to go on. Six pairs leave a standard error of 30 to 40 cities. Choose the number of games before play and do not stop early. See [guard-large.json](experiments/guard-large.json).
 
 For experiments with fresh confirmation seeds use the same commands for run and report with `--phase confirm --output work/NAME/confirm` alongside `work/NAME/pilot`. The output path must be fresh when a configuration changes. Resume checks the plan and code digests. The resolved policy travels with each primary and replay header and each OIC result. Historical Frontier records predate profile receipts.
+
+## Passenger scheduling (#23)
+
+`observeCrossings` records pre-assignment opportunities, wait reasons, disembarkations and treasury charges for each arm. `rendezvous` enables passenger-specific timing for ordinary long ferry routes. Both default off. Use the profiles in the [frozen development grid](results/issue-23/development.json) to compare against early Guard and the independent #17 fleet benchmark.

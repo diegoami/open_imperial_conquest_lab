@@ -77,7 +77,7 @@ def partition(cells, index, count):
     return cells[index::count]
 
 
-def collect(log):
+def collect(log, crossing_events=None):
     ends = {}
     attacks = Counter()
     fights = []
@@ -121,6 +121,8 @@ def collect(log):
             if action == "selected":
                 metrics[f"council-{u}-selectedBenefitMilliCities"] += round(float(benefit) * 1000)
                 metrics[f"council-{u}-selectedCostMilliCities"] += round(float(cost) * 1000)
+        elif k == "crossing" and crossing_events is not None:
+            crossing_events.append((t, u, *v))
         elif k == "fleet-study":
             milestone = v[0]
             metrics[f"fleet-study-{milestone}"] += 1
@@ -250,7 +252,11 @@ def run(cell, spec, root, stamp):
             spec["general"],
         ):
             raise ValueError(h)
-        m, b = collect(p / "primary.log")
+        events = []
+        m, b = collect(p / "primary.log", events)
+        from crossings import episodes
+        trips, study = episodes(events)
+        m.update(study)
         if policy["observeFieldOverride"]:
             eligible = m.get("field-recruit-eligible", 0)
             attempted = m.get("field-recruit-accepted", 0) + m.get("field-recruit-refused", 0)
@@ -320,6 +326,7 @@ def run(cell, spec, root, stamp):
             verifiedSteps=steps,
             **v,
             metrics=m,
+            crossings=trips,
         )
         (p / "result.json").write_text(json.dumps(r) + "\n")
         (p / "defences.json").write_text(json.dumps(b))

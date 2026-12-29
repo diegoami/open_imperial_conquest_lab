@@ -22,11 +22,12 @@ shutil.copyfile(Path(__file__).with_name("Frontier.cs"), root / d / "Frontier.cs
 edit(
     d + "Strategist.cs",
     "        _held = [.. Homes",
-    "        PayOnTownVisits();\n        ObserveCouncilTurnEnd();\n        ObserveDefence();\n        _held = [.. Homes",
+    "        PayOnTownVisits();\n        TripWaits();\n        ObserveCouncilTurnEnd();\n        ObserveDefence();\n        _held = [.. Homes",
 )
 edit(d + "Strategist.cs", "        var rate = high ? 40 : 10;", "        var rate = CouncilTaxRate(high ? 40 : 10);")
-edit(d + "Ferries.cs", "        PlanRoutes();", "        PlanRoutes();\n        CouncilPrepareFleet();")
-edit(d + "Ferries.cs", "            Man(route);", "            Man(route);\n            ObserveCouncilRoute(route);")
+edit(d + "Ferries.cs", "var passengers = Passengers(route, shores).ToList();", "var passengers = LoadingOrder(route, Passengers(route, shores)).ToList();")
+edit(d + "Ferries.cs", "        PlanRoutes();", "        PlanRoutes();\n        PreparePassage();\n        CouncilPrepareFleet();")
+edit(d + "Ferries.cs", "            Man(route);", "            if (!MatchShip(route)) Man(route);\n            ObserveCouncilRoute(route);")
 edit(d + "Ferries.cs", "|| (!LeavesSoon(shores, route.From)", "|| (!KeepsPreparation(route) && !LeavesSoon(shores, route.From)")
 edit(d + "March.cs", "        var train = IsTrain(army);\n        var choices", "        if (CouncilDefend(army, reach)) return;\n\n        var train = IsTrain(army);\n        var choices")
 edit(
@@ -131,7 +132,9 @@ edit(
             Console.Error.WriteLine($"outside,{_turn},{id},{json["amount"]}");
             if (_policy.localPayments) return false;
         }
+        int priorTreasury = StudyTrips && verb is ("order-fleet" or "repair-fleet" or "buy-fleet-supply") ? Status().You.Treasury : 0;
         var outcome = _seat.Order(verb, json);
+        if (StudyTrips && outcome.Accepted) CrossingOrder(verb, json, priorTreasury);
         ObserveCouncilOrder(verb, json, outcome.Accepted);
         if (_policy.budgetAwareRecruitment && verb == "recruit-standing" && outcome.Code == "recruitment.mobilization-at-cap")
         {

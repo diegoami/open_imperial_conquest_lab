@@ -1,0 +1,146 @@
+{
+  "engine": "5d153a74391c5d6099d90db4b591c0542db7ad42",
+  "scenario": "classical-mediterranean",
+  "information": "player",
+  "general": "focus-v3",
+  "computer": "formula",
+  "repeat": "on",
+  "fixed": true,
+  "control": "early-guard",
+  "candidate": "rendezvous",
+  "arms": [
+    "early-guard",
+    "fleets",
+    "rendezvous"
+  ],
+  "profiles": {
+    "early-guard": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeMercenaryPay": true,
+      "observeRecovery": true,
+      "earlyPayments": true,
+      "observeCouncil": true,
+      "observeCrossings": true
+    },
+    "fleets": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeMercenaryPay": true,
+      "observeRecovery": true,
+      "earlyPayments": true,
+      "observeCouncil": true,
+      "councilFleets": true,
+      "observeCrossings": true
+    },
+    "rendezvous": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeMercenaryPay": true,
+      "observeRecovery": true,
+      "earlyPayments": true,
+      "observeCouncil": true,
+      "observeCrossings": true,
+      "rendezvous": true
+    }
+  },
+  "evidence": "Issue 17 raised first boardings but also passenger waiting. Count eligible crossings before allocating a ship.",
+  "prediction": "Increase landings by elapsed round 20 vs current with no campaign regression.",
+  "counterexample": "A ship ready before its army should be reused. Do not disturb an immediate strait.",
+  "seeds": {
+    "ptolemaic": [
+      1062855517,
+      706549416,
+      1915176675,
+      192821389,
+      485221585,
+      2085049957
+    ],
+    "seleucid": [
+      2080304496,
+      57902588,
+      1041348659,
+      440325432,
+      62863684,
+      2032971845
+    ],
+    "carthage": [
+      1557270265,
+      1565598305,
+      1472662341,
+      170453570,
+      1044700102,
+      306588254
+    ],
+    "rome": [
+      1882363506,
+      1737797469,
+      885362580,
+      826761965,
+      28349603,
+      741091330
+    ],
+    "greece": [
+      622884668,
+      2072632748,
+      1995563715,
+      1502028123,
+      1538779500,
+      775905916
+    ],
+    "macedonia": [
+      630678843,
+      1631039477,
+      1916183802,
+      63775050,
+      1517604659,
+      1726861258
+    ],
+    "media": [
+      658540437,
+      1287983317,
+      1569315305,
+      509839741,
+      1009335634,
+      2133695226
+    ],
+    "armenia": [
+      1360809596,
+      1204130339,
+      715558862,
+      1645699503,
+      1801926137,
+      1070605175
+    ],
+    "bithynia": [
+      927009429,
+      1714605938,
+      1603417935,
+      204017755,
+      233703919,
+      1577818919
+    ],
+    "thracia": [
+      1102513156,
+      1748092147,
+      1873534460,
+      156209083,
+      1316730672,
+      428587456
+    ],
+    "numidia": [
+      573681119,
+      297211688,
+      970470022,
+      706643702,
+      716174053,
+      1159457366
+    ]
+  }
+}

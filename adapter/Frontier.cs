@@ -1,3 +1,4 @@
+using IC2.Host.Observation;
 namespace IC2.Experiments;
 
 public sealed partial class Strategist
@@ -8,7 +9,7 @@ public sealed partial class Strategist
         bool heavyInfantrySchedule, bool observeRecruitment, bool recoverFieldArmies, bool observeRecovery,
         string archerReplacement, bool budgetAwareRecruitment, bool earlyPayments, bool observeMercenaryPay,
         bool fieldStrengthOverride, bool observeFieldOverride,
-        bool councilFleets, bool councilTax, bool councilDefence, bool observeCouncil);
+        bool councilFleets, bool councilTax, bool councilDefence, bool observeCouncil, bool observeCrossings, bool rendezvous);
 
     private readonly Policy _policy = System.Text.Json.JsonSerializer.Deserialize<Policy>(
         Environment.GetEnvironmentVariable("LAB_POLICY") ?? throw new InvalidOperationException("Missing lab policy"))
@@ -488,6 +489,7 @@ public sealed partial class Strategist
 
     private int CouncilTaxRate(int rate)
     {
+        _forecast = null;
         _councilChoice = null;
         if (!CouncilEnabled && !_policy.observeCouncil) return rate;
 
@@ -570,6 +572,8 @@ public sealed partial class Strategist
             CouncilEvent("fleet", "same-turn-strait");
             return null;
         }
+        if (StudyTrips)
+            _forecast = (new Route(from.Id, destination.Id, crossing.Board, crossing.Land), (int)Math.Ceiling(roundsToLeave));
         var assigned = _routes.Concat(_missions.Select(m => m.Route).OfType<Route>()).Select(r => r.Fleet).ToHashSet();
         if (_seat.Reads.Fleets(_seat.Token, Me).Any(f => f.Ships >= 20 && !assigned.Contains(f.Id)))
         {
@@ -778,4 +782,215 @@ public sealed partial class Strategist
     }
 
     private void FleetMilestone(string id, string kind) => Console.Error.WriteLine($"fleet-study,{_turn},{id},{kind}");
+
+    // #23. Observe demand before assignment. Keep observations independent of fleet receipts.
+    private sealed record Trip(string Army, Route Route, string Town, int Start, int Release);
+    private readonly Dictionary<string, Trip> _trips = [];
+    private readonly HashSet<(string, int, int)> _observedTrips = [];
+    private readonly Dictionary<string, int> _keels = [];
+    private readonly Dictionary<Route, Trip> _requests = [];
+    private (Route Lane, int Delay)? _forecast;
+    private Trip? _advance;
+    private bool StudyTrips => _policy.observeCrossings || _policy.rendezvous;
+
+    private void TripLog(string subject, string detail) =>
+        Console.Error.WriteLine($"crossing,{_turn},{subject},{detail}");
+
+    private void EndTrip(Trip trip, string outcome)
+    {
+        _trips.Remove(trip.Army);
+        TripLog(trip.Army, outcome);
+    }
+
+    private void Demand()
+    {
+        if (!StudyTrips) return;
+        _requests.Clear();
+        var aboard = _fleets.Values.Select(f => f.CarriedArmyId).OfType<string>().ToHashSet();
+        foreach (var trip in _trips.Values.ToArray())
+            if (!aboard.Contains(trip.Army) && (!_armies.TryGetValue(trip.Army, out var a)
+                || a.Nation != Me || Landmass(a) != trip.Route.From || _cities[trip.Town].Owner == Me))
+                EndTrip(trip, "abandoned");
+
+        var shores = Shores();
+        foreach (var r in _routes)
+            Consider(r, 0);
+        if (_forecast is { } prospect && _routes.All(r => r.From != prospect.Lane.From)
+            && _missions.All(m => m.Route?.From != prospect.Lane.From))
+            Consider(prospect.Lane, prospect.Delay);
+        _forecast = null;
+
+        void Consider(Route r, int delay)
+        {
+            if (r.Board == r.Land || !shores.TryGetValue(r.From, out var source)
+                || Wanted(shores, r.To) == 0 || Landing(r) < 0) return;
+            var march = _map.MarchTo(r.Board);
+            IEnumerable<Stack> choices = delay == 0 ? Passengers(r, shores)
+                : source.Stacks.OrderBy(a => march[a.Tile]).ThenBy(a => a.Id, StringComparer.Ordinal);
+            var army = choices.FirstOrDefault(a => !_reserved.Contains(a.Id) && !_recruiters.Contains(a.Id)
+                && _missions.All(m => m.Stack != a.Id) && !Staging(a) && !Threatened(a.Tile, a)
+                && march[a.Tile] < Geography.Far && !_requests.Values.Any(t => t.Army == a.Id));
+            if (army == null) return;
+            var goal = _cities.Values.Where(t => t.Owner != Me && _map.Shores(Tile(t)).Contains(r.To))
+                .OrderBy(t => _map.Distance(Tile(t), r.Land)).ThenBy(t => t.Id, StringComparer.Ordinal).FirstOrDefault();
+            if (goal == null) return;
+            var demand = new Trip(army.Id, r, goal.Id, _turn, _turn + delay);
+            _requests[r] = demand;
+            if (_trips.ContainsKey(army.Id) || !_observedTrips.Add((army.Id, r.From, r.To))) return;
+            _trips[army.Id] = demand;
+            TripLog(army.Id, $"start,{r.From},{r.To},{r.Board},{r.Land},{goal.Id},{delay}");
+        }
+    }
+
+    private void CrossingOrder(string verb, System.Text.Json.Nodes.JsonObject args, int treasury)
+    {
+        if (verb is "order-fleet" or "repair-fleet" or "buy-fleet-supply")
+        {
+            TripLog("expense", $"{verb},{treasury - Status().You.Treasury}");
+            if (verb == "order-fleet") _keels[args["new_fleet_id"]!.ToString()] = _turn;
+        }
+        if (verb != "disembark-army" || !_trips.TryGetValue(args["army_id"]!.ToString(), out var trip)) return;
+        int tile = _map.At(args["x"]!.GetValue<int>(), args["y"]!.GetValue<int>());
+        EndTrip(trip, _map.Landmass(tile) == trip.Route.To ? "landed" : "abandoned");
+    }
+
+    private void TripWaits()
+    {
+        if (!StudyTrips || _trips.Count == 0) return;
+        var fleets = _seat.Reads.Fleets(_seat.Token, Me);
+        foreach (var t in _trips.Values)
+        {
+            if (!_armies.TryGetValue(t.Army, out var army) || _map.Distance(army.Tile, t.Route.Board) > 1
+                || fleets.Any(f => f.CarriedArmyId == t.Army)) continue;
+            var lane = _routes.FirstOrDefault(r => r.Board == t.Route.Board && r.To == t.Route.To);
+            var ship = fleets.FirstOrDefault(f => f.Id == lane?.Fleet);
+            var reason = ship == null ? "unassigned" : ship.UnderConstruction ? "construction"
+                : ship.CarriedArmyId != null ? "occupied"
+                : ship.ConditionPercent < 85 ? "repair" : ship.SupplyTons < ship.Ships ? "supply"
+                : _map.At(ship.X, ship.Y) != t.Route.Board ? "position" : "other";
+            TripLog(t.Army, "wait," + reason);
+        }
+    }
+
+    private void PreparePassage()
+    {
+        Demand();
+        if (!_policy.rendezvous) return;
+        var shores = Shores();
+        if (_advance is { } plan)
+        {
+            var r = plan.Route;
+            var ship = r.Fleet == null ? null : _fleets.GetValueOrDefault(r.Fleet);
+            if (ship?.CarriedArmyId != null || LeavesSoon(shores, r.From))
+                _advance = null; // ordinary service takes over, never release a loaded ship
+            else if (!_routes.Contains(r) || ship == null || !_armies.TryGetValue(plan.Army, out var army)
+                || Landmass(army) != r.From || Threatened(army.Tile, army) || _reserved.Contains(plan.Army)
+                || _recruiters.Contains(plan.Army) || Staging(army) || _cities[plan.Town].Owner == Me
+                || Wanted(shores, r.To) == 0 || Landing(r) < 0 || Unity < settings.HoldUnity || _turn > _preparedUntil)
+            {
+                _routes.Remove(r);
+                _advance = null;
+                TripLog("choice", "replan");
+            }
+            if (_advance == null) _preparedRoute = null;
+        }
+        if (_advance != null) return;
+        var next = _requests.Values.FirstOrDefault(t => t.Release > _turn);
+        if (next == null || !Schedule(next) || next.Route.Fleet == null) return;
+        _routes.Add(next.Route);
+        _advance = next;
+        _preparedRoute = next.Route;
+        _preparedUntil = next.Release + 4;
+    }
+
+    private bool MatchShip(Route route)
+    {
+        if (!_policy.rendezvous || route.Board == route.Land || route.Target != null) return false;
+        if (route.Fleet != null) return true; // assigned or carrying, including an advance order
+        if (!_requests.TryGetValue(route, out var t) || _reserved.Contains(t.Army)) return true;
+        return Schedule(t);
+    }
+
+    private IEnumerable<Stack> LoadingOrder(Route r, IEnumerable<Stack> passengers)
+    {
+        if (!_policy.rendezvous || r.Board == r.Land || !_requests.TryGetValue(r, out var request))
+            return passengers;
+        // Keep split followers first and otherwise give the named passenger priority.
+        return passengers.OrderBy(a => !_following.Contains(a.Id)).ThenBy(a => a.Id != request.Army);
+    }
+
+    private bool Schedule(Trip t)
+    {
+        var r = t.Route;
+        if (!_armies.TryGetValue(t.Army, out var army) || Unity < settings.HoldUnity) return true;
+        static int Rounds(int distance, int pace) => (distance + pace - 1) / pace;
+        var lane = _map.LaneTo(r.Board);
+        int Distance(int at) => _map.IsSea(at) ? lane[at] :
+            _map.Near(at).Where(_map.IsSea).Select(x => lane[x]).DefaultIfEmpty(Geography.Far).Min();
+        int delay = Math.Max(0, t.Release - _turn);
+        int walk = _map.MarchTo(r.Board)[army.Tile];
+        int ready = delay + Rounds(Math.Max(0, walk + 1 - (delay > 0 ? 8 : army.Moves)), 8);
+        int voyage = Math.Max(1, Rounds(lane[r.Land], 16));
+        int ships = Math.Clamp((army.Troops + 499) / 500, 20, 100);
+        var busy = _routes.Concat(_missions.Select(m => m.Route).OfType<Route>()).Select(x => x.Fleet).ToHashSet();
+        var ports = Homes.Select(c => (Town: c, Cost: Distance(Tile(c))))
+            .Where(p => p.Cost < Geography.Far).OrderBy(p => p.Cost).ThenBy(p => p.Town.Id, StringComparer.Ordinal).ToList();
+        string? reuse = null;
+        int old = Geography.Far;
+        foreach (var f in _fleets.Values.Where(f => !busy.Contains(f.Id) && f.CarriedArmyId == null && f.Ships >= ships))
+        {
+            int sail, prep;
+            if (f.UnderConstruction)
+            {
+                if (f.BuildCityId == null || !_cities.TryGetValue(f.BuildCityId, out var port) || port.Owner != Me) continue;
+                sail = Distance(Tile(port));
+                prep = Math.Max(1, FleetLead - (_turn - _keels.GetValueOrDefault(f.Id, _turn)));
+            }
+            else
+            {
+                int tile = _map.At(f.X, f.Y);
+                sail = Distance(tile);
+                prep = 0;
+                if (f.ConditionPercent < 85 || f.SupplyTons < f.Ships * Math.Min(8, voyage + Rounds(sail, 24)))
+                {
+                    if (!Homes.Any(c => _map.Distance(tile, Tile(c)) <= 1)) continue;
+                    prep = 1;
+                }
+            }
+            if (sail >= Geography.Far) continue;
+            int eta = Math.Max(ready, prep + Rounds(sail, 24)) + voyage;
+            if (eta < old) (old, reuse) = (eta, f.Id);
+        }
+        var yard = ports.FirstOrDefault(p => !_fleets.Values.Any(f => f.UnderConstruction && f.BuildCityId == p.Town.Id));
+        int build = yard.Town == null ? Geography.Far : Math.Max(ready, FleetLead + Rounds(yard.Cost, 24)) + voyage;
+        // Waiting until release means starting construction then, or using the same idle ship later.
+        int wait = build == Geography.Far ? Geography.Far :
+            Math.Max(ready, Math.Max(2, delay) + FleetLead + Rounds(yard.Cost, 24)) + voyage;
+        foreach (var shuttle in _routes.Where(x => x.From == r.From && x.To == r.To && x.Fleet != null))
+            if (_fleets.TryGetValue(shuttle.Fleet!, out var ferry) && ferry.CarriedArmyId != null && ferry.Ships >= ships)
+                wait = Math.Min(wait, Math.Max(ready, 2 * voyage + 1) + voyage);
+        int budget = Math.Min(Spare, Status().You.Treasury - _floor + 2 * Math.Min(0, Net));
+        bool buy = yard.Town != null && build + 2 <= Math.Min(old, wait) && _turn + build < 480
+            && budget >= (delay > 0 ? 4000 : 0) + 13 * ships && !Threatened(army.Tile, army);
+        TripLog("eta", $"{t.Army},{ready},{old},{build},{wait},{budget}");
+        if (buy)
+        {
+            var name = "f" + NewName();
+            if (Order("order-fleet", ("city_id", yard.Town!.Id), ("ships", ships), ("new_fleet_id", name)))
+            {
+                r.Fleet = name;
+                ReadFleets();
+                TripLog("choice", "build");
+                return true;
+            }
+        }
+        if (reuse != null && (old <= wait || yard.Town == null || budget < 13 * ships))
+        {
+            r.Fleet = reuse;
+            TripLog("choice", "reuse");
+            return true;
+        }
+        TripLog("choice", "wait");
+        return true;
+    }
 }
