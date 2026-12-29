@@ -11,7 +11,7 @@ def edit(path, old, new):
     path.write_text(contents.replace(old, new))
 
 
-def install(source):
+def install(source, fleet_receipts=False):
     tools = source / "tools/Experiments"
     shutil.copyfile(Path(__file__).with_name("OpeningProbe.cs"), tools / "RegionalOpeningProbe.cs")
     edit(tools / "Program.cs", '                    "observe-strategist" =>',
@@ -19,7 +19,7 @@ def install(source):
          '                    "observe-strategist" =>')
     observer = tools / "ObserverStrategistRun.cs"
     edit(observer, "            engine = Identity.Engine(),", """            engine = Identity.Engine(),
-            policy = "released",
+            policy = Environment.GetEnvironmentVariable("LAB_REGIONAL_POLICY") ?? "released",
             world = resolved.World.Id, rules = resolved.Ruleset.Id,
             victory = scenario.Victory.Type.ToString(),
             turnLimit = scenario.TurnLimit ?? resolved.Ruleset.Victory.DefaultTurnLimit,
@@ -39,5 +39,30 @@ def install(source):
             fall ??= turn.SeatFalls.FirstOrDefault(e => e.NationId == nation);''')
 
 
+    if fleet_receipts:
+        install_fleet_receipts(source / "src/IC2.Strategist")
+
+
+def install_fleet_receipts(strategy):
+    shutil.copyfile(Path(__file__).with_name("FleetProbe.cs"), strategy / "LabFleetProbe.cs")
+    front = strategy / "Strategist.cs"
+    edit(front, "        Tax();", "        FleetProbeForecast();\n        Tax();")
+    edit(front, "        _held = [.. Homes.Select", "        FleetProbeTurnEnd();\n        _held = [.. Homes.Select")
+    edit(front, "        var outcome = _seat.Order(verb, json);", """        int treasury = FleetExpense(verb) ? Status().You.Treasury : 0;
+        var outcome = _seat.Order(verb, json);
+        FleetProbeOrder(verb, json, outcome.Accepted, treasury);""")
+    edit(strategy / "Ferries.cs", "        PlanRoutes();", "        PlanRoutes();\n        FleetProbeDemand();")
+    fleet = strategy / "FleetPreparation.cs"
+    if fleet.is_file():
+        edit(fleet, """        if (!NeedsLongCrossing(crossing.Board, crossing.Land, _seat.Reads.Fleets(_seat.Token, Me), assigned))
+            return null;""", """        if (!NeedsLongCrossing(crossing.Board, crossing.Land, _seat.Reads.Fleets(_seat.Token, Me), assigned))
+        {
+            if (ObserveFleets) FleetLog("choice", crossing.Board == crossing.Land ? "skipped-strait" : "skipped-idle");
+            return null;
+        }""")
+        edit(fleet, "        _preparedRoute = route;", """        if (ObserveFleets) FleetLog("choice", $"prepared,{route.Fleet}");
+        _preparedRoute = route;""")
+
+
 if __name__ == "__main__":
-    install(Path(sys.argv[1]))
+    install(Path(sys.argv[1]), "--fleets" in sys.argv[2:])

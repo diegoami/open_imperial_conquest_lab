@@ -4,10 +4,15 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 import json
+import os
 from pathlib import Path
 import re
 from statistics import mean
 import subprocess
+from sys import path as module_path
+
+
+module_path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 
 def digest(path):
@@ -19,7 +24,11 @@ def read_plan(path):
     for name in ("engine", "data_tree"):
         if not re.fullmatch(r"[a-f0-9]{40}", spec[name]):
             raise ValueError(f"{name} must be pinned")
-    if type(spec.get("inventory", False)) is not bool or type(spec.get("verify_all", False)) is not bool:
+    candidate = spec.get("candidate_engine")
+    if candidate is not None and (not re.fullmatch(r"[a-f0-9]{40}", candidate) or candidate == spec["engine"]
+                                  or not spec.get("fleet_receipts")):
+        raise ValueError("Expected distinct pinned fleet policies")
+    if any(type(spec.get(flag, False)) is not bool for flag in ("inventory", "verify_all", "fleet_receipts")):
         raise ValueError("Invalid trial mode")
     seeds = []
     for scenario, seats in spec["seeds"].items():
@@ -35,8 +44,15 @@ def read_plan(path):
 
 
 def cells(spec):
-    return [(scenario, seat, seed, "released") for scenario, seats in spec["seeds"].items()
-            for seat, seeds in seats.items() for seed in seeds]
+    return [(scenario, seat, seed, policy) for scenario, seats in spec["seeds"].items()
+            for seat, seeds in seats.items() for seed in seeds for policy in revisions(spec)]
+
+
+def revisions(spec):
+    choices = {"released": spec["engine"]}
+    if "candidate_engine" in spec:
+        choices["quarterly-fleet"] = spec["candidate_engine"]
+    return choices
 
 
 def git(cwd, *args):
@@ -64,12 +80,15 @@ def run_cell(cell, spec, source, root, receipt):
         out = folder / f"{name}.jsonl"
         with (folder / f"{name}.log").open("w") as log:
             subprocess.run(command + ["--out", str(out), *extra], cwd=source, check=True,
-                           stdout=log, stderr=subprocess.STDOUT, timeout=1200)
+                           stdout=log, stderr=subprocess.STDOUT, timeout=1200,
+                           env=dict(os.environ, LAB_REGIONAL_POLICY=policy,
+                                    LAB_FLEET_RECEIPTS="true" if spec.get("fleet_receipts") else "false"))
         lines = out.read_text().splitlines()
         head, ending = json.loads(lines[0]), json.loads(lines[-1])
         if (head["scenario"], head["nation"], head["seed"], head["policy"]) != cell:
             raise ValueError("Incorrect campaign identity")
-        if (head["engine"]["commit"] != spec["engine"] or head["engine"]["modified"]
+        if (head["engine"]["commit"] != revisions(spec)[policy]
+                or head["engine"]["modified"] != spec.get("fleet_receipts", False)
                 or head["strategist"] != "3" or not head["guard"] or head["battles"] != "focus-v3"
                 or head["information"] != "player" or head["battleInformation"] != "player"
                 or head["computerBattles"] != "formula" or not head["repeatTurn"] or head["mapPeace"] != "auto"):
@@ -91,6 +110,8 @@ def run_cell(cell, spec, source, root, receipt):
                 raise ValueError("Incomplete or divergent order journal")
             row["replays"] = len(lines) - 2
             row["orderJournal"] = digest(journal)
+        if spec.get("fleet_receipts"):
+            row["crossings"], row["fleet"] = fleet_receipts(folder / "primary.log")
         row["status"] = "complete"
     except subprocess.TimeoutExpired:
         row["status"] = "timeout"
@@ -99,6 +120,23 @@ def run_cell(cell, spec, source, root, receipt):
         row["error"] = f"{type(exc).__name__}: {exc.args[0]}" if isinstance(exc, (ValueError, KeyError)) else type(exc).__name__
     (folder / "result.json").write_text(json.dumps(row, sort_keys=True) + "\n")
     print(*cell, row["status"], row.get("ending", {}).get("round", ""), flush=True)
+
+
+def fleet_receipts(path):
+    from crossings import episodes
+
+    events = [line.rstrip().split(",")[1:] for line in path.read_text().splitlines() if line.startswith("fleetprobe,")]
+    records, metrics = episodes(events)
+    advances = {facts[0] for _, subject, action, *facts in events if subject == "choice" and action == "prepared"}
+    orders = {facts[0] for _, subject, action, *facts in events if subject == "choice" and action == "ordered"}
+    boarded = {facts[0] for _, subject, action, *facts in events if subject == "choice" and action == "first-boarding"}
+    metrics["prepared-boarded"] = len(advances & boarded)
+    metrics["prepared-ordered"] = len(advances & orders)
+    metrics["prepared-order-boarded"] = len(advances & orders & boarded)
+    metrics["orders-unused"] = len(orders - boarded)
+    metrics["rounds-to-first-boarding"] = sum(int(facts[1]) for _, subject, action, *facts in events
+                                               if subject == "choice" and action == "first-boarding")
+    return records, metrics
 
 
 def report(spec, plan, artifacts, output):
@@ -111,6 +149,8 @@ def report(spec, plan, artifacts, output):
         raise ValueError("Mixed source or policy receipts")
     receipt = rows[0]["receipt"]
     if (receipt["plan"], receipt["engine"], receipt["data"]) != (digest(plan), spec["engine"], spec["data_tree"]):
+        raise ValueError("Mismatched plan or source")
+    if spec.get("candidate_engine") and receipt.get("candidate") != spec["candidate_engine"]:
         raise ValueError("Mismatched plan or source")
     for r in rows:
         if r["status"] != "complete":
@@ -128,13 +168,13 @@ def report(spec, plan, artifacts, output):
         (output / "openings.jsonl").write_bytes(probes[0].read_bytes())
     groups = defaultdict(list)
     for r in rows:
-        groups[(r["scenario"], "All seats")].append(r)
-        groups[(r["scenario"], r["seat"])].append(r)
+        groups[(r["scenario"], r["policy"], "All seats")].append(r)
+        groups[(r["scenario"], r["policy"], r["seat"])].append(r)
     lines = ["# Released Strategist", "",
              f"{len(rows)} planned games, {sum(r['status'] == 'complete' for r in rows)} complete, "
              f"{sum(r['replays'] > 0 for r in rows)} verified order replays.", "",
-             "| Scenario | Seat | Complete / planned | Wins | Near wins | Lost seats | Mean final cities | Map share | Mean rounds |",
-             "|---|---|---:|---:|---:|---:|---:|---:|---:|"]
+             "| Scenario | Policy | Seat | Complete / planned | Wins | Near wins | Lost seats | Mean final cities | Map share | Mean rounds |",
+             "|---|---|---|---:|---:|---:|---:|---:|---:|---:|"]
 
     def near(r):
         end = r["ending"]
@@ -144,7 +184,7 @@ def report(spec, plan, artifacts, output):
             return end["wars"] > 0 and 0 < end["hostileTowns"] <= max(1, end["totalCities"] // 10)
         return end["cities"] * 10 >= end["totalCities"] * 9
 
-    for (scenario, seat), group in groups.items():
+    for (scenario, policy, seat), group in groups.items():
         finished = [r for r in group if r["status"] == "complete"]
         n = len(finished)
         wins = sum(r["ending"]["winner"] == r["seat"] for r in finished)
@@ -153,7 +193,7 @@ def report(spec, plan, artifacts, output):
         cities = f"{mean(r['ending']['cities'] for r in finished):.2f}" if n else "—"
         share = f"{mean(r['ending']['cities'] / r['ending']['totalCities'] for r in finished):.1%}" if n else "—"
         rounds = f"{mean(r['ending']['round'] for r in finished):.1f}" if n else "—"
-        lines.append(f"| {scenario} | {seat} | {n}/{len(group)} | {wins} | {close} | {falls} | {cities} | {share} | {rounds} |")
+        lines.append(f"| {scenario} | {policy} | {seat} | {n}/{len(group)} | {wins} | {close} | {falls} | {cities} | {share} | {rounds} |")
     failures = [r for r in rows if r["status"] != "complete"]
     if failures:
         lines += ["", "## Campaigns with no verified result", ""]
@@ -171,6 +211,7 @@ def main():
     parser.add_argument("action", choices=("plan", "run", "report"))
     parser.add_argument("plan", type=Path)
     parser.add_argument("--source", type=Path)
+    parser.add_argument("--candidate-source", type=Path)
     parser.add_argument("--output", type=Path)
     parser.add_argument("--artifacts", type=Path)
     parser.add_argument("--shard", type=int, default=0)
@@ -181,6 +222,8 @@ def main():
         total = len(cells(spec))
         count = min(16, total, max(8, (total + 19) // 20))
         print(f"engine={spec['engine']}")
+        print(f"candidate={spec.get('candidate_engine', '')}")
+        print(f"fleets={str(spec.get('fleet_receipts', False)).lower()}")
         print(f"matrix={json.dumps(list(range(count)))}")
         print(f"shards={count}")
         return
@@ -190,19 +233,32 @@ def main():
     if not 0 <= args.shard < args.shards <= len(cells(spec)):
         raise ValueError("Invalid shard")
     source = args.source.resolve()
+    sources = {"released": source}
+    if "candidate_engine" in spec:
+        sources["quarterly-fleet"] = args.candidate_source.resolve()
     root = args.output.resolve()
     root.mkdir(parents=True, exist_ok=False)
-    engine, data = git(source, "rev-parse", "HEAD"), git(source, "rev-parse", "HEAD:data")
-    if (engine, data) != (spec["engine"], spec["data_tree"]) or git(source, "status", "--porcelain", "--", "src", "data"):
-        raise ValueError("Incorrect source tree or tracked game changes")
-    receipt = dict(engine=engine, data=data, plan=digest(args.plan), lab=git(Path.cwd(), "rev-parse", "HEAD"),
+    for policy, revision in revisions(spec).items():
+        checkout = sources[policy]
+        if (git(checkout, "rev-parse", "HEAD"), git(checkout, "rev-parse", "HEAD:data")) != (revision, spec["data_tree"]):
+            raise ValueError("Incorrect git source or data tree")
+        status = subprocess.check_output(["git", "-C", str(checkout), "status", "--porcelain", "--", "src", "data"], text=True)
+        touched = {line[3:] for line in status.splitlines()}
+        allowed = {"src/IC2.Strategist/" + name for name in ("Strategist.cs", "Ferries.cs", "LabFleetProbe.cs")}
+        if policy == "quarterly-fleet":
+            allowed.add("src/IC2.Strategist/FleetPreparation.cs")
+        if touched - (allowed if spec.get("fleet_receipts") else set()):
+            raise ValueError("Unexpected game changes")
+    receipt = dict(engine=spec["engine"], data=spec["data_tree"], plan=digest(args.plan), lab=git(Path.cwd(), "rev-parse", "HEAD"),
                    adapter=digest(Path(__file__).with_name("prepare.py")),
                    probe=digest(Path(__file__).with_name("OpeningProbe.cs")))
+    if "candidate_engine" in spec:
+        receipt.update(candidate=spec["candidate_engine"], fleet_probe=digest(Path(__file__).with_name("FleetProbe.cs")))
     if args.shard == 0 and spec.get("inventory"):
         subprocess.run(["dotnet", "rendered/regional/IC2.Experiments.dll", "regional-openings",
                         "--out", str(root / "openings.jsonl")], cwd=source, check=True, timeout=1200)
     with ThreadPoolExecutor(max_workers=2) as pool:
-        list(pool.map(lambda cell: run_cell(cell, spec, source, root, receipt), cells(spec)[args.shard::args.shards]))
+        list(pool.map(lambda cell: run_cell(cell, spec, sources[cell[3]], root, receipt), cells(spec)[args.shard::args.shards]))
 
 
 if __name__ == "__main__":

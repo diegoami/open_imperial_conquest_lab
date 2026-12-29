@@ -14,6 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       engine: ${{ steps.freeze.outputs.engine }}
+      candidate: ${{ steps.freeze.outputs.candidate }}
+      fleets: ${{ steps.freeze.outputs.fleets }}
       matrix: ${{ steps.freeze.outputs.matrix }}
       shards: ${{ steps.freeze.outputs.shards }}
     steps:
@@ -42,6 +44,8 @@ jobs:
       PLAN: ${{ inputs.experiment }}
       SHARD: ${{ matrix.shard }}
       SHARDS: ${{ needs.plan.outputs.shards }}
+      FLEETS: ${{ needs.plan.outputs.fleets }}
+      CANDIDATE: ${{ needs.plan.outputs.candidate }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -58,11 +62,27 @@ jobs:
           ref: ${{ needs.plan.outputs.engine }}
           path: work/source
           persist-credentials: false
+      - name: Fetch candidate revision
+        if: needs.plan.outputs.candidate != ''
+        uses: actions/checkout@v6
+        with:
+          repository: diegoami/imperial_conquest_2
+          ref: ${{ needs.plan.outputs.candidate }}
+          path: work/candidate
+          persist-credentials: false
       - run: |
-          python regional/prepare.py work/source
-          dotnet build work/source/tools/Experiments -c Release -o "$PWD/work/source/rendered/regional" -v q
+          options=()
+          [[ "$FLEETS" != true ]] || options+=(--fleets)
+          sources=(work/source)
+          [[ -z "$CANDIDATE" ]] || sources+=(work/candidate)
+          for source in "${sources[@]}"; do
+            python regional/prepare.py "$source" "${options[@]}"
+            dotnet build "$source/tools/Experiments" -c Release -o "$PWD/$source/rendered/regional" -v q
+          done
       - run: |
-          python regional/runner.py run "$PLAN" --source work/source --output work/cells --shard "$SHARD" --shards "$SHARDS"
+          options=()
+          [[ -z "$CANDIDATE" ]] || options+=(--candidate-source work/candidate)
+          python regional/runner.py run "$PLAN" --source work/source "${options[@]}" --output work/cells --shard "$SHARD" --shards "$SHARDS"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
