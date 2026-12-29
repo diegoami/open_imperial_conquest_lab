@@ -31,3 +31,140 @@ At the usual tax decision, snapshot the player-visible position. Estimate cash p
 Report each development profile separately against the paired control, including wins, near wins, lost seats and causes, city pace and final cities, field losses, paired standard errors and each nation's paired deltas. Count offered, eligible, selected, executed and unavailable proposals where observable. Report model benefits and costs as forecasts. For situations, use the fixed opening strata and first qualifying moments observed on the control trajectory. For single-switch arms, compare the corresponding pre-intervention point where both histories match. Keep later, changed campaign states descriptive.
 
 Fleet receipts distinguish the order, completion, first eligible passenger, readiness at a friendly port and first accepted boarding. Passenger-turn categories use the first observed reason at a route and require a passenger at the loading shore who did not board on that turn. Supply and condition categories are observational. Record fleets gone before or after their first boarding separately, and count fleets with no observed boarding before campaign end. These groups include outcomes from the native fleet decisions in all arms.
+
+### Preflight receipts
+
+An unscored replay of old seed 281 matched the previous early-pay control's trace through round 150 after removing the new observation lines. The same seed in the combined profile produced these examples.
+
+| Position | Native choice at the decision point | Observed intervention or safeguard |
+|---|---|---|
+| Ptolemaic, round 42 | The normal route readiness test kept the land objective active. | Prepared a fleet at round 42. The fleet completed and was ready at port at round 54. It disappeared at round 119 without ever recording a passenger, a case where building early produced no observed crossing. |
+| Media, rounds 180–181 | The native calculation called for 40% tax, with 48 towns and 750 unity. | Cut to 10% and held at that rate on the next turn. |
+| Greece, round 22 | The selected army could continue its normal order, with 30 towns and 650 unity. | Took a safe step toward a visible siege-capable rival and ended the turn on town defence. |
+| Bithynia, round 1 | The public position qualified for relief before the reserve check. | Kept the planned tax rate when the two-quarter projection crossed the debt reserve. |
+| Greece, round 141 | A same-tile strait crossing was available. | The planner skipped early fleet construction at that decision. |
+
+The receipts verify that the interventions and safeguards can execute. They provide no estimate of campaign benefit.
+
+## Development results
+
+**Fleet preparation was the only profile to qualify for confirmation.** It added one win without increasing lost seats. The tax arm had 135 fewer town defections and two net additional wins, with four additional lost seats and three additional unpaid collapses. Town defence carried out 116 redirects and had fewer town losses, alongside one fewer win and more field armies destroyed per 100 rounds. The combined profile had the most wins and more lost seats than the control.
+
+The fleet-only comparison agreed on the first eligible turn for all 17 starts with a control opportunity. Construction waits fell from 124 to 99 passenger-turns on those starts, position accounted for another 33 fewer waits across the full fleet arm, and total first boardings were almost identical. Average order-to-first-boarding was 29.19 rounds, up from 28.71 among fleets that reached the milestone. Earlier orders can lengthen the time measured from order without lengthening the wait at the shore. In this development grid, 93 of the 110 starts had no qualifying fleet decision. These data describe the development comparison with the unchanged policy reserved for independent confirmation. [Verified development records](https://github.com/diegoami/open_imperial_conquest_lab/tree/results/runs/issue-17/52408716000-1/fixed) · [Actions run](https://github.com/diegoami/open_imperial_conquest_lab/actions/runs/52408716000)
+
+The grid contains **550 games** with **80 winning replays** across 266,420 verified steps.
+
+| Arm | Wins | Near wins | Lost seats | Loss causes | Final cities | Paired city change ± SE | Win flips gained / lost | Campaign check |
+|---|---|---|---|---|---|---|---|---|
+| early-guard | 15 | 8 | 34 | Conquered 9, Unpaid 14, Unpopularity 11 | 180.53 | — | — | — |
+| fleets | 16 | 11 | 34 | Conquered 9, Unpaid 14, Unpopularity 11 | 181.92 | +1.39 ± 0.70 | 1 / 0 | Pass |
+| tax | 17 | 8 | 38 | Conquered 9, Unpaid 17, Unpopularity 12 | 178.84 | -1.69 ± 5.83 | 3 / 1 | More lost seats, lower mean cities |
+| defence | 14 | 11 | 34 | Conquered 9, Unpaid 14, Unpopularity 11 | 178.88 | -1.65 ± 2.82 | 2 / 3 | Fewer wins, lower mean cities |
+| combined | 18 | 8 | 36 | Conquered 9, Unpaid 18, Unpopularity 9 | 179.75 | -0.77 ± 6.45 | 5 / 2 | More lost seats, lower mean cities |
+
+
+| Arm | Cities at rounds 100 / 200 | Armies destroyed defending / attacking | Destroyed per 100 rounds | Towns stormed / defected / cascading |
+|---|---|---|---|---|
+| early-guard | 65.75 / 85.15 | 869 / 177 | 2.64 | 5,001 / 444 / 233 |
+| fleets | 65.75 / 85.15 | 859 / 180 | 2.62 | 4,929 / 445 / 233 |
+| tax | 65.37 / 87.39 | 807 / 180 | 2.63 | 4,768 / 309 / 187 |
+| defence | 65.51 / 84.55 | 879 / 183 | 2.72 | 4,743 / 388 / 179 |
+| combined | 65.17 / 86.96 | 821 / 182 | 2.66 | 4,825 / 280 / 160 |
+
+City snapshots carry early terminal counts forward. Cascade counts are included in defections. Each paired city error is one standard error.
+
+### Decisions in play
+
+| Arm | Decision | Enabled | Proposed | Eligible | Selected | Executed / games with execution | Mean forecast benefit / cost | Other observed dispositions |
+|---|---|---|---|---|---|---|---|---|
+| early-guard | fleet | No | 146 | 146 | 0 | 0 / 0 | — | same turn strait 501, idle fleet available 51 |
+| early-guard | tax | No | 1,320 | 840 | 0 | 0 / 0 | — | debt reserve 1,121 |
+| early-guard | defence | No | 3,095 | 769 | 0 | 0 / 0 | — | — |
+| fleets | fleet | Yes | 21 | 21 | 21 | 20 / 17 | 1.89 / 0.20 | changed situation 1, same turn strait 499, idle fleet available 51 |
+| fleets | tax | No | 1,312 | 834 | 0 | 0 / 0 | — | debt reserve 1,105 |
+| fleets | defence | No | 3,053 | 763 | 0 | 0 / 0 | — | — |
+| tax | fleet | No | 135 | 135 | 0 | 0 / 0 | — | same turn strait 463, idle fleet available 45 |
+| tax | tax | Yes | 1,330 | 891 | 891 | 205 / 61 | 1.25 / 0.40 | held low 686, debt reserve 968 |
+| tax | defence | No | 2,914 | 658 | 0 | 0 / 0 | — | — |
+| defence | fleet | No | 105 | 103 | 0 | 0 / 0 | — | same turn strait 552, idle fleet available 50 |
+| defence | tax | No | 1,188 | 719 | 0 | 0 / 0 | — | debt reserve 1,137 |
+| defence | defence | Yes | 2,761 | 638 | 638 | 116 / 57 | 0.57 / 0.27 | changed situation 12, no safe step 67, native action first 443 |
+| combined | fleet | Yes | 20 | 20 | 20 | 20 / 17 | 1.77 / 0.21 | same turn strait 509, idle fleet available 44 |
+| combined | tax | Yes | 1,268 | 867 | 866 | 195 / 58 | 1.33 / 0.41 | held low 671, debt reserve 1,036 |
+| combined | defence | Yes | 2,888 | 640 | 616 | 92 / 50 | 0.54 / 0.27 | changed situation 13, no safe step 90, native action first 421 |
+
+A tax execution is an accepted cut from the current rate. A hold at 10% appears separately. Forecast means are in estimated cities per selected proposal.
+
+### Fleet milestones and passenger waits
+
+| Arm | Ordered | Completed | First eligible passenger | Ready at port | First boarding | Gone before boarding | Gone after boarding | Orders with no observed boarding |
+|---|---|---|---|---|---|---|---|---|
+| early-guard | 967 | 930 | 908 | 827 | 509 | 346 | 431 | 458 |
+| fleets | 964 | 931 | 900 | 826 | 508 | 347 | 426 | 456 |
+| tax | 963 | 929 | 893 | 825 | 511 | 344 | 440 | 452 |
+| defence | 982 | 945 | 922 | 846 | 533 | 340 | 455 | 449 |
+| combined | 988 | 958 | 916 | 849 | 524 | 348 | 452 | 464 |
+
+
+| Arm | Mean order-to-milestone rounds in the same order | Construction waits | Position waits | Supply or repair waits | Other waits |
+|---|---|---|---|---|---|
+| early-guard | 12.00 / 12.04 / 15.16 / 28.71 | 424 | 569 | 1677 | 328 |
+| fleets | 12.00 / 12.53 / 15.20 / 29.19 | 399 | 536 | 1668 | 319 |
+| tax | 12.00 / 11.33 / 14.89 / 28.22 | 429 | 599 | 1531 | 265 |
+| defence | 12.00 / 12.01 / 14.91 / 29.13 | 394 | 550 | 1600 | 277 |
+| combined | 12.00 / 11.67 / 14.77 / 28.44 | 395 | 503 | 1472 | 251 |
+
+Each elapsed mean uses only fleets with that observed milestone. The passenger counts are observations of turns at the loading shore, with at most one reason per passenger per turn.
+
+### Nations and opening position
+
+Each nation cell gives changes in wins, lost seats and final cities, in that order. A positive lost-seat change means more collapses.
+
+| Nation | Control | fleets | tax | defence | combined |
+|---|---|---|---|---|---|
+| Ptolemaic | 8 / 0 / 331.80 | +0 / +0 / +0.00 | +0 / +0 / +0.00 | +0 / +0 / +0.20 | +1 / +0 / +1.50 |
+| Seleucid | 5 / 1 / 313.30 | +0 / +0 / +0.90 | +0 / +0 / +3.90 | +0 / -1 / +10.00 | +1 / -1 / +13.20 |
+| Carthage | 1 / 0 / 270.50 | +0 / +0 / +0.00 | +2 / +0 / -8.10 | +0 / +0 / +9.70 | +2 / +1 / -15.50 |
+| Rome | 0 / 1 / 223.40 | +1 / +0 / +2.30 | +0 / +2 / -15.10 | +0 / +2 / -39.40 | +0 / +1 / +3.00 |
+| Greece | 0 / 2 / 231.40 | +0 / +0 / +5.80 | +0 / -1 / +6.70 | +0 / -1 / +2.90 | +0 / -1 / -2.60 |
+| Macedonia | 1 / 2 / 203.40 | +0 / +0 / +1.80 | +0 / +0 / +2.40 | -1 / +0 / -4.30 | -1 / +0 / -3.00 |
+| Media | 0 / 4 / 126.10 | +0 / +0 / +0.00 | +0 / +2 / -0.80 | +0 / +0 / -2.00 | +0 / +1 / +4.40 |
+| Armenia | 0 / 5 / 102.80 | +0 / +0 / +0.00 | +0 / -1 / +12.70 | +0 / +0 / -0.20 | +0 / -1 / +11.40 |
+| Bithynia | 0 / 8 / 29.40 | +0 / +0 / +0.00 | +0 / +0 / +7.80 | +0 / +0 / -1.30 | +0 / +1 / -10.10 |
+| Thracia | 0 / 5 / 129.50 | +0 / +0 / +4.50 | +0 / -1 / -10.30 | +0 / +0 / +6.30 | +0 / -2 / +6.90 |
+| Numidia | 0 / 6 / 24.20 | +0 / +0 / +0.00 | +0 / +3 / -17.80 | +0 / +0 / +0.00 | +0 / +3 / -17.70 |
+
+
+| Opening stratum | Pairs per comparison | fleets | tax | defence | combined |
+|---|---|---|---|---|---|
+| towns < 20 | 60 | +0 / +0 / +1.05 ± 0.79 | +0 / +3 / -1.00 ± 7.56 | -1 / +0 / -0.25 ± 2.38 | -1 / +2 / -1.35 ± 8.00 |
+| towns >= 20 | 50 | +1 / +0 / +1.80 ± 1.23 | +2 / +1 / -2.52 ± 9.13 | +0 / +0 / -3.32 ± 5.54 | +4 / +0 / -0.08 ± 10.53 |
+| cash < 1000 | 70 | +0 / +0 / +1.73 ± 0.91 | +0 / +2 / +0.10 ± 7.60 | -1 / -1 / +0.20 ± 2.16 | -1 / +1 / -1.53 ± 7.93 |
+| cash >= 1000 | 40 | +1 / +0 / +0.80 ± 1.11 | +2 / +2 / -4.83 ± 9.04 | +0 / +1 / -4.88 ± 6.82 | +4 / +1 / +0.55 ± 11.17 |
+| unity < 700 | 70 | +0 / +0 / +0.96 ± 0.63 | +0 / +3 / +1.79 ± 7.03 | +0 / -2 / +1.37 ± 1.99 | +2 / +2 / +0.01 ± 6.79 |
+| unity >= 700 | 40 | +1 / +0 / +2.15 ± 1.59 | +2 / +1 / -7.78 ± 10.32 | -1 / +2 / -6.92 ± 6.92 | +1 / +0 / -2.15 ± 13.29 |
+
+Opening cells give the same three differences, with a paired standard error for cities. The fixed strata overlap and reflect starting nation.
+
+### First eligible situations
+
+The standalone switches are compared where the control and candidate first agreed on the eligible turn, towns, treasury and unity.
+
+| Arm | Control eligible games | Matches | Median turn / towns / cash / unity | Win flips gained / lost | Paired city change ± SE | Cities higher / lower / tied |
+|---|---|---|---|---|---|---|
+| fleets | 17 | 17 | 353.0 / 230.0 / 3,786.0 / 950.0 | 1 / 0 | +9.00 ± 4.18 | 11 / 4 / 2 |
+| tax | 64 | 64 | 45.0 / 30.0 / -3,093.5 / 750.0 | 3 / 1 | -2.91 ± 10.04 | 26 / 30 / 8 |
+| defence | 91 | 91 | 71.0 / 50.0 / -6,096.0 / 850.0 | 2 / 3 | -1.99 ± 3.42 | 13 / 16 / 62 |
+
+
+| Arm | Subsequent behaviour on those matched starts | Control | Candidate |
+|---|---|---|---|
+| fleets | Construction passenger-turns / first boardings | 124 / 144 | 99 / 143 |
+| tax | Towns stormed / defected | 3,436 / 384 | 3,203 / 249 |
+| defence | Towns stormed / defected | 4,820 / 395 | 4,562 / 339 |
+
+These behaviour counts use the full campaigns on those starts. The strategies can encounter different later opportunities.
+
+## Confirmation
+
+The [frozen confirmation plan](../../experiments/issue-17-confirmation.json) compares only fleets and the early-pay Guard control on the original reserve. Both profiles are identical to the development profiles.
