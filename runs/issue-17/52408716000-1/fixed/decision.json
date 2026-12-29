@@ -1,0 +1,81 @@
+{
+  "policy": "non-regression",
+  "review": [
+    "more lost seats",
+    "lower mean cities"
+  ],
+  "behaviourReviewRequired": true,
+  "pairs": 110,
+  "wonBoth": 13,
+  "gained": 5,
+  "lost": 2,
+  "neither": 90,
+  "cityDelta": -0.7727272727272727,
+  "lower": -14.376842354657743,
+  "passed": false,
+  "control": "early-guard",
+  "candidate": "combined",
+  "comparisons": {
+    "combined": {
+      "policy": "non-regression",
+      "review": [
+        "more lost seats",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 110,
+      "wonBoth": 13,
+      "gained": 5,
+      "lost": 2,
+      "neither": 90,
+      "cityDelta": -0.7727272727272727,
+      "lower": null,
+      "passed": false
+    },
+    "defence": {
+      "policy": "non-regression",
+      "review": [
+        "fewer wins",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 110,
+      "wonBoth": 12,
+      "gained": 2,
+      "lost": 3,
+      "neither": 93,
+      "cityDelta": -1.6454545454545455,
+      "lower": null,
+      "passed": false
+    },
+    "fleets": {
+      "policy": "non-regression",
+      "review": [],
+      "behaviourReviewRequired": true,
+      "pairs": 110,
+      "wonBoth": 15,
+      "gained": 1,
+      "lost": 0,
+      "neither": 94,
+      "cityDelta": 1.3909090909090909,
+      "lower": null,
+      "passed": true
+    },
+    "tax": {
+      "policy": "non-regression",
+      "review": [
+        "more lost seats",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 110,
+      "wonBoth": 14,
+      "gained": 3,
+      "lost": 1,
+      "neither": 92,
+      "cityDelta": -1.690909090909091,
+      "lower": null,
+      "passed": false
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "engine": "5d153a74391c5d6099d90db4b591c0542db7ad42",
+  "scenario": "classical-mediterranean",
+  "information": "player",
+  "general": "focus-v3",
+  "computer": "formula",
+  "repeat": "on",
+  "fixed": true,
+  "control": "early-guard",
+  "candidate": "combined",
+  "arms": [
+    "early-guard",
+    "fleets",
+    "tax",
+    "defence",
+    "combined"
+  ],
+  "profiles": {
+    "early-guard": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeMercenaryPay": true,
+      "observeRecovery": true,
+      "earlyPayments": true,
+      "observeCouncil": true
+    },
+    "fleets": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeMercenaryPay": true,
+      "observeRecovery": true,
+      "earlyPayments": true,
+      "observeCouncil": true,
+      "councilFleets": true
+    },
+    "tax": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeMercenaryPay": true,
+      "observeRecovery": true,
+      "earlyPayments": true,
+      "observeCouncil": true,
+      "councilTax": true
+    },
+    "defence": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeMercenaryPay": true,
+      "observeRecovery": true,
+      "earlyPayments": true,
+      "observeCouncil": true,
+      "councilDefence": true
+    },
+    "combined": {
+      "localPayments": true,
+      "siegeProjection": true,
+      "protectRecruiters": true,
+      "protectFerries": true,
+      "observeMercenaryPay": true,
+      "observeRecovery": true,
+      "earlyPayments": true,
+      "observeCouncil": true,
+      "councilFleets": true,
+      "councilTax": true,
+      "councilDefence": true
+    }
+  },
+  "evidence": "Issue 15 established the independent early-pay baseline with Guard and current recruiting. Issue 17 separates town-side decisions involving mobilization and cash, vulnerable towns, and fleets timed to future demand.",
+  "prediction": "Preparing fleets shortly before they are needed reduces passenger wait. Temporary tax relief protects exposed towns when the reserve permits. Safe intercepts reduce town losses and cascades at the cost of delayed conquest. The combined profile selects one intervention on expected net city benefit.",
+  "counterexample": "Retain routine strait crossings, planned taxes when relief would jeopardize the debt reserve, and ordinary field orders if there is no reachable safe intercept with a better objective.",
+  "seeds": {
+    "ptolemaic": [1025880980, 1564841735, 2139699190, 1365048845, 1711023572, 1317140630, 1468846867, 1444870293, 1370652500, 2083795805],
+    "seleucid": [1026383164, 1934701311, 1550819909, 1766905438, 1197391744, 1168917209, 2142135491, 1688835999, 1589057246, 1610831409],
+    "carthage": [1602965526, 1576753506, 1973902060, 1984481496, 1050521276, 1700943301, 1296597070, 1861558143, 1890070993, 1699478516],
+    "rome": [1013546990, 1407659798, 1533232428, 2123154945, 1646692949, 1381730078, 1190332309, 1168178528, 1657803581, 2073564568],
+    "greece": [1170414469, 2026556213, 1195289659, 1765265235, 1044868703, 2132304581, 1864998683, 1332627730, 1636923675, 1078414360],
+    "macedonia": [1543364403, 2103860687, 1323263385, 1031729931, 1219544140, 1619655050, 1056199059, 1046407943, 1643951323, 1599579253],
+    "media": [1209473642, 1508154792, 1148346435, 1982285470, 1473856633, 1551588674, 1055488210, 1012611718, 1480651287, 1239244544],
+    "armenia": [2020254732, 1968689374, 1922267376, 1123941030, 1531431298, 1684153030, 1799779957, 1616868445, 1348507406, 2019188812],
+    "bithynia": [1788839862, 1179378848, 1127614595, 2064783959, 1226915027, 1326660329, 1955512040, 1247710022, 1749312544, 1697298462],
+    "thracia": [1286099286, 1397516599, 1285255274, 1416252355, 1243977812, 1147679703, 1662847278, 2042778786, 1471275416, 1121998781],
+    "numidia": [1468808434, 1280320370, 1262186815, 1250006136, 1466206091, 1663174177, 1546997932, 1955410392, 1555093865, 1655835971]
+  }
+}
