@@ -70,7 +70,15 @@ internal static class OpeningProbe
         var formula = AtFirstTurn(false);
         var focus = AtFirstTurn(true);
         var before = focus.Session.State.NationById(seat)!;
-        var view = Reads(focus.Session, seat).Nation("", seat)!;
+        var snapshot = Snapshot(focus.Session);
+        var view = ReadViews.Nation(snapshot, seat)!;
+        var allowed = focus.Session.State.Cities.Where(c => c.Owner == seat)
+            .Select(c => PlanViews.CityOrders(snapshot, seat, c.Id).Value)
+            .Where(o => o is not null).SelectMany(o => o!.Recruit)
+            .Where(q => q.Refusal is null && q.MaxTroops > 0)
+            .Select(q => q.UnitTypeId).Distinct(StringComparer.Ordinal).Order(StringComparer.Ordinal).ToArray();
+        var openBattle = tactical.OpenTacticalBattle;
+        var openingPair = openBattle is null ? null : $"{openBattle.AttackerArmyId}/{openBattle.DefenderArmyId}";
         var formulaHash = GameStateHash.Compute(formula.Session.State);
         var normalHash = GameStateHash.Compute(normal.State);
         return new
@@ -80,17 +88,19 @@ internal static class OpeningProbe
             cities = focus.Session.State.CountCitiesOwnedBy(seat), initialCities = world.Cities.Count(c => c.Owner == seat),
             treasury = before.Treasury, unity = before.Unity, firstRound = focus.Session.State.Calendar.TurnIndex,
             initialTurn = focus.Steps == 0 ? seat : focus.First,
-            fieldAttacksBeforeTurn = focus.Battles, normalTacticalPause = tactical.OpenTacticalBattle is not null,
+            fieldAttacksBeforeTurn = focus.Battles, normalTacticalPause = openBattle is not null,
+            normalFirstAttack = openingPair, focusFirstAttack = focus.FirstBattle,
+            firstAttackAgrees = openingPair == focus.FirstBattle,
             formulaParity = formulaHash == normalHash,
             focusMatchesFormula = GameStateHash.Compute(focus.Session.State) == formulaHash,
             focusHash = GameStateHash.Compute(focus.Session.State), normalHash, formulaHash,
             armyCount = focus.Session.State.Armies.Count(a => a.Nation == seat),
             mercenaryTroops = focus.Session.State.Armies.Where(a => a.Nation == seat).SelectMany(a => a.Units)
                 .Where(u => u.IsMercenary).Sum(u => u.Troops),
-            availableOffers = view.Mercenaries.Count, debtLimit = view.DebtLimit
+            availableOffers = view.Mercenaries.Count, debtLimit = view.DebtLimit, availableStandingTypes = allowed
         };
 
-        (GameSession Session, int Steps, int Battles, string First) AtFirstTurn(bool focused)
+        (GameSession Session, int Steps, int Battles, string First, string? FirstBattle) AtFirstTurn(bool focused)
         {
             var watch = new GameSession(world, rules, observer, seed)
             {
@@ -100,23 +110,29 @@ internal static class OpeningProbe
             watch.SetObserverStrategist(seat, _ => throw new InvalidOperationException("The opening audit does not play the seat."));
             var first = watch.State.ActiveNationId;
             int steps = 0, battles = 0;
+            string? firstBattle = null;
             while (watch.State.ActiveNationId != seat && !watch.IsGameOver)
             {
                 if (++steps > 4 * observer.Seats.Count)
                     throw new InvalidOperationException($"Opening did not reach {scenario.Id}/{seat}.");
                 var result = watch.Submit("observer-step");
                 battles += result.ObserverBattles.Count;
+                if (firstBattle is null && result.ObserverBattles.FirstOrDefault()?.Report is { } report)
+                    firstBattle = report.WinnerSide == 0 ? $"{report.WinnerArmyId}/{report.LoserArmyId}"
+                        : $"{report.LoserArmyId}/{report.WinnerArmyId}";
             }
-            return (watch, steps, battles, first);
+            return (watch, steps, battles, first, firstBattle);
         }
     }
 
     private static StrategistReads Reads(GameSession session, string seat)
     {
-        var state = session.State;
-        var snapshot = new CampaignSnapshot("opening-audit", 0, state, session.World, session.Ruleset,
-            state.ActiveNationId, session.IsGameOver, null, new Dictionary<string, PendingPeaceOffer>(), null,
-            new Dictionary<string, SeatState>());
+        var snapshot = Snapshot(session);
         return new StrategistReads(() => snapshot, seat, playerReports: true);
     }
+
+    private static CampaignSnapshot Snapshot(GameSession session) =>
+        new("opening-audit", 0, session.State, session.World, session.Ruleset, session.State.ActiveNationId,
+            session.IsGameOver, null, new Dictionary<string, PendingPeaceOffer>(), null,
+            new Dictionary<string, SeatState>());
 }
