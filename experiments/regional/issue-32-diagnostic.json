@@ -1,0 +1,8 @@
+{
+  "engine": "ff613523bd0bed2e12902b7e027a9e42e82729f2",
+  "candidate_engine": "6b3194cb34d0a6107a3451d985808df4b432cf26",
+  "data_tree": "ba6962449d87a4f96fa76298bda1add0c83f18c4",
+  "fleet_receipts": true,
+  "verify_all": true,
+  "seeds": {"classical-mediterranean": {"ptolemaic": [31181970]}}
+}
