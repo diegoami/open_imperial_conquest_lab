@@ -1,0 +1,42 @@
+{
+  "engine": "1f7b3c63a423e7042028add4e2bc07492be63f96",
+  "data_tree": "ba6962449d87a4f96fa76298bda1add0c83f18c4",
+  "opening_inventory": "eaca40ec5a6ffa62ce77bc7cb4f77bd22f290e312c94c61acc30a7a97a5b59ef",
+  "seeds": {
+    "classical-mediterranean": {
+      "ptolemaic": [
+        168160823
+      ]
+    },
+    "example-classical-improved": {
+      "ptolemaic": [
+        700432763
+      ]
+    },
+    "mediterranean-431bc": {
+      "athens": [
+        1013004516
+      ]
+    },
+    "near-east-1350bc": {
+      "egypt": [
+        2089407594
+      ]
+    },
+    "india-325bc": {
+      "magadha": [
+        684202560
+      ]
+    },
+    "china-230bc": {
+      "qin": [
+        802697460
+      ]
+    },
+    "italy-500bc-barbarians": {
+      "rome": [
+        1895550115
+      ]
+    }
+  }
+}
