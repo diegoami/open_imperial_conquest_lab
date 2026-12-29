@@ -1,0 +1,7 @@
+# Issue 26 · Service after docking
+
+[Request](https://github.com/diegoami/open_imperial_conquest_lab/issues/26) · [Development seeds](development.json) · [Sealed confirmation seeds](confirmation.json)
+
+Follow [#23](../issue-23/README.md) with one change to current scheduling. All planning and construction, the ordinary dock order and passenger selection remain unchanged. After the ordinary dock attempt, re-read an empty assigned long-route ship. If a safe approaching passenger is still beyond boarding range and the ship is already at or next to a home port, service it before the next turn. No extra movement or detour. Exclude straits, strike missions, ships with cargo, ships needing neither service and any passenger within seven march cost. Require enough estimated travel slack for the return and ordinary credit reserve for repairs. Use the existing orders. Measure actual changes, not just accepted requests.
+
+Six fresh starts per nation on eleven nations. Confirmation uses forty separate starts per nation only if development qualifies. The pre-assignment opportunity definition, 20-round window and treatment of unfinished trips are unchanged from #23. Compare the first common opportunity separately. Require positive measured service, strictly fewer repair plus supply waits per opportunity, no lower on-time landing rate, no fewer wins or total cities and no more seats lost. No minimum gain. Replay all wins, report per nation and review any concentrated harm. These are development and conditional confirmation criteria. No change to live play.
