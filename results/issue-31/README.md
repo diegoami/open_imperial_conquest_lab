@@ -1,0 +1,15 @@
+# Issue #31 · Early mercenary pay on the released scenario catalog
+
+[Issue #29](../issue-29/README.md) verified all 289 opening seats. The pinned release has mercenary offers or starting mercenaries in the two desktop Classical scenarios. Neither source of mercenaries exists in the other 18 public choices. Their 257 seats are ineligible for a scored early-pay comparison under the pinned data. Restock returns without drawing when the world has no templates. Standing recruitment does not create mercenary units. [Data issue #2198](https://github.com/diegoami/imperial_conquest_2/issues/2198)
+
+The development grid compares the exact issue #15 post-march purse addition against quarterly pay in the two eligible scenarios only. It visits underfunded mercenary armies beside eligible towns, reuses the ordinary transfer order, and caps the purse goal at one quarter of wages plus 20 with a 1,000-talent maximum. It keeps the release's Guard, regular payday, recruitment, hiring, taxes, defence and fleet behavior. Both arms use the same release and player information. The observer separately counts transfers that cross a projected national credit reserve. This receipt does not change order eligibility. The live pull request has an additional reserve check and is separate from the issue #15 policy tested here. [Live pay proposal](https://github.com/diegoami/imperial_conquest_2/pull/2288)
+
+[Development](../../experiments/regional/issue-31.json) uses four fresh paired starts per seat, for 128 pairs across the 32 eligible seats. [Confirmation](../../experiments/regional/issue-31-confirmation.json) reserves ten independent starts per seat, for 320 pairs. Advance unchanged only after actual accepted early transfers, lower mercenary desertions per played round and the campaign check for wins, lost seats and final cities. Apply the same rules on confirmation and review each scenario separately for harm. Replay every win.
+
+The [preflight](../../experiments/regional/issue-31-diagnostic.json) retains Rome in Italy at seed 500 as a no-op check and the recorded Macedonia opening as a known local funding opportunity. These seeds do not enter either scored grid. Record purse desertion, projected treasury pressure, and national payroll, conquest and unpopularity as separate events.
+
+## Diagnostic observations
+
+Rome in Italy produced no purse activity in either arm. Both runs ended at round 61 with 12 towns, reported the national payroll fall, and reproduced the #29 terminal hash in 734 replayed seat steps each.
+
+Classical Macedonia at seed 770287591 provided both a usable town visit and a cash-pressure case. The first early transfer, for 335 talents on round six, crossed the lab's projected payroll reserve and the existing game order accepted it. This demonstrates why the observation and the live proposal's additional reserve check matter. On this single start the released seat fell unpaid at round 58 and the early-pay seat fell to unpopularity at round 200. Both journals replayed. The outcome cannot establish whether the transfer caused either fall.
