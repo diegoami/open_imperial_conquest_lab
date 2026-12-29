@@ -20,6 +20,7 @@ DEFAULTS = dict(
     observeCouncil=False,
     observeCrossings=False,
     rendezvous=False,
+    serviceOnArrival=False,
     observeRecruitment=False,
     recoverFieldArmies=False,
     observeRecovery=False,

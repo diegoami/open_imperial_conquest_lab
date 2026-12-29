@@ -9,7 +9,7 @@ public sealed partial class Strategist
         bool heavyInfantrySchedule, bool observeRecruitment, bool recoverFieldArmies, bool observeRecovery,
         string archerReplacement, bool budgetAwareRecruitment, bool earlyPayments, bool observeMercenaryPay,
         bool fieldStrengthOverride, bool observeFieldOverride,
-        bool councilFleets, bool councilTax, bool councilDefence, bool observeCouncil, bool observeCrossings, bool rendezvous);
+        bool councilFleets, bool councilTax, bool councilDefence, bool observeCouncil, bool observeCrossings, bool rendezvous, bool serviceOnArrival);
 
     private readonly Policy _policy = System.Text.Json.JsonSerializer.Deserialize<Policy>(
         Environment.GetEnvironmentVariable("LAB_POLICY") ?? throw new InvalidOperationException("Missing lab policy"))
@@ -849,6 +849,8 @@ public sealed partial class Strategist
             TripLog("expense", $"{verb},{treasury - Status().You.Treasury}");
             if (verb == "order-fleet") _keels[args["new_fleet_id"]!.ToString()] = _turn;
         }
+        if (verb == "embark-army" && _trips.ContainsKey(args["army_id"]!.ToString()))
+            TripLog("choice", "boarding");
         if (verb != "disembark-army" || !_trips.TryGetValue(args["army_id"]!.ToString(), out var trip)) return;
         int tile = _map.At(args["x"]!.GetValue<int>(), args["y"]!.GetValue<int>());
         EndTrip(trip, _map.Landmass(tile) == trip.Route.To ? "landed" : "abandoned");
@@ -992,5 +994,41 @@ public sealed partial class Strategist
         }
         TripLog("choice", "wait");
         return true;
+    }
+
+    private void ServiceAtDock(Route route, string id, List<Stack> passengers, int[] march)
+    {
+        if (!_policy.serviceOnArrival || route.Board == route.Land || route.Target != null
+            || passengers.Count == 0 || Unity < settings.HoldUnity) return;
+        var first = passengers.MinBy(a => march[a.Tile])!;
+        int distance = march[first.Tile];
+        if (distance <= 7 || Threatened(first.Tile, first)) return;
+
+        // Dock may have moved or lost the ship. Never add a new trip to a port.
+        FleetRow? Read() => _seat.Reads.Fleets(_seat.Token, Me).FirstOrDefault(f => f.Id == id);
+        if (Read() is not { UnderConstruction: false, CarriedArmyId: null } ship) return;
+        int tile = _map.At(ship.X, ship.Y);
+        var town = Homes.Where(c => _map.Distance(tile, Tile(c)) <= 1)
+            .OrderBy(c => c.Id, StringComparer.Ordinal).FirstOrDefault();
+        if (town == null) return;
+        var lane = _map.LaneTo(route.Board);
+        int back = _map.IsSea(tile) ? lane[tile] :
+            _map.Near(tile).Where(_map.IsSea).Select(x => lane[x]).DefaultIfEmpty(Geography.Far).Min();
+        int approach = (Math.Max(0, distance + 1 - first.Moves) + 7) / 8;
+        if (back >= Geography.Far || (back + 15) / 16 > approach) return;
+        int room = ship.Ships * 8 - ship.SupplyTons;
+        int points = 100 - ship.ConditionPercent;
+        if (room <= 100 && points <= 15) return;
+        TripLog("choice", "service-window");
+        if (room > 100)
+            Order("buy-fleet-supply", ("fleet_id", id), ("city_id", town.Id), ("tons", room));
+        int available = Math.Min(Spare, Status().You.Treasury - _floor + 2 * Math.Min(0, Net));
+        if (points > 15 && available >= ship.Ships * points / 5)
+            Order("repair-fleet", ("fleet_id", id), ("points", points));
+        if (Read() is not { } after) return;
+        if (after.SupplyTons > ship.SupplyTons) TripLog("choice", "supplied");
+        if (after.ConditionPercent > ship.ConditionPercent) TripLog("choice", "repaired");
+        if (after.ConditionPercent > ship.ConditionPercent || after.SupplyTons > ship.SupplyTons)
+            TripLog("choice", "serviced");
     }
 }

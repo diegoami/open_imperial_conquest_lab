@@ -70,3 +70,5 @@ For experiments with fresh confirmation seeds use the same commands for run and 
 ## Passenger scheduling (#23)
 
 `observeCrossings` records pre-assignment opportunities, wait reasons, disembarkations and treasury charges for each arm. `rendezvous` enables passenger-specific timing for ordinary long ferry routes. Both default off. Use the profiles in the [frozen development grid](results/issue-23/development.json) to compare against early Guard and the independent #17 fleet benchmark.
+
+`serviceOnArrival` (#26, default off) checks an assigned empty long-route ferry after normal docking and services it during passenger approach when there is time to return. It adds no movement order.
