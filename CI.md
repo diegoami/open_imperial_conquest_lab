@@ -33,3 +33,9 @@ For data-dependent campaigns use [the private workflow](.github/workflows/openic
 ## Fixed comparisons with several arms
 
 A fixed plan plays every listed arm on every seed. The control and candidate determine the primary campaign check. Other arms are diagnostic. Automatic pushes allocate four to sixteen shards, targeting at most 120 campaigns each up to that limit. The limit on concurrent workers remains eight. Manual runs use the requested shard count. See [the Guard component study](results/issue-6/README.md).
+
+## Released regional campaigns
+
+[Regional campaigns](https://github.com/diegoami/open_imperial_conquest_lab/actions/workflows/regional.yml) runs a committed plan from `experiments/regional/` on main. These trials use the released Strategist and its native Guard. The separate adapter adds receipts to the experiment executable. The regular Paired campaigns workflow still uses the original lab adapter.
+
+The plan pins the game commit and its data tree. Each campaign records scenario, rules, seat, seed, policy and the digests of the scenario, rules and world inputs. All wins get a second run with order replay. The tables record failures and timeouts explicitly. Permanent records appear under `runs/regional/PLAN/RUN_ID-ATTEMPT` on the results branch.
