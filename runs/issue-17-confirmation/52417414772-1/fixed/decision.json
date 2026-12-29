@@ -1,0 +1,15 @@
+{
+  "policy": "non-regression",
+  "review": [],
+  "behaviourReviewRequired": true,
+  "pairs": 440,
+  "wonBoth": 64,
+  "gained": 5,
+  "lost": 0,
+  "neither": 371,
+  "cityDelta": 1.259090909090909,
+  "lower": -0.19768736445176294,
+  "passed": true,
+  "control": "early-guard",
+  "candidate": "fleets"
+}
