@@ -26,7 +26,8 @@ def compare(rows):
         fleet = Counter()
         for row in games:
             finish = row["ending"]
-            assert (finish["winner"] == row["seat"]) <= bool(row["replays"])
+            if finish["winner"] == row["seat"]:
+                assert row["replays"] > 0
             assert row["fleet"].get("opportunities", 0) == len(row["crossings"])
             assert row["fleet"].get("onTime", 0) == sum(map(landing, row["crossings"]))
             fleet.update(row["fleet"])
