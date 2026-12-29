@@ -14,6 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       engine: ${{ steps.freeze.outputs.engine }}
+      early_pay: ${{ steps.freeze.outputs.early_pay }}
       matrix: ${{ steps.freeze.outputs.matrix }}
       shards: ${{ steps.freeze.outputs.shards }}
     steps:
@@ -42,6 +43,7 @@ jobs:
       PLAN: ${{ inputs.experiment }}
       SHARD: ${{ matrix.shard }}
       SHARDS: ${{ needs.plan.outputs.shards }}
+      EARLY_PAY: ${{ needs.plan.outputs.early_pay }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -59,7 +61,9 @@ jobs:
           path: work/source
           persist-credentials: false
       - run: |
-          python regional/prepare.py work/source
+          options=()
+          [[ "$EARLY_PAY" != true ]] || options+=(--early-pay)
+          python regional/prepare.py work/source "${options[@]}"
           dotnet build work/source/tools/Experiments -c Release -o "$PWD/work/source/rendered/regional" -v q
       - run: |
           python regional/runner.py run "$PLAN" --source work/source --output work/cells --shard "$SHARD" --shards "$SHARDS"

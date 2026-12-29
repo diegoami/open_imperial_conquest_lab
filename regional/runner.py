@@ -1,6 +1,7 @@
 """Public scenario trials against a pinned release, with independent victory replays."""
 import argparse
-from collections import defaultdict
+import os
+from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 import json
@@ -19,7 +20,7 @@ def read_plan(path):
     for name in ("engine", "data_tree"):
         if not re.fullmatch(r"[a-f0-9]{40}", spec[name]):
             raise ValueError(f"{name} must be pinned")
-    if type(spec.get("inventory", False)) is not bool or type(spec.get("verify_all", False)) is not bool:
+    if any(type(spec.get(flag, False)) is not bool for flag in ("inventory", "verify_all", "early_pay_trial")):
         raise ValueError("Invalid trial mode")
     seeds = []
     for scenario, seats in spec["seeds"].items():
@@ -35,8 +36,9 @@ def read_plan(path):
 
 
 def cells(spec):
-    return [(scenario, seat, seed, "released") for scenario, seats in spec["seeds"].items()
-            for seat, seeds in seats.items() for seed in seeds]
+    policies = ("released", "early-pay") if spec.get("early_pay_trial") else ("released",)
+    return [(scenario, seat, seed, policy) for scenario, seats in spec["seeds"].items()
+            for seat, seeds in seats.items() for seed in seeds for policy in policies]
 
 
 def git(cwd, *args):
@@ -64,12 +66,13 @@ def run_cell(cell, spec, source, root, receipt):
         out = folder / f"{name}.jsonl"
         with (folder / f"{name}.log").open("w") as log:
             subprocess.run(command + ["--out", str(out), *extra], cwd=source, check=True,
-                           stdout=log, stderr=subprocess.STDOUT, timeout=1200)
+                           stdout=log, stderr=subprocess.STDOUT, timeout=1200,
+                           env=dict(os.environ, LAB_REGIONAL_POLICY=policy, LAB_REGIONAL_NATION=seat))
         lines = out.read_text().splitlines()
         head, ending = json.loads(lines[0]), json.loads(lines[-1])
         if (head["scenario"], head["nation"], head["seed"], head["policy"]) != cell:
             raise ValueError("Incorrect campaign identity")
-        if (head["engine"]["commit"] != spec["engine"] or head["engine"]["modified"]
+        if (head["engine"]["commit"] != spec["engine"] or head["engine"]["modified"] != spec.get("early_pay_trial", False)
                 or head["strategist"] != "3" or not head["guard"] or head["battles"] != "focus-v3"
                 or head["information"] != "player" or head["battleInformation"] != "player"
                 or head["computerBattles"] != "formula" or not head["repeatTurn"] or head["mapPeace"] != "auto"):
@@ -91,6 +94,16 @@ def run_cell(cell, spec, source, root, receipt):
                 raise ValueError("Incomplete or divergent order journal")
             row["replays"] = len(lines) - 2
             row["orderJournal"] = digest(journal)
+        if spec.get("early_pay_trial"):
+            metrics = Counter()
+            for line in (folder / "primary.log").read_text().splitlines():
+                if line.startswith("payprobe,"):
+                    _, _, _, event, amount = line.split(",")
+                    metrics[event] += 1
+                    metrics[event + "-amount"] += int(amount)
+            if metrics["needed"] != (metrics["accepted"] + metrics["refused"] if policy == "early-pay" else metrics["needed"]):
+                raise ValueError("Incomplete payment receipts")
+            row["payments"] = dict(metrics)
         row["status"] = "complete"
     except subprocess.TimeoutExpired:
         row["status"] = "timeout"
@@ -128,13 +141,13 @@ def report(spec, plan, artifacts, output):
         (output / "openings.jsonl").write_bytes(probes[0].read_bytes())
     groups = defaultdict(list)
     for r in rows:
-        groups[(r["scenario"], "All seats")].append(r)
-        groups[(r["scenario"], r["seat"])].append(r)
+        groups[(r["scenario"], r["policy"], "All seats")].append(r)
+        groups[(r["scenario"], r["policy"], r["seat"])].append(r)
     lines = ["# Released Strategist", "",
              f"{len(rows)} planned games, {sum(r['status'] == 'complete' for r in rows)} complete, "
              f"{sum(r['replays'] > 0 for r in rows)} verified order replays.", "",
-             "| Scenario | Seat | Complete / planned | Wins | Near wins | Lost seats | Mean final cities | Map share | Mean rounds |",
-             "|---|---|---:|---:|---:|---:|---:|---:|---:|"]
+             "| Scenario | Policy | Seat | Complete / planned | Wins | Near wins | Lost seats | Mean final cities | Map share | Mean rounds |",
+             "|---|---|---|---:|---:|---:|---:|---:|---:|---:|"]
 
     def near(r):
         end = r["ending"]
@@ -144,7 +157,7 @@ def report(spec, plan, artifacts, output):
             return end["wars"] > 0 and 0 < end["hostileTowns"] <= max(1, end["totalCities"] // 10)
         return end["cities"] * 10 >= end["totalCities"] * 9
 
-    for (scenario, seat), group in groups.items():
+    for (scenario, policy, seat), group in groups.items():
         finished = [r for r in group if r["status"] == "complete"]
         n = len(finished)
         wins = sum(r["ending"]["winner"] == r["seat"] for r in finished)
@@ -153,7 +166,7 @@ def report(spec, plan, artifacts, output):
         cities = f"{mean(r['ending']['cities'] for r in finished):.2f}" if n else "—"
         share = f"{mean(r['ending']['cities'] / r['ending']['totalCities'] for r in finished):.1%}" if n else "—"
         rounds = f"{mean(r['ending']['round'] for r in finished):.1f}" if n else "—"
-        lines.append(f"| {scenario} | {seat} | {n}/{len(group)} | {wins} | {close} | {falls} | {cities} | {share} | {rounds} |")
+        lines.append(f"| {scenario} | {policy} | {seat} | {n}/{len(group)} | {wins} | {close} | {falls} | {cities} | {share} | {rounds} |")
     failures = [r for r in rows if r["status"] != "complete"]
     if failures:
         lines += ["", "## Campaigns with no verified result", ""]
@@ -181,6 +194,7 @@ def main():
         total = len(cells(spec))
         count = min(16, total, max(8, (total + 19) // 20))
         print(f"engine={spec['engine']}")
+        print(f"early_pay={str(spec.get('early_pay_trial', False)).lower()}")
         print(f"matrix={json.dumps(list(range(count)))}")
         print(f"shards={count}")
         return
@@ -193,11 +207,17 @@ def main():
     root = args.output.resolve()
     root.mkdir(parents=True, exist_ok=False)
     engine, data = git(source, "rev-parse", "HEAD"), git(source, "rev-parse", "HEAD:data")
-    if (engine, data) != (spec["engine"], spec["data_tree"]) or git(source, "status", "--porcelain", "--", "src", "data"):
+    status = subprocess.check_output(["git", "-C", str(source), "status", "--porcelain", "--", "src", "data"], text=True)
+    touched = {line[3:] for line in status.splitlines()}
+    allowed = {"src/IC2.Strategist/Strategist.cs", "src/IC2.Strategist/LabEarlyPayProbe.cs",
+               "src/IC2.Engine/Economy/QuarterlyEconomySystem.cs"} if spec.get("early_pay_trial") else set()
+    if (engine, data) != (spec["engine"], spec["data_tree"]) or touched != allowed:
         raise ValueError("Incorrect source tree or tracked game changes")
     receipt = dict(engine=engine, data=data, plan=digest(args.plan), lab=git(Path.cwd(), "rev-parse", "HEAD"),
                    adapter=digest(Path(__file__).with_name("prepare.py")),
                    probe=digest(Path(__file__).with_name("OpeningProbe.cs")))
+    if spec.get("early_pay_trial"):
+        receipt["pay_probe"] = digest(Path(__file__).with_name("EarlyPayProbe.cs"))
     if args.shard == 0 and spec.get("inventory"):
         subprocess.run(["dotnet", "rendered/regional/IC2.Experiments.dll", "regional-openings",
                         "--out", str(root / "openings.jsonl")], cwd=source, check=True, timeout=1200)
