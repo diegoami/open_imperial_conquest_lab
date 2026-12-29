@@ -2,6 +2,12 @@
 
 [Experiment issue](https://github.com/diegoami/open_imperial_conquest_lab/issues/17) · [Frozen development grid](../../experiments/issue-17.json) · [Reserved seed pairs](holdout-seeds.json) · [Baseline result](../issue-15/README.md)
 
+## Result
+
+Fleet preparation alone passed both development and confirmation. On 440 fresh pairs across all 11 nations, wins rose **64 to 69**, lost seats fell **129 to 127**, and paired final cities rose **1.26 ± 0.69**. Tax relief, town defence and the combined profile failed the development campaign check. The two grids produced 1,430 complete games and 213 verified winning replays. Guard, early pay, current recruitment and mercenary hiring were fixed.
+
+The fleet policy produced more first boardings. It shifted the type of waiting and total observed passenger waiting rose. Keep the fleet policy as a lab candidate. The timings give mixed evidence for its intended wait reduction. The campaign check measures observed non-regression and does not establish stronger play. [Development records](https://github.com/diegoami/open_imperial_conquest_lab/tree/results/runs/issue-17/52408716000-1/fixed) · [Confirmation records](https://github.com/diegoami/open_imperial_conquest_lab/tree/results/runs/issue-17-confirmation/52417414772-1/fixed)
+
 ## Plan before play
 
 Compare the exact early mercenary pay arm of issue #15, three profiles that each add one decision, and a profile that adds all three. Every arm uses full Guard, local payments, current standing recruitment and mercenary hiring, and recovery off. Use the pinned classical remake, player information, the human seat, Focus v3, formula for combat between other nations and repeated interrupted turns. Replay every win.
@@ -168,3 +174,99 @@ These behaviour counts use the full campaigns on those starts. The strategies ca
 ## Confirmation
 
 The [frozen confirmation plan](../../experiments/issue-17-confirmation.json) compares only fleets and the early-pay Guard control on the original reserve. Both profiles are identical to the development profiles.
+
+The reserved 440 starts yielded **five new wins and zero lost wins**. Greece had two wins added, and Ptolemaic, Macedonia and Bithynia each added one. No nation had more lost seats in the aggregate. Ptolemaic finished 0.17 cities lower on average, the only national city decrease. Across all pairs the point estimate was positive, and the lab's reported lower bound was −0.20 cities. [Verified confirmation records](https://github.com/diegoami/open_imperial_conquest_lab/tree/results/runs/issue-17-confirmation/52417414772-1/fixed) · [Actions run](https://github.com/diegoami/open_imperial_conquest_lab/actions/runs/52417414772)
+
+The first eligible records matched in both arms on all 69 relevant starts. The fleet profile placed 79 early orders in 68 games. The 371 starts without an eligible decision had identical terminal state hashes. The median first opportunity was round 334 with 222 towns and 950 unity, which describes where this fleet rule operated.
+
+On the 69 matched starts, construction waits fell **429 to 413** passenger-turns and positioning waits fell **771 to 720**. Construction waiting fell in 23 pairs, rose in 23 and tied in 23, a change of **−0.23 ± 0.56** passenger-turns per matched start. Supply or repair waits rose by 258 across the full grid, and total observed waiting rose **11,549 to 11,661**. First boardings rose **537 to 590** on the matched starts, or **+0.77 ± 0.35** per start. Across both grids, the observed fleet counts include subsequent route choices and differing campaign lengths. The forecast of earlier fleet availability should therefore be evaluated with both passenger wait and observed use.
+
+The analysis independently checked the full paired grid, policy receipts, terminal hashes and counts of replayed wins. All six archived files for each run match its Actions artifact byte for byte.
+
+The grid contains **880 games** with **133 winning replays** across 441,315 verified steps.
+
+| Arm | Wins | Near wins | Lost seats | Loss causes | Final cities | Paired city change ± SE | Win flips gained / lost | Campaign check |
+|---|---|---|---|---|---|---|---|---|
+| early-guard | 64 | 63 | 129 | Conquered 24, Unpaid 70, Unpopularity 35 | 186.41 | — | — | — |
+| fleets | 69 | 63 | 127 | Conquered 24, Unpaid 70, Unpopularity 33 | 187.67 | +1.26 ± 0.69 | 5 / 0 | Pass |
+
+
+| Arm | Cities at rounds 100 / 200 | Armies destroyed defending / attacking | Destroyed per 100 rounds | Towns stormed / defected / cascading |
+|---|---|---|---|---|
+| early-guard | 67.79 / 94.45 | 3,413 / 792 | 2.58 | 20,875 / 1,816 / 794 |
+| fleets | 67.80 / 94.73 | 3,402 / 783 | 2.57 | 20,699 / 1,773 / 771 |
+
+City snapshots carry early terminal counts forward. Cascade counts are included in defections. Each paired city error is one standard error.
+
+### Decisions in play
+
+| Arm | Decision | Enabled | Proposed | Eligible | Selected | Executed / games with execution | Mean forecast benefit / cost | Other observed dispositions |
+|---|---|---|---|---|---|---|---|---|
+| early-guard | fleet | No | 465 | 465 | 0 | 0 / 0 | — | same turn strait 1,998, idle fleet available 160 |
+| early-guard | tax | No | 5,088 | 3,143 | 0 | 0 / 0 | — | debt reserve 5,156 |
+| early-guard | defence | No | 13,110 | 3,096 | 0 | 0 / 0 | — | — |
+| fleets | fleet | Yes | 81 | 81 | 81 | 79 / 68 | 1.73 / 0.20 | changed situation 2, same turn strait 1,976, idle fleet available 136 |
+| fleets | tax | No | 5,069 | 3,142 | 0 | 0 / 0 | — | debt reserve 5,149 |
+| fleets | defence | No | 12,970 | 3,010 | 0 | 0 / 0 | — | — |
+
+A tax execution is an accepted cut from the current rate. A hold at 10% appears separately. Forecast means are in estimated cities per selected proposal.
+
+### Fleet milestones and passenger waits
+
+| Arm | Ordered | Completed | First eligible passenger | Ready at port | First boarding | Gone before boarding | Gone after boarding | Orders with no observed boarding |
+|---|---|---|---|---|---|---|---|---|
+| early-guard | 4148 | 4013 | 3849 | 3577 | 2209 | 1471 | 1871 | 1939 |
+| fleets | 4188 | 4050 | 3877 | 3607 | 2262 | 1454 | 1912 | 1926 |
+
+
+| Arm | Mean order-to-milestone rounds in the same order | Construction waits | Position waits | Supply or repair waits | Other waits |
+|---|---|---|---|---|---|
+| early-guard | 12.00 / 10.04 / 14.41 / 27.34 | 1765 | 2317 | 6371 | 1096 |
+| fleets | 12.00 / 10.19 / 14.36 / 27.73 | 1749 | 2266 | 6629 | 1017 |
+
+Each elapsed mean uses only fleets with that observed milestone. The passenger counts are observations of turns at the loading shore, with at most one reason per passenger per turn.
+
+### Nations and opening position
+
+Each nation cell gives changes in wins, lost seats and final cities, in that order. A positive lost-seat change means more collapses.
+
+| Nation | Control | fleets |
+|---|---|---|
+| Ptolemaic | 29 / 1 / 326.70 | +1 / +0 / -0.17 |
+| Seleucid | 20 / 0 / 325.65 | +0 / +0 / +0.07 |
+| Carthage | 12 / 0 / 289.00 | +0 / +0 / +0.00 |
+| Rome | 1 / 6 / 218.75 | +0 / +0 / +3.38 |
+| Greece | 2 / 4 / 268.20 | +2 / +0 / +3.00 |
+| Macedonia | 0 / 11 / 170.03 | +1 / -1 / +1.23 |
+| Media | 0 / 8 / 170.43 | +0 / +0 / +0.00 |
+| Armenia | 0 / 27 / 60.48 | +0 / +0 / +0.05 |
+| Bithynia | 0 / 20 / 84.17 | +1 / +0 / +3.80 |
+| Thracia | 0 / 16 / 130.35 | +0 / -1 / +2.50 |
+| Numidia | 0 / 36 / 6.75 | +0 / +0 / +0.00 |
+
+
+| Opening stratum | Pairs per comparison | fleets |
+|---|---|---|
+| towns < 20 | 240 | +2 / -2 / +1.26 ± 0.99 |
+| towns >= 20 | 200 | +3 / +0 / +1.25 ± 0.96 |
+| cash < 1000 | 280 | +4 / -2 / +1.51 ± 1.00 |
+| cash >= 1000 | 160 | +1 / +0 / +0.82 ± 0.72 |
+| unity < 700 | 280 | +4 / +0 / +0.96 ± 0.77 |
+| unity >= 700 | 160 | +1 / -2 / +1.77 ± 1.34 |
+
+Opening cells give the same three differences, with a paired standard error for cities. The fixed strata overlap and reflect starting nation.
+
+### First eligible situations
+
+The standalone switches are compared where the control and candidate first agreed on the eligible turn, towns, treasury and unity.
+
+| Arm | Control eligible games | Matches | Median turn / towns / cash / unity | Win flips gained / lost | Paired city change ± SE | Cities higher / lower / tied |
+|---|---|---|---|---|---|---|
+| fleets | 69 | 69 | 334.0 / 222.0 / 4,361.0 / 950.0 | 5 / 0 | +8.03 ± 4.34 | 30 / 21 / 18 |
+
+
+| Arm | Subsequent behaviour on those matched starts | Control | Candidate |
+|---|---|---|---|
+| fleets | Construction passenger-turns / first boardings | 429 / 537 | 413 / 590 |
+
+These behaviour counts use the full campaigns on those starts. The strategies can encounter different later opportunities.
