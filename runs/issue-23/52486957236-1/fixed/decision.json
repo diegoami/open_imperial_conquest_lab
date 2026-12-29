@@ -1,0 +1,45 @@
+{
+  "policy": "non-regression",
+  "review": [],
+  "behaviourReviewRequired": true,
+  "pairs": 66,
+  "wonBoth": 10,
+  "gained": 2,
+  "lost": 1,
+  "neither": 53,
+  "cityDelta": 2.8333333333333335,
+  "lower": -2.0266187493840717,
+  "passed": true,
+  "control": "early-guard",
+  "candidate": "rendezvous",
+  "comparisons": {
+    "fleets": {
+      "policy": "non-regression",
+      "review": [
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 66,
+      "wonBoth": 10,
+      "gained": 1,
+      "lost": 1,
+      "neither": 54,
+      "cityDelta": -0.22727272727272727,
+      "lower": null,
+      "passed": false
+    },
+    "rendezvous": {
+      "policy": "non-regression",
+      "review": [],
+      "behaviourReviewRequired": true,
+      "pairs": 66,
+      "wonBoth": 10,
+      "gained": 2,
+      "lost": 1,
+      "neither": 53,
+      "cityDelta": 2.8333333333333335,
+      "lower": null,
+      "passed": true
+    }
+  }
+}
