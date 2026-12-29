@@ -1,0 +1,9 @@
+{
+  "engine": "1f7b3c63a423e7042028add4e2bc07492be63f96",
+  "data_tree": "ba6962449d87a4f96fa76298bda1add0c83f18c4",
+  "inventory": true,
+  "verify_all": true,
+  "seeds": {
+    "italy-500bc": {"rome": [500]}
+  }
+}
