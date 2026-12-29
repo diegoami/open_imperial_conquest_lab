@@ -16,6 +16,7 @@ jobs:
       engine: ${{ steps.freeze.outputs.engine }}
       candidate: ${{ steps.freeze.outputs.candidate }}
       fleets: ${{ steps.freeze.outputs.fleets }}
+      early_pay: ${{ steps.freeze.outputs.early_pay }}
       matrix: ${{ steps.freeze.outputs.matrix }}
       shards: ${{ steps.freeze.outputs.shards }}
     steps:
@@ -45,6 +46,7 @@ jobs:
       SHARD: ${{ matrix.shard }}
       SHARDS: ${{ needs.plan.outputs.shards }}
       FLEETS: ${{ needs.plan.outputs.fleets }}
+      EARLY_PAY: ${{ needs.plan.outputs.early_pay }}
       CANDIDATE: ${{ needs.plan.outputs.candidate }}
     steps:
       - uses: actions/checkout@v6
@@ -73,6 +75,7 @@ jobs:
       - run: |
           options=()
           [[ "$FLEETS" != true ]] || options+=(--fleets)
+          [[ "$EARLY_PAY" != true ]] || options+=(--early-pay)
           sources=(work/source)
           [[ -z "$CANDIDATE" ]] || sources+=(work/candidate)
           for source in "${sources[@]}"; do

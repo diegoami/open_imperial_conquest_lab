@@ -26,9 +26,9 @@ def read_plan(path):
             raise ValueError(f"{name} must be pinned")
     candidate = spec.get("candidate_engine")
     if candidate is not None and (not re.fullmatch(r"[a-f0-9]{40}", candidate) or candidate == spec["engine"]
-                                  or not spec.get("fleet_receipts")):
+                                  or not spec.get("fleet_receipts") or spec.get("early_pay_trial")):
         raise ValueError("Expected distinct pinned fleet policies")
-    if any(type(spec.get(flag, False)) is not bool for flag in ("inventory", "verify_all", "fleet_receipts")):
+    if any(type(spec.get(flag, False)) is not bool for flag in ("inventory", "verify_all", "fleet_receipts", "early_pay_trial")):
         raise ValueError("Invalid trial mode")
     seeds = []
     for scenario, seats in spec["seeds"].items():
@@ -52,6 +52,8 @@ def revisions(spec):
     choices = {"released": spec["engine"]}
     if "candidate_engine" in spec:
         choices["quarterly-fleet"] = spec["candidate_engine"]
+    if spec.get("early_pay_trial"):
+        choices["early-pay"] = spec["engine"]
     return choices
 
 
@@ -82,13 +84,14 @@ def run_cell(cell, spec, source, root, receipt):
             subprocess.run(command + ["--out", str(out), *extra], cwd=source, check=True,
                            stdout=log, stderr=subprocess.STDOUT, timeout=1200,
                            env=dict(os.environ, LAB_REGIONAL_POLICY=policy,
+                                    LAB_REGIONAL_NATION=seat,
                                     LAB_FLEET_RECEIPTS="true" if spec.get("fleet_receipts") else "false"))
         lines = out.read_text().splitlines()
         head, ending = json.loads(lines[0]), json.loads(lines[-1])
         if (head["scenario"], head["nation"], head["seed"], head["policy"]) != cell:
             raise ValueError("Incorrect campaign identity")
         if (head["engine"]["commit"] != revisions(spec)[policy]
-                or head["engine"]["modified"] != spec.get("fleet_receipts", False)
+                or head["engine"]["modified"] != (spec.get("fleet_receipts", False) or spec.get("early_pay_trial", False))
                 or head["strategist"] != "3" or not head["guard"] or head["battles"] != "focus-v3"
                 or head["information"] != "player" or head["battleInformation"] != "player"
                 or head["computerBattles"] != "formula" or not head["repeatTurn"] or head["mapPeace"] != "auto"):
@@ -112,6 +115,16 @@ def run_cell(cell, spec, source, root, receipt):
             row["orderJournal"] = digest(journal)
         if spec.get("fleet_receipts"):
             row["crossings"], row["fleet"] = fleet_receipts(folder / "primary.log")
+        if spec.get("early_pay_trial"):
+            metrics = Counter()
+            for line in (folder / "primary.log").read_text().splitlines():
+                if line.startswith("payprobe,"):
+                    _, _, _, event, amount = line.split(",")
+                    metrics[event] += 1
+                    metrics[event + "-amount"] += int(amount)
+            if policy == "early-pay" and metrics["needed"] != metrics["accepted"] + metrics["refused"]:
+                raise ValueError("Incomplete payment receipts")
+            row["payments"] = dict(metrics)
         row["status"] = "complete"
     except subprocess.TimeoutExpired:
         row["status"] = "timeout"
@@ -224,6 +237,7 @@ def main():
         print(f"engine={spec['engine']}")
         print(f"candidate={spec.get('candidate_engine', '')}")
         print(f"fleets={str(spec.get('fleet_receipts', False)).lower()}")
+        print(f"early_pay={str(spec.get('early_pay_trial', False)).lower()}")
         print(f"matrix={json.dumps(list(range(count)))}")
         print(f"shards={count}")
         return
@@ -234,6 +248,8 @@ def main():
         raise ValueError("Invalid shard")
     source = args.source.resolve()
     sources = {"released": source}
+    if spec.get("early_pay_trial"):
+        sources["early-pay"] = source
     if "candidate_engine" in spec:
         sources["quarterly-fleet"] = args.candidate_source.resolve()
     root = args.output.resolve()
@@ -244,16 +260,23 @@ def main():
             raise ValueError("Incorrect git source or data tree")
         status = subprocess.check_output(["git", "-C", str(checkout), "status", "--porcelain", "--", "src", "data"], text=True)
         touched = {line[3:] for line in status.splitlines()}
-        allowed = {"src/IC2.Strategist/" + name for name in ("Strategist.cs", "Ferries.cs", "LabFleetProbe.cs")}
-        if policy == "quarterly-fleet":
-            allowed.add("src/IC2.Strategist/FleetPreparation.cs")
-        if touched - (allowed if spec.get("fleet_receipts") else set()):
+        allowed = set()
+        if spec.get("early_pay_trial"):
+            allowed.update(("src/IC2.Strategist/Strategist.cs", "src/IC2.Strategist/LabEarlyPayProbe.cs",
+                            "src/IC2.Engine/Economy/QuarterlyEconomySystem.cs"))
+        if spec.get("fleet_receipts"):
+            allowed.update("src/IC2.Strategist/" + name for name in ("Strategist.cs", "Ferries.cs", "LabFleetProbe.cs"))
+            if policy == "quarterly-fleet":
+                allowed.add("src/IC2.Strategist/FleetPreparation.cs")
+        if touched != allowed:
             raise ValueError("Unexpected game changes")
     receipt = dict(engine=spec["engine"], data=spec["data_tree"], plan=digest(args.plan), lab=git(Path.cwd(), "rev-parse", "HEAD"),
                    adapter=digest(Path(__file__).with_name("prepare.py")),
                    probe=digest(Path(__file__).with_name("OpeningProbe.cs")))
     if "candidate_engine" in spec:
         receipt.update(candidate=spec["candidate_engine"], fleet_probe=digest(Path(__file__).with_name("FleetProbe.cs")))
+    if spec.get("early_pay_trial"):
+        receipt["pay_probe"] = digest(Path(__file__).with_name("EarlyPayProbe.cs"))
     if args.shard == 0 and spec.get("inventory"):
         subprocess.run(["dotnet", "rendered/regional/IC2.Experiments.dll", "regional-openings",
                         "--out", str(root / "openings.jsonl")], cwd=source, check=True, timeout=1200)
