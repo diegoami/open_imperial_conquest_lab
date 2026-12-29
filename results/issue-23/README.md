@@ -67,3 +67,16 @@ Each cell gives wins, lost seats, mean final cities and on-time landings over ob
 The archived tables match the Actions artifact byte for byte. The audit verified the exact plan, all 198 cells, the policy receipts, each winning replay count and the reported campaign verdict.
 
 Keep passenger matching experimental. A narrower test can isolate servicing for a fleet already assigned to a route, using the same pre-assignment opportunity definition and keeping construction and routing fixed.
+
+### Detailed wait, cost and timing data
+
+[Full tables by nation including wait causes, expenditure and paired changes](development.md) · [Analysis script](analyse.py)
+
+Projected demand was particularly unreliable. Among opportunities with positive release delay, current landed 0/39 on time, #17 landed 1/28 and rendezvous 0/27. Even excluding those opportunities, current led 114/327 to 90/326. Loss of the named army includes merges, and a town taken by another army can cancel the need to travel. These counts measure delivery of the original request, not the military value of cancelling it.
+
+To regenerate, fetch the results branch and run from the lab root.
+
+```sh
+git show origin/results:runs/issue-23/52486957236-1/fixed/results.jsonl > /tmp/issue23.jsonl
+python results/issue-23/analyse.py development /tmp/issue23.jsonl
+```
