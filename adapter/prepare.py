@@ -25,9 +25,18 @@ edit(
     "        PayOnTownVisits();\n        ObserveCouncilTurnEnd();\n        ObserveDefence();\n        _held = [.. Homes",
 )
 edit(d + "Strategist.cs", "        var rate = high ? 40 : 10;", "        var rate = CouncilTaxRate(high ? 40 : 10);")
-edit(d + "Ferries.cs", "        PlanRoutes();", "        PlanRoutes();\n        CouncilPrepareFleet();")
+edit(d + "Ferries.cs", "        PlanRoutes();", "        PlanPassengerFleet();\n        PlanRoutes();\n        CouncilPrepareFleet();")
 edit(d + "Ferries.cs", "            Man(route);", "            Man(route);\n            ObserveCouncilRoute(route);")
+edit(d + "Ferries.cs", """var best = shores.Values.Where(to => to.Id != from.Id && Wanted(shores, to.Id) > 0)
+                    .Select(to => (To: to, Worth: Worth(to) / (1 + _routes.Count(route => route.To == to.Id)), Crossing: Crossing(from.Id, to)))
+                    .Where(option => option.Crossing is not null && (_routes.All(route => route.To != option.To.Id) || option.To.RivalTowns > 20))
+                    .OrderByDescending(option => option.Worth / (1 + (option.Crossing!.Value.Cost / 60.0))).ThenBy(option => option.To.Id).FirstOrDefault();""",
+     "var best = PreferredFerryCrossing(shores, from);")
+
 edit(d + "Ferries.cs", "|| (!LeavesSoon(shores, route.From)", "|| (!KeepsPreparation(route) && !LeavesSoon(shores, route.From)")
+edit(d + "Ferries.cs", "return stacks.OrderBy(army => !_following.Contains(army.Id))", """var passenger = PreparedPassenger(route);
+        return stacks.OrderBy(army => !_following.Contains(army.Id)).ThenBy(army => army.Id != passenger)""")
+
 edit(d + "March.cs", "        var train = IsTrain(army);\n        var choices", "        if (CouncilDefend(army, reach)) return;\n\n        var train = IsTrain(army);\n        var choices")
 edit(
     d + "Strategist.cs",
@@ -131,7 +140,11 @@ edit(
             Console.Error.WriteLine($"outside,{_turn},{id},{json["amount"]}");
             if (_policy.localPayments) return false;
         }
+        bool fleetExpense = _policy.observePassengerFleet && verb is ("order-fleet" or "buy-fleet-supply" or "repair-fleet");
+        int beforeFleetOrder = fleetExpense ? Status().You.Treasury : 0;
         var outcome = _seat.Order(verb, json);
+        if (fleetExpense && outcome.Accepted)
+            Console.Error.WriteLine($"fleet-expense,{_turn},{verb},{beforeFleetOrder - Status().You.Treasury}");
         ObserveCouncilOrder(verb, json, outcome.Accepted);
         if (_policy.budgetAwareRecruitment && verb == "recruit-standing" && outcome.Code == "recruitment.mobilization-at-cap")
         {

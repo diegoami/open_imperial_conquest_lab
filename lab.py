@@ -77,7 +77,7 @@ def partition(cells, index, count):
     return cells[index::count]
 
 
-def collect(log):
+def collect(log, crossing=None):
     ends = {}
     attacks = Counter()
     fights = []
@@ -121,6 +121,19 @@ def collect(log):
             if action == "selected":
                 metrics[f"council-{u}-selectedBenefitMilliCities"] += round(float(benefit) * 1000)
                 metrics[f"council-{u}-selectedCostMilliCities"] += round(float(cost) * 1000)
+        elif k == "passenger-crossing":
+            if crossing is None:
+                raise ValueError("Missing crossing receipt")
+            event, *facts = v
+            if event == "opened" and not crossing:
+                fields = ("from", "to", "board", "land", "tile", "troops", "treasury", "unity", "window")
+                crossing.update(turn=int(t), army=u, **dict(zip(fields, map(int, facts), strict=True)))
+            elif event == "landed" and crossing.get("army") == u and "landed" not in crossing and int(t) >= crossing["turn"]:
+                crossing["landed"] = int(t)
+            else:
+                raise ValueError("Inconsistent passenger crossing receipt")
+        elif k == "fleet-expense":
+            metrics["fleet-spend-" + u] += int(v[0])
         elif k == "fleet-study":
             milestone = v[0]
             metrics[f"fleet-study-{milestone}"] += 1
@@ -250,7 +263,11 @@ def run(cell, spec, root, stamp):
             spec["general"],
         ):
             raise ValueError(h)
-        m, b = collect(p / "primary.log")
+        crossing = {}
+        m, b = collect(p / "primary.log", crossing)
+        if crossing and (not policy["observePassengerFleet"] or crossing["turn"] > v["round"]
+                         or crossing.get("landed", 0) > v["round"] or crossing["window"] != 24):
+            raise ValueError(f"Invalid passenger crossing receipt: {cell}")
         if policy["observeFieldOverride"]:
             eligible = m.get("field-recruit-eligible", 0)
             attempted = m.get("field-recruit-accepted", 0) + m.get("field-recruit-refused", 0)
@@ -321,6 +338,8 @@ def run(cell, spec, root, stamp):
             **v,
             metrics=m,
         )
+        if policy["observePassengerFleet"]:
+            r["crossing"] = crossing or None
         (p / "result.json").write_text(json.dumps(r) + "\n")
         (p / "defences.json").write_text(json.dumps(b))
         p.rename(dest)

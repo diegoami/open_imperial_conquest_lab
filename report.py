@@ -76,6 +76,27 @@ def pair(rows, control, variant, confirm=False, *, historical=False):
     )
 
 
+def passenger_crossings(rows, control, candidate):
+    """Compare corresponding first crossings and keep early endings in the denominator."""
+    left, right = ({(r["nation"], r["seed"]): r.get("crossing") for r in rows if r["arm"] == a}
+                   for a in (control, candidate))
+
+    def opening(record):
+        return {key: value for key, value in record.items() if key != "landed"}
+
+    def complete(record):
+        return "landed" in record and record["landed"] - record["turn"] <= record["window"]
+
+    matched = [(a, right[key]) for key, a in left.items()
+               if a and right[key] and opening(a) == opening(right[key])]
+    outcomes = Counter((complete(a), complete(b)) for a, b in matched)
+    return dict(controlOpportunity=sum(bool(r) for r in left.values()),
+                candidateOpportunity=sum(bool(r) for r in right.values()),
+                matched=len(matched), controlLanded=outcomes[True, True] + outcomes[True, False],
+                candidateLanded=outcomes[True, True] + outcomes[False, True],
+                gained=outcomes[False, True], lost=outcomes[True, False])
+
+
 def report(root, cells, stamp):
     rows = []
     battles = []
@@ -106,6 +127,11 @@ def report(root, cells, stamp):
                 a: pair(rows, control, a)
                 for a in sorted({r["arm"] for r in rows} - {control})
             }
+    if any(r.get("policy", {}).get("observePassengerFleet", False) for r in rows):
+        verdict["crossings"] = {
+            a: passenger_crossings(rows, control, a)
+            for a in sorted({r["arm"] for r in rows} - {control})
+        }
     out = root / "tables"
     out.mkdir(exist_ok=True)
     (out / "results.jsonl").write_text(
@@ -155,6 +181,20 @@ def report(root, cells, stamp):
             f"{verdict['pairs']} pairs, {verdict['wonBoth']} wins in both, {verdict['gained']} gained, {verdict['lost']} given up and {verdict['neither']} wins in neither. Mean city difference {verdict['cityDelta']:+.2f}. Gate {'passed' if verdict['passed'] else 'failed'}.",
         ]
     )
+    if "crossings" in verdict:
+        lines.extend([
+            "",
+            "## First qualifying ferry crossing",
+            "",
+            "| Arm | Control opportunities | Candidate opportunities | Matched opportunities | Landings within 24 turns, control / candidate | Landings gained / lost |",
+            "|---|---:|---:|---:|---:|---:|",
+        ])
+        for name, x in verdict["crossings"].items():
+            lines.append(f"| {name} | {x['controlOpportunity']} | {x['candidateOpportunity']} | {x['matched']} "
+                         f"| {x['controlLanded']} / {x['candidateLanded']} | {x['gained']} / {x['lost']} |")
+        lines.extend(["", "Match the complete recorded pre-order snapshot. A matching opportunity whose passenger "
+                      "does not land on the forecast shore by the deadline counts as unfinished. Unmatched first "
+                      "opportunities stay in the campaign comparison. See the campaign records for individual timings."])
     if len(arms) == 8 and all("cities100" in r["metrics"] for r in rows):
         from guard_effects import SWITCHES, tables
         if len({tuple(r["policy"][key] for key in SWITCHES) for r in rows}) == 8:

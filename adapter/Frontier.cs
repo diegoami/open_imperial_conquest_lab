@@ -1,3 +1,5 @@
+using IC2.Host.Observation;
+
 namespace IC2.Experiments;
 
 public sealed partial class Strategist
@@ -8,7 +10,8 @@ public sealed partial class Strategist
         bool heavyInfantrySchedule, bool observeRecruitment, bool recoverFieldArmies, bool observeRecovery,
         string archerReplacement, bool budgetAwareRecruitment, bool earlyPayments, bool observeMercenaryPay,
         bool fieldStrengthOverride, bool observeFieldOverride,
-        bool councilFleets, bool councilTax, bool councilDefence, bool observeCouncil);
+        bool councilFleets, bool councilTax, bool councilDefence, bool observeCouncil,
+        bool passengerFleet, bool observePassengerFleet);
 
     private readonly Policy _policy = System.Text.Json.JsonSerializer.Deserialize<Policy>(
         Environment.GetEnvironmentVariable("LAB_POLICY") ?? throw new InvalidOperationException("Missing lab policy"))
@@ -666,7 +669,8 @@ public sealed partial class Strategist
         return true;
     }
 
-    private bool KeepsPreparation(Route route) => route == _preparedRoute && _turn <= _preparedUntil && Unity >= settings.HoldUnity;
+    private bool KeepsPreparation(Route route) => Unity >= settings.HoldUnity
+        && ((route == _preparedRoute && _turn <= _preparedUntil) || PreparedPassenger(route) is not null);
 
     private void CouncilPrepareFleet()
     {
@@ -692,6 +696,7 @@ public sealed partial class Strategist
 
     private sealed class CouncilFleetReceipt
     {
+        public required int OrderedAt { get; init; }
         public bool Complete, EligiblePassenger, ReadyAtPort, Boarded;
     }
 
@@ -706,12 +711,14 @@ public sealed partial class Strategist
             if (accepted) CouncilApplied("tax", "cut");
             else CouncilEvent("tax", "cut-refused");
         }
-        if (!_policy.observeCouncil) return;
         if (!accepted) return;
+        if (verb == "disembark-army" && args["army_id"] is { } landed && args["x"] is { } x && args["y"] is { } y)
+            ObservePassengerLanding(landed.ToString(), _map.Landmass(_map.At(x.GetValue<int>(), y.GetValue<int>())));
+        if (!_policy.observeCouncil) return;
         if (verb == "order-fleet" && args["new_fleet_id"] is { } ordered)
         {
             var id = ordered.ToString();
-            _councilFleets[id] = new();
+            _councilFleets[id] = new() { OrderedAt = _turn };
             FleetMilestone(id, "ordered");
         }
         if (verb != "embark-army" || args["army_id"] is not { } passenger) return;
@@ -778,4 +785,193 @@ public sealed partial class Strategist
     }
 
     private void FleetMilestone(string id, string kind) => Console.Error.WriteLine($"fleet-study,{_turn},{id},{kind}");
+
+    // Keep the experiment's deadline tied to the first pre-ferry observation, including unfinished crossings.
+    private const int PassengerWindow = 24;
+    private const int PassengerLead = 14;
+    private const int FleetPace = 20;
+    private sealed record PassengerDemand(Route Route, Stack Army, int ArmyTurns, int ReleaseTurns, int CrossingTurns);
+    private sealed record PassengerPreparation(Route Route, string Army, int Deadline);
+    private PassengerPreparation? _passengerPreparation;
+    private PassengerPreparation? _firstPassengerCrossing;
+    private bool _firstPassengerLanded;
+
+    private string? PreparedPassenger(Route route) => _passengerPreparation is { } plan
+        && route == plan.Route && _turn <= plan.Deadline ? plan.Army : null;
+
+    private void ObservePassengerLanding(string army, int shore)
+    {
+        if (_firstPassengerCrossing is { } first && army == first.Army && shore == first.Route.To && !_firstPassengerLanded)
+        {
+            _firstPassengerLanded = true;
+            Console.Error.WriteLine($"passenger-crossing,{_turn},{army},landed");
+        }
+        if (_passengerPreparation is { } plan && army == plan.Army && shore == plan.Route.To)
+            _passengerPreparation = null;
+    }
+
+    private void PlanPassengerFleet()
+    {
+        if (!_policy.passengerFleet && (!_policy.observePassengerFleet || _firstPassengerCrossing is not null)) return;
+        if (_passengerPreparation is { } previous)
+        {
+            if (_turn <= previous.Deadline && Unity >= settings.HoldUnity && _routes.Contains(previous.Route)
+                && previous.Route.Fleet is { } fleet && _fleets.ContainsKey(fleet)
+                && _armies.TryGetValue(previous.Army, out var waiting) && Landmass(waiting) == previous.Route.From)
+                return;
+            _passengerPreparation = null;
+        }
+        if (Unity < settings.HoldUnity || _turn > 480 - PassengerWindow) return;
+        var shores = Shores();
+        var demand = FindPassengerDemand(shores);
+        if (demand == null) return;
+        var (route, army, armyTurns, releaseTurns, crossingTurns) = demand;
+        int treasury = Status().You.Treasury;
+        if (_policy.observePassengerFleet && _firstPassengerCrossing == null)
+        {
+            _firstPassengerCrossing = new(route, army.Id, _turn + PassengerWindow);
+            Console.Error.WriteLine($"passenger-crossing,{_turn},{army.Id},opened,{route.From},{route.To},{route.Board},{route.Land},{army.Tile},{army.Troops},{treasury},{Unity},{PassengerWindow}");
+        }
+        if (!_policy.passengerFleet || route.Fleet is not null
+            || _routes.Any(r => r != route && (r.From == route.From || r.Board == route.Board))
+            || _missions.Any(mission => mission.Route?.Board == route.Board)) return;
+
+        int spare = Spare + treasury - _money;
+        var lane = _map.LaneTo(route.Board);
+        int PortDistance(CityFact town) => _map.Near(Tile(town)).Where(_map.IsSea)
+            .Select(tile => lane[tile]).DefaultIfEmpty(Geography.Far).Min();
+        var ports = Homes.Select(town => (Town: town, Distance: PortDistance(town)))
+            .Where(port => port.Distance < Geography.Far).OrderBy(port => port.Distance)
+            .ThenBy(port => port.Town.Id, StringComparer.Ordinal).Take(4).ToArray();
+        if (ports.Length == 0) return;
+
+        var assigned = _routes.Concat(_missions.Select(mission => mission.Route).OfType<Route>())
+            .Select(other => other.Fleet).ToHashSet(StringComparer.Ordinal);
+        var idle = _fleets.Values.Where(f => !assigned.Contains(f.Id) && f.CarriedArmyId is null && f.Ships >= 20)
+            .Select(f => (Fleet: f, Time: FleetReadyIn(f, lane))).Where(f => f.Time is not null)
+            .OrderBy(f => f.Fleet.UnderConstruction).ThenByDescending(f => f.Fleet.Ships)
+            .ThenBy(f => f.Fleet.Id, StringComparer.Ordinal).ToArray();
+        int load = Math.Min(50_000, army.Troops);
+        bool CanCarry(FleetRow fleet) => fleet.Ships * 500 >= load;
+        int Arrival(int ready) => Math.Max(Math.Max(armyTurns, releaseTurns), ready) + crossingTurns;
+        int buildReady = FleetLead + Rounds(ports[0].Distance, FleetPace) + 1;
+        var usual = idle.FirstOrDefault();
+        // A small carrier can still ferry part of the army. Allow for that trip rather than assume it never lands.
+        int waitReady = usual.Time is { } time
+            ? Math.Max(releaseTurns, time.Build) + time.Position : releaseTurns + buildReady;
+        int waitArrival = Arrival(waitReady) + (usual.Fleet is not null && !CanCarry(usual.Fleet) ? crossingTurns : 0);
+        var reuse = idle.Where(f => CanCarry(f.Fleet)).OrderBy(f => f.Time!.Value.Ready).FirstOrDefault();
+
+        // Ready times include mobilization and sailing. Charge new orders for build and one quarter of upkeep.
+        double reuseValue = reuse.Time is { } reusable ? (waitArrival - Arrival(reusable.Ready)) * CouncilCitiesPerRound : 0;
+        int ships = Math.Clamp(Rounds(load, 500), 20, 100);
+        int purchase = ships * 13;
+        double buildCost = purchase / CouncilTalentsPerCity * (0.25 + Math.Clamp(1 - spare / 4000.0, 0, 1));
+        double buildValue = spare < Math.Max(4000, 2 * purchase) ? 0
+            : (waitArrival - Arrival(buildReady)) * CouncilCitiesPerRound - buildCost;
+        if (Math.Max(reuseValue, buildValue) <= CouncilMargin)
+        {
+            CouncilEvent("passenger-fleet", "wait");
+            return;
+        }
+        bool useExisting = reuseValue >= buildValue;
+        if (useExisting) route.Fleet = reuse.Fleet!.Id;
+        else
+        {
+            foreach (var port in ports)
+            {
+                int ready = FleetLead + Rounds(port.Distance, FleetPace) + 1;
+                if ((waitArrival - Arrival(ready)) * CouncilCitiesPerRound - buildCost <= Math.Max(CouncilMargin, reuseValue))
+                    break;
+                var name = "f" + NewName();
+                if (!Order("order-fleet", ("city_id", port.Town.Id), ("ships", ships), ("new_fleet_id", name))) continue;
+                route.Fleet = name;
+                ReadFleets();
+                break;
+            }
+        }
+        if (route.Fleet == null && reuseValue > CouncilMargin)
+        {
+            route.Fleet = reuse.Fleet!.Id;
+            useExisting = true;
+        }
+        if (route.Fleet == null)
+        {
+            CouncilEvent("passenger-fleet", "refused");
+            return;
+        }
+        if (!_routes.Contains(route)) _routes.Add(route);
+        _passengerPreparation = new(route, army.Id, _turn + PassengerWindow);
+        CouncilEvent("passenger-fleet", useExisting ? "reused" : "built", useExisting ? reuseValue : buildValue + buildCost,
+            useExisting ? 0 : buildCost);
+    }
+
+    private (Shore To, (int Board, int Land, int Cost)? Crossing) PreferredFerryCrossing(
+        Dictionary<int, Shore> shores, Shore from) =>
+        shores.Values.Where(to => to.Id != from.Id && Wanted(shores, to.Id) > 0)
+            .Select(to => (To: to, Worth: Worth(to) / (1 + _routes.Count(route => route.To == to.Id)), Crossing: Crossing(from.Id, to)))
+            .Where(option => option.Crossing is not null && (_routes.All(route => route.To != option.To.Id) || option.To.RivalTowns > 20))
+            .OrderByDescending(option => option.Worth / (1 + (option.Crossing!.Value.Cost / 60.0))).ThenBy(option => option.To.Id)
+            .Select(option => (option.To, option.Crossing)).FirstOrDefault();
+
+    private PassengerDemand? FindPassengerDemand(Dictionary<int, Shore> shores)
+    {
+        foreach (var from in shores.Values.Where(shore => shore.Stacks.Count >= 2 && shore.OwnTowns > 0)
+            .OrderBy(shore => shore.RivalTowns).ThenBy(shore => shore.Id))
+        {
+            int localGoal = Math.Max(2, Math.Min(settings.Leftover, from.OwnTowns / 6));
+            double recentPace = _councilGains.Count(gain => _map.Shores(Tile(gain.Town)).Contains(from.Id)) / 12.0;
+            int releaseTurns = LeavesSoon(shores, from.Id) ? 0 :
+                (int)Math.Ceiling(Math.Max(0, from.RivalTowns - localGoal) / Math.Max(recentPace, CouncilCitiesPerRound));
+            if (releaseTurns > PassengerLead) continue;
+
+            var existing = _routes.FirstOrDefault(r => r.From == from.Id && r.Board != r.Land && Wanted(shores, r.To) > 0
+                && (!Hostilities(r.To) || shores[r.To].Stacks.Count >= 2));
+            Route? route = existing;
+            if (route == null)
+            {
+                var best = PreferredFerryCrossing(shores, from);
+                if (best.Crossing is not { } lane || lane.Board == lane.Land
+                    || (Hostilities(best.To.Id) && best.To.Stacks.Count < 2)) continue;
+                route = new(from.Id, best.To.Id, lane.Board, lane.Land);
+            }
+
+            var march = _map.MarchTo(route.Board);
+            var army = from.Stacks.Where(a => !_reserved.Contains(a.Id) && !_recruiters.Contains(a.Id)
+                && march[a.Tile] <= 6 * PassengerLead && !Staging(a) && !Threatened(a.Tile, a)
+                && !_fleets.Values.Any(f => f.CarriedArmyId == a.Id))
+                .OrderBy(a => march[a.Tile]).ThenBy(a => a.Id, StringComparer.Ordinal).FirstOrDefault();
+            if (army == null || Landing(route) < 0) continue;
+            return new(route, army, Rounds(march[army.Tile], 6), releaseTurns,
+                Math.Max(1, Rounds(_map.LaneTo(route.Land)[route.Board], FleetPace)));
+        }
+        return null;
+    }
+
+    private readonly record struct FleetTiming(int Build, int Position)
+    {
+        public int Ready => Build + Position;
+    }
+
+    private FleetTiming? FleetReadyIn(FleetRow fleet, int[] lane)
+    {
+        if (fleet.UnderConstruction)
+        {
+            if (fleet.BuildCityId is not { } city || !_cities.TryGetValue(city, out var port) || port.Owner != Me)
+                return null;
+            int launch = _map.Near(Tile(port)).Where(_map.IsSea).Select(tile => lane[tile]).DefaultIfEmpty(Geography.Far).Min();
+            if (launch >= Geography.Far) return null;
+            int age = _councilFleets.TryGetValue(fleet.Id, out var receipt) ? _turn - receipt.OrderedAt : 0;
+            return new(Math.Max(1, FleetLead - age), Rounds(launch, FleetPace) + 1);
+        }
+        int tile = _map.At(fleet.X, fleet.Y);
+        var distance = _map.IsSea(tile) ? lane[tile] :
+            _map.Near(tile).Where(_map.IsSea).Select(near => lane[near]).DefaultIfEmpty(Geography.Far).Min();
+        if (distance >= Geography.Far) return null;
+        bool service = fleet.ConditionPercent < 85 || fleet.SupplyTons < fleet.Ships * (1 + Rounds(distance, FleetPace));
+        if (service && !_map.Near(tile).Any(p => _townAt.GetValueOrDefault(p)?.Owner == Me)) return null;
+        return new(0, Rounds(distance, FleetPace) + (service ? 1 : 0));
+    }
+
+    private static int Rounds(int distance, int pace) => (distance + pace - 1) / pace;
 }

@@ -40,6 +40,8 @@ All arms enter the pilot on the first seed for each nation. Only the named candi
 | fieldStrengthOverride | false | Replace a scheduled archer with a standard heavy infantry battalion when the same budget allows it and the field forecast favours heavy infantry for a threatened army that can already take its target. |
 | observeFieldOverride | false | Record evaluation outcomes and projected field benefit. Apply to both arms of a field-strength trial. |
 | councilFleets | false | Prepare a useful crossing before the local front is finished. |
+| passengerFleet | false | Choose and time a carrier for a named army on a viable overseas crossing. Use separately from councilFleets. |
+| observePassengerFleet | false | Record the first qualifying passenger and destination, its landing and actual fleet-order expenses in every trial arm. |
 | councilTax | false | Lower a planned high tax when the likely benefit to exposed towns outweighs the revenue cost. |
 | councilDefence | false | Divert one suitable army toward a visible threat to towns when the likely protection benefit outweighs delayed conquest. |
 | observeCouncil | false | Log candidate decisions, the pre-decision situation, and fleet milestones and waits. |

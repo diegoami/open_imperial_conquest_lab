@@ -15,6 +15,8 @@ DEFAULTS = dict(
     fieldStrengthOverride=False,
     observeFieldOverride=False,
     councilFleets=False,
+    passengerFleet=False,
+    observePassengerFleet=False,
     councilTax=False,
     councilDefence=False,
     observeCouncil=False,
@@ -98,5 +100,7 @@ def profiles(spec):
         adaptive = sum(options.get(k, False) for k in ("budgetAwareRecruitment", "fieldStrengthOverride"))
         if adaptive and (adaptive > 1 or options.get("heavyInfantrySchedule") or options.get("archerReplacement", "off") != "off"):
             raise ValueError("Adaptive recruitment needs its own standing recruitment arm")
+        if options.get("councilFleets") and options.get("passengerFleet"):
+            raise ValueError("Choose one fleet decision policy")
         result[name] = DEFAULTS | options
     return result

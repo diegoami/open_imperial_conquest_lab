@@ -59,6 +59,25 @@ class LabTests(unittest.TestCase):
             "rosterArcherSlots": 3, "rosterTroops": 20000, "rosterHeavyTroops": 6000, "rosterArcherTroops": 9000,
         })
 
+    def test_passenger_crossing_keeps_unfinished_and_late_landings(self):
+        log = self.root / "fleet.log"
+        log.write_text("passenger-crossing,40,s44,opened,1,2,17,26,13,18500,4700,950,24\n"
+                       "passenger-crossing,64,s44,landed\nfleet-expense,42,order-fleet,370\n")
+        receipt = {}
+        metrics, _ = lab.collect(log, receipt)
+        self.assertEqual(metrics["fleet-spend-order-fleet"], 370)
+        opening = {key: value for key, value in receipt.items() if key != "landed"}
+        cases = [
+            (opening, receipt),
+            (opening | {"landed": 65}, opening),
+            (opening, receipt | {"army": "s45"}),
+        ]
+        rows = [dict(nation="greece", seed=seed, arm=arm, crossing=record)
+                for seed, pair in enumerate(cases) for arm, record in zip(("control", "candidate"), pair, strict=True)]
+        result = report.passenger_crossings(rows, "control", "candidate")
+        self.assertEqual((result["matched"], result["controlLanded"], result["candidateLanded"], result["gained"]),
+                         (2, 0, 1, 1))
+
     def test_no_partial_grid(self):
         with self.assertRaises(ValueError):
             report.report(self.root, [("media", 31, "stock")], {})
