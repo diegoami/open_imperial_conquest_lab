@@ -18,7 +18,8 @@ def compare(rows):
         payments = Counter()
         for row in games:
             finish = row["ending"]
-            assert (finish["winner"] == row["seat"]) <= bool(row["replays"])
+            if finish["winner"] == row["seat"]:
+                assert row["replays"] > 0
             payments.update(row["payments"])
         wins = sum(r["ending"]["winner"] == r["seat"] for r in games)
         falls = Counter(r["ending"]["seatFall"] for r in games if r["ending"]["seatFall"] in ("Unpaid", "Unpopularity", "Conquered"))
