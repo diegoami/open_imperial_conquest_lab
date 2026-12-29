@@ -26,7 +26,7 @@ def read_plan(path):
         if not re.fullmatch(r"[a-z0-9-]+", scenario) or not seats:
             raise ValueError("Invalid scenario")
         for seat, starts in seats.items():
-            if not re.fullmatch(r"[a-z0-9-]+", seat) or not starts:
+            if not re.fullmatch(r"[a-z0-9_-]+", seat) or not starts:
                 raise ValueError("Invalid seat")
             seeds.extend(starts)
     if not seeds or len(set(seeds)) != len(seeds) or not all(type(s) is int and 0 < s < 2**31 for s in seeds):
@@ -178,7 +178,8 @@ def main():
     args = parser.parse_args()
     spec = read_plan(args.plan)
     if args.action == "plan":
-        count = min(16, max(1, (len(cells(spec)) + 23) // 24))
+        total = len(cells(spec))
+        count = min(16, total, max(8, (total + 19) // 20))
         print(f"engine={spec['engine']}")
         print(f"matrix={json.dumps(list(range(count)))}")
         print(f"shards={count}")

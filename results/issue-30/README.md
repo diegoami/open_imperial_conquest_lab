@@ -1,0 +1,7 @@
+# Issue #30 · Baseline across all public scenarios
+
+Use the released v0.14.0 Strategist pinned in [issue #29](../issue-29/README.md). Every game uses the human seat, shipped Guard, campaign and battle player reports, Focus v3, formula for other nations and repeated interrupted turns. No experimental policies enter this baseline. The data tree and opening inventory digest are pinned alongside the engine in each plan.
+
+Run the seven [smoke starts](../../experiments/regional/issue-30-smoke.json) first. They exercise different map shapes, total conquest, domination, and the Italy variant with arrivals. Smoke outcomes serve as runner checks and do not enter the baseline. Then run [one fresh start per legal seat](../../experiments/regional/issue-30.json), 289 campaigns across the 20 public choices. [One separate start per seat](reserve.json) is reserved for an independent repeat. Each scenario variant stays separate. This is coverage across seats with a single observation per seat. It cannot estimate a national win rate at useful precision.
+
+Use the engine's declared winner and deadline. At expiry, a descriptive near win holds at least 90% of all towns for total conquest, or has a current war and up to 10% of the map's towns still held by hostiles for domination. Record objective progress, city share, turns and the reported seat-fall reason. Failures and timeouts remain in the campaign grid. Replay every win.
