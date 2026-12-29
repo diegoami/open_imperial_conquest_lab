@@ -26,6 +26,8 @@ edit(
 )
 edit(d + "Strategist.cs", "        var rate = high ? 40 : 10;", "        var rate = CouncilTaxRate(high ? 40 : 10);")
 edit(d + "Ferries.cs", "var passengers = Passengers(route, shores).ToList();", "var passengers = LoadingOrder(route, Passengers(route, shores)).ToList();")
+edit(d + "Ferries.cs", "            Dock(fleet, route.Board); // a fleet in its own town cannot be attacked",
+     "            Dock(fleet, route.Board); // a fleet in its own town cannot be attacked\n            ServiceAtDock(route, fleet.Id, passengers, march);")
 edit(d + "Ferries.cs", "        PlanRoutes();", "        PlanRoutes();\n        PreparePassage();\n        CouncilPrepareFleet();")
 edit(d + "Ferries.cs", "            Man(route);", "            if (!MatchShip(route)) Man(route);\n            ObserveCouncilRoute(route);")
 edit(d + "Ferries.cs", "|| (!LeavesSoon(shores, route.From)", "|| (!KeepsPreparation(route) && !LeavesSoon(shores, route.From)")
