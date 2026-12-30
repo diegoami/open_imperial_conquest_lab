@@ -1,0 +1,138 @@
+{
+  "engine": "91f808206565395faf80fef242d067e30eb5c4e9",
+  "dataTree": "f62722c4694f34f1ebc7cfec7dfc9790c4286e0a",
+  "nativePressure": true,
+  "scenario": "classical-mediterranean",
+  "information": "player",
+  "general": "focus-v3",
+  "computer": "map",
+  "repeat": "off",
+  "arms": [
+    "live",
+    "pressure"
+  ],
+  "control": "live",
+  "candidate": "pressure",
+  "profiles": {
+    "live": {},
+    "pressure": {}
+  },
+  "prediction": "Fewer debt depositions without losing conquests, seats or mean cities. Check national harm separately.",
+  "evidence": "Defer regular training only under pressure. Count active checks, deferrals and releases. Keep player information, human privileges, automatic peace and Guard on both sides. Replay wins.",
+  "counterexample": "Do not intervene in safe openings. Check for late conquests or military defeat caused by postponing recruitment.",
+  "fixed": false,
+  "seeds": {
+    "armenia": [
+      73109201,
+      73109217,
+      73109218,
+      73109219,
+      73109220
+    ],
+    "bithynia": [
+      73109202,
+      73109221,
+      73109222,
+      73109223,
+      73109224
+    ],
+    "carthage": [
+      73109203,
+      73109225,
+      73109226,
+      73109227,
+      73109228
+    ],
+    "celtiberia": [
+      73109204,
+      73109229,
+      73109230,
+      73109231,
+      73109232
+    ],
+    "dacia": [
+      73109205,
+      73109233,
+      73109234,
+      73109235,
+      73109236
+    ],
+    "galatia": [
+      73109206,
+      73109237,
+      73109238,
+      73109239,
+      73109240
+    ],
+    "gaul": [
+      73109207,
+      73109241,
+      73109242,
+      73109243,
+      73109244
+    ],
+    "greece": [
+      73109208,
+      73109245,
+      73109246,
+      73109247,
+      73109248
+    ],
+    "illyria": [
+      73109209,
+      73109249,
+      73109250,
+      73109251,
+      73109252
+    ],
+    "macedonia": [
+      73109210,
+      73109253,
+      73109254,
+      73109255,
+      73109256
+    ],
+    "media": [
+      73109211,
+      73109257,
+      73109258,
+      73109259,
+      73109260
+    ],
+    "numidia": [
+      73109212,
+      73109261,
+      73109262,
+      73109263,
+      73109264
+    ],
+    "ptolemaic": [
+      73109213,
+      73109265,
+      73109266,
+      73109267,
+      73109268
+    ],
+    "rome": [
+      73109214,
+      73109269,
+      73109270,
+      73109271,
+      73109272
+    ],
+    "seleucid": [
+      73109215,
+      73109273,
+      73109274,
+      73109275,
+      73109276
+    ],
+    "thracia": [
+      73109216,
+      73109277,
+      73109278,
+      73109279,
+      73109280
+    ]
+  }
+}
