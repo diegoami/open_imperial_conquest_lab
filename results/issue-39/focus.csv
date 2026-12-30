@@ -1,0 +1,13 @@
+nation,seed,live_end,live_round,live_cities,C_end,C_round,C_cities,delta,active,deferrals,identical
+armenia,73109301,debt,48,6,debt,48,6,0,4,0,True
+armenia,73109302,debt,41,6,debt,41,6,0,17,0,True
+armenia,73109303,debt,211,18,debt,211,18,0,83,0,True
+armenia,73109304,debt,112,8,deadline,480,150,142,99,40,False
+armenia,73109305,debt,39,9,debt,39,9,0,12,0,True
+armenia,73109306,debt,23,7,debt,23,7,0,13,0,True
+macedonia,73109307,deadline,480,181,deadline,480,213,32,36,4,False
+macedonia,73109308,deadline,480,150,conquest,304,0,-150,36,9,False
+macedonia,73109309,unity,360,147,unity,360,147,0,13,3,True
+macedonia,73109310,deadline,480,250,deadline,480,250,0,41,7,True
+macedonia,73109311,deadline,480,261,deadline,480,261,0,0,0,True
+macedonia,73109312,deadline,480,248,deadline,480,248,0,45,0,True

@@ -1,0 +1,17 @@
+nation,seed,live_end,live_round,live_cities,C_end,C_round,C_cities,delta,active,deferrals,identical
+armenia,73109201,debt,46,7,debt,46,7,0,6,0,True
+bithynia,73109202,deadline,480,264,debt,85,15,-249,48,5,False
+carthage,73109203,deadline,480,262,deadline,480,262,0,0,0,True
+celtiberia,73109204,unity,294,25,unity,358,9,-16,51,5,False
+dacia,73109205,debt,78,8,debt,78,8,0,48,0,True
+galatia,73109206,debt,126,9,debt,126,9,0,90,0,True
+gaul,73109207,debt,30,23,debt,30,23,0,6,0,True
+greece,73109208,deadline,480,294,deadline,480,294,0,0,0,True
+illyria,73109209,conquest,90,0,conquest,90,0,0,5,0,True
+macedonia,73109210,unity,344,159,unity,344,159,0,7,0,True
+media,73109211,deadline,480,226,deadline,480,259,33,26,6,False
+numidia,73109212,debt,34,10,debt,34,10,0,10,0,True
+ptolemaic,73109213,deadline,480,327,deadline,480,327,0,5,0,True
+rome,73109214,deadline,480,185,deadline,480,296,111,6,2,False
+seleucid,73109215,deadline,480,324,deadline,480,324,0,0,0,True
+thracia,73109216,deadline,480,148,deadline,480,148,0,18,0,True
