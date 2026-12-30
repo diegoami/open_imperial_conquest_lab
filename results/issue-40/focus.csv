@@ -1,0 +1,13 @@
+nation,seed,live_end,live_round,live_cities,C_end,C_round,C_cities,D_end,D_round,D_cities,D_minus_live,D_active,D_deferrals,growth_orders,defence_orders,refused,matches_live,matches_C
+armenia,73110101,deadline,480,129,conquest,68,0,conquest,68,0,-129,11,1,0,0,0,False,True
+armenia,73110102,conquest,79,0,conquest,79,0,conquest,79,0,0,23,0,0,0,0,True,True
+armenia,73110103,deadline,480,253,deadline,480,163,deadline,480,253,0,20,0,4,0,0,True,False
+armenia,73110104,debt,70,7,debt,70,7,debt,70,7,0,18,0,0,0,0,True,True
+armenia,73110105,deadline,480,194,deadline,480,227,deadline,480,194,0,81,0,8,0,0,True,False
+armenia,73110106,debt,35,8,debt,35,8,debt,35,8,0,12,0,0,0,0,True,True
+macedonia,73110107,deadline,480,321,deadline,480,321,deadline,480,321,0,2,0,0,0,2,True,True
+macedonia,73110108,deadline,480,227,deadline,480,136,deadline,480,220,-7,55,6,0,3,0,False,False
+macedonia,73110109,deadline,480,170,deadline,480,174,deadline,480,144,-26,44,3,0,4,4,False,False
+macedonia,73110110,conquest,110,0,conquest,110,0,conquest,110,0,0,30,0,0,0,0,True,True
+macedonia,73110111,deadline,480,263,deadline,480,263,deadline,480,263,0,13,0,0,0,0,True,True
+macedonia,73110112,deadline,480,243,deadline,480,243,deadline,480,243,0,10,0,0,0,0,True,True

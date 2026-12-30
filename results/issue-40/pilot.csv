@@ -1,0 +1,17 @@
+nation,seed,live_end,live_round,live_cities,C_end,C_round,C_cities,D_end,D_round,D_cities,D_minus_live,D_active,D_deferrals,growth_orders,defence_orders,refused,matches_live,matches_C
+armenia,73110001,deadline,480,155,deadline,480,170,deadline,480,170,15,30,1,0,0,0,False,True
+bithynia,73110002,deadline,480,111,conquest,39,0,deadline,480,23,-88,166,26,6,11,12,False,False
+carthage,73110003,deadline,480,215,deadline,480,215,deadline,480,215,0,0,0,0,0,0,True,True
+celtiberia,73110004,deadline,480,52,conquest,152,0,conquest,179,0,-52,49,3,0,8,0,False,False
+dacia,73110005,debt,73,7,debt,73,7,debt,73,7,0,37,0,0,0,0,True,True
+galatia,73110006,conquest,20,0,conquest,20,0,conquest,20,0,0,4,0,0,0,0,True,True
+gaul,73110007,debt,44,25,debt,44,25,debt,44,25,0,10,0,0,0,0,True,True
+greece,73110008,deadline,480,255,deadline,480,255,deadline,480,255,0,0,0,0,0,0,True,True
+illyria,73110009,conquest,39,0,conquest,39,0,conquest,39,0,0,6,0,0,0,0,True,True
+macedonia,73110010,deadline,480,152,deadline,480,152,deadline,480,152,0,10,0,0,0,0,True,True
+media,73110011,deadline,480,176,deadline,480,168,deadline,480,215,39,46,6,8,0,0,False,False
+numidia,73110012,unity,135,9,deadline,480,32,deadline,480,14,5,93,33,1,0,1,False,False
+ptolemaic,73110013,win,359,334,win,359,334,win,359,334,0,0,0,0,0,0,True,True
+rome,73110014,deadline,480,228,deadline,480,228,deadline,480,228,0,1,0,0,0,0,True,True
+seleucid,73110015,deadline,480,325,deadline,480,325,deadline,480,325,0,0,0,0,0,0,True,True
+thracia,73110016,deadline,480,18,deadline,480,59,unity,382,56,38,83,16,1,0,4,False,False
