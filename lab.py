@@ -22,7 +22,7 @@ def unique_keys(pairs):
 def load(file):
     spec = json.loads(file.read_text(), object_pairs_hook=unique_keys)
     fields = set(
-        "engine scenario information general computer repeat control arms prediction gate seeds candidate profiles openic2 evidence counterexample fixed".split()
+        "engine scenario information general computer repeat control arms prediction gate seeds candidate profiles openic2 evidence counterexample fixed nativePressure dataTree".split()
     )
     if set(spec) - fields:
         raise ValueError(f"Unknown settings: {sorted(set(spec)-fields)}")
@@ -42,6 +42,12 @@ def load(file):
         raise ValueError("Need balanced, unique positive seeds")
     if spec["scenario"] != "classical-mediterranean":
         raise ValueError("Unsupported scenario")
+    if "nativePressure" in spec or "dataTree" in spec:
+        if (spec.get("nativePressure") is not True or not re.fullmatch("[a-f0-9]{40}", spec.get("dataTree", ""))
+                or spec["computer"] != "map" or spec["repeat"] != "off"
+                or spec["arms"] != ["live", "pressure"] or spec["control"] != "live"
+                or spec.get("candidate") != "pressure" or spec.get("profiles") != {"live": {}, "pressure": {}}):
+            raise ValueError("Unexpected native pressure comparison")
     profiles(spec)
     if (
         spec["information"] != "player"
@@ -180,6 +186,10 @@ def run(cell, spec, root, stamp):
         return
     with tempfile.TemporaryDirectory(dir=root) as tmp:
         p = Path(tmp).resolve()
+
+        if spec.get("nativePressure"):
+            from pressure import play
+            return play(game, cell, p, dest, stamp)
 
         def invoke(name, verify):
             out = p / (name + ".jsonl")
@@ -369,6 +379,9 @@ def main():
         control=spec["control"],
         candidate=spec.get("candidate", "guard"),
     )
+    if spec.get("nativePressure"):
+        from build import receipt
+        stamp.update(receipt(spec), nativePressure=True, dataTree=spec["dataTree"])
     if args.action == "plan":
         print(json.dumps(stamp))
         print(json.dumps(profiles(spec), indent=2))

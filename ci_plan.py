@@ -52,7 +52,8 @@ def main():
     spec = load(Path(request))
     # Keep each automatic worker at or below issue 4's 120 campaigns where possible.
     total = sum(1 for _ in plan(spec, first_phase(spec)))
-    shards = int(os.environ.get("SHARDS") or min(16, max(4, (total + 119) // 120)))
+    default = 8 if spec.get("nativePressure") else min(16, max(4, (total + 119) // 120))
+    shards = int(os.environ.get("SHARDS") or default)
     if not 1 <= shards <= 16:
         raise ValueError("Choose 1 to 16 shards")
     with open(os.environ["GITHUB_OUTPUT"], "a") as out:

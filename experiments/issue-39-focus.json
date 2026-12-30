@@ -1,0 +1,42 @@
+{
+  "engine": "91f808206565395faf80fef242d067e30eb5c4e9",
+  "dataTree": "f62722c4694f34f1ebc7cfec7dfc9790c4286e0a",
+  "nativePressure": true,
+  "scenario": "classical-mediterranean",
+  "information": "player",
+  "general": "focus-v3",
+  "computer": "map",
+  "repeat": "off",
+  "arms": [
+    "live",
+    "pressure"
+  ],
+  "control": "live",
+  "candidate": "pressure",
+  "profiles": {
+    "live": {},
+    "pressure": {}
+  },
+  "prediction": "Fewer debt depositions without losing conquests, seats or mean cities. Check national harm separately.",
+  "evidence": "Defer regular training only under pressure. Count active checks, deferrals and releases. Keep player information, human privileges, automatic peace and Guard on both sides. Replay wins.",
+  "counterexample": "Do not intervene in safe openings. Check for late conquests or military defeat caused by postponing recruitment.",
+  "fixed": true,
+  "seeds": {
+    "armenia": [
+      73109301,
+      73109302,
+      73109303,
+      73109304,
+      73109305,
+      73109306
+    ],
+    "macedonia": [
+      73109307,
+      73109308,
+      73109309,
+      73109310,
+      73109311,
+      73109312
+    ]
+  }
+}

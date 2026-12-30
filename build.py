@@ -6,6 +6,8 @@ from lab import game, load, digest
 
 
 def receipt(spec):
+    if spec.get("nativePressure"):
+        return dict(engine=spec["engine"], adapter=digest(Path("pressure.py")), hooks=digest(Path("lab.py")))
     return dict(
         engine=spec["engine"],
         adapter=digest(Path("adapter/Frontier.cs")),
@@ -58,7 +60,12 @@ def build(checkout, spec, openic2=False):
             (source / "revision").write_text(revision)
             source.rename(destination)
             return
-        subprocess.run([sys.executable, "adapter/prepare.py", str(source)], check=True)
+        if spec.get("nativePressure"):
+            tree = subprocess.check_output(["git", "-C", str(checkout), "rev-parse", revision + ":data"], text=True).strip()
+            if tree != spec["dataTree"]:
+                raise ValueError("Unexpected game data")
+        else:
+            subprocess.run([sys.executable, "adapter/prepare.py", str(source)], check=True)
         subprocess.run(
             [
                 "dotnet",

@@ -119,6 +119,9 @@ def report(root, cells, stamp):
         )
         w.writerows(battles)
     arms = list(dict.fromkeys(r["arm"] for r in rows))
+    if stamp.get("nativePressure"):
+        from pressure import summary
+        return summary(out, rows, stamp, verdict, stats)
     lines = [
         ("# Frontier " if historical else "# Campaign ") + stamp["phase"],
         "",
