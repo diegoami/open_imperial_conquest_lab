@@ -45,8 +45,9 @@ def load(file):
     if "nativePressure" in spec or "dataTree" in spec:
         if (spec.get("nativePressure") is not True or not re.fullmatch("[a-f0-9]{40}", spec.get("dataTree", ""))
                 or spec["computer"] != "map" or spec["repeat"] != "off"
-                or spec["arms"] != ["live", "pressure"] or spec["control"] != "live"
-                or spec.get("candidate") != "pressure" or spec.get("profiles") != {"live": {}, "pressure": {}}):
+                or spec["arms"] not in (["live", "pressure"], ["live", "pressure", "defence"])
+                or spec["control"] != "live" or spec.get("candidate") != spec["arms"][-1]
+                or spec.get("profiles") != {arm: {} for arm in spec["arms"]}):
             raise ValueError("Unexpected native pressure comparison")
     profiles(spec)
     if (

@@ -1,0 +1,140 @@
+{
+  "engine": "4ec0622cb104294240380061cdbc66605e51c6bc",
+  "dataTree": "f62722c4694f34f1ebc7cfec7dfc9790c4286e0a",
+  "nativePressure": true,
+  "scenario": "classical-mediterranean",
+  "information": "player",
+  "general": "focus-v3",
+  "computer": "map",
+  "repeat": "off",
+  "arms": [
+    "live",
+    "pressure",
+    "defence"
+  ],
+  "control": "live",
+  "candidate": "defence",
+  "profiles": {
+    "live": {},
+    "pressure": {},
+    "defence": {}
+  },
+  "prediction": "D protects expanding or locally outmatched towns without losing more seats, wins or mean cities than live. C is a secondary diagnostic.",
+  "evidence": "Count growth and local defence exceptions, accepted and refused orders, deferrals and falls by nation. Replay every win. Compare Macedonia and Armenia separately.",
+  "counterexample": "Keep the reserve during contraction when local defence is sufficient. Check risk of debt deposition after exceptions.",
+  "fixed": false,
+  "seeds": {
+    "armenia": [
+      73110001,
+      73110017,
+      73110018,
+      73110019,
+      73110020
+    ],
+    "bithynia": [
+      73110002,
+      73110021,
+      73110022,
+      73110023,
+      73110024
+    ],
+    "carthage": [
+      73110003,
+      73110025,
+      73110026,
+      73110027,
+      73110028
+    ],
+    "celtiberia": [
+      73110004,
+      73110029,
+      73110030,
+      73110031,
+      73110032
+    ],
+    "dacia": [
+      73110005,
+      73110033,
+      73110034,
+      73110035,
+      73110036
+    ],
+    "galatia": [
+      73110006,
+      73110037,
+      73110038,
+      73110039,
+      73110040
+    ],
+    "gaul": [
+      73110007,
+      73110041,
+      73110042,
+      73110043,
+      73110044
+    ],
+    "greece": [
+      73110008,
+      73110045,
+      73110046,
+      73110047,
+      73110048
+    ],
+    "illyria": [
+      73110009,
+      73110049,
+      73110050,
+      73110051,
+      73110052
+    ],
+    "macedonia": [
+      73110010,
+      73110053,
+      73110054,
+      73110055,
+      73110056
+    ],
+    "media": [
+      73110011,
+      73110057,
+      73110058,
+      73110059,
+      73110060
+    ],
+    "numidia": [
+      73110012,
+      73110061,
+      73110062,
+      73110063,
+      73110064
+    ],
+    "ptolemaic": [
+      73110013,
+      73110065,
+      73110066,
+      73110067,
+      73110068
+    ],
+    "rome": [
+      73110014,
+      73110069,
+      73110070,
+      73110071,
+      73110072
+    ],
+    "seleucid": [
+      73110015,
+      73110073,
+      73110074,
+      73110075,
+      73110076
+    ],
+    "thracia": [
+      73110016,
+      73110077,
+      73110078,
+      73110079,
+      73110080
+    ]
+  }
+}

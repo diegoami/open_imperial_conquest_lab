@@ -1,0 +1,47 @@
+[
+  {
+    "nation": "armenia",
+    "seed": 73109304,
+    "steps": 1749,
+    "round": 121,
+    "yearBc": 265,
+    "cities": 7,
+    "totalCities": 334,
+    "ending": "The Strategist lost control of Armenia (armenia).",
+    "victoryStatus": "Undecided",
+    "winner": null,
+    "orders": 239,
+    "fieldBattles": 37,
+    "finalStateHash": "ff859956dd193bc76626152032df06915ea1e785f0ea9fd3b86fe87cce8c2a39"
+  },
+  {
+    "nation": "macedonia",
+    "seed": 73109308,
+    "steps": 4592,
+    "round": 480,
+    "yearBc": 250,
+    "cities": 153,
+    "totalCities": 334,
+    "ending": "The campaign reached its time limit.",
+    "victoryStatus": "Expired",
+    "winner": null,
+    "orders": 4938,
+    "fieldBattles": 164,
+    "finalStateHash": "c3d6f781b6bf0eae8291dcac45b30ed0b8981f0cb643702540e026a118739d04"
+  },
+  {
+    "nation": "bithynia",
+    "seed": 73109202,
+    "steps": 3864,
+    "round": 480,
+    "yearBc": 250,
+    "cities": 264,
+    "totalCities": 334,
+    "ending": "The campaign reached its time limit.",
+    "victoryStatus": "Expired",
+    "winner": null,
+    "orders": 8167,
+    "fieldBattles": 152,
+    "finalStateHash": "45b0981f66bcf2bb81447a834f0523382a1b48136f4cc8be1ea823fd8ad39394"
+  }
+]

@@ -4,7 +4,7 @@ import re
 import subprocess
 
 
-def observe(text, candidate):
+def observe(text, candidate, defence=False):
     active = set()
     states = []
     first = None
@@ -27,14 +27,39 @@ def observe(text, candidate):
     deferred = re.findall(r"^  city-loss reserve: turn (\d+),", text, re.M)
     if (states and not candidate) or any(int(t) not in active for t in deferred):
         raise ValueError("Unexpected deferral")
-    return dict(checks=len(states), active=len(active), deferrals=len(deferred), first=first,
+    growth = cover = refused = 0
+    for line in text.splitlines():
+        if not line.startswith("  reserve exception: "):
+            continue
+        _, _, _, turn, reason, *data = line.split()
+        fields = dict(x.split("=") for x in data)
+        if not defence or int(turn) not in active or not 0 <= int(fields["remaining"]) < int(fields["reserve"]):
+            raise ValueError("Exception outside active reserve")
+        if reason == "growth":
+            if int(fields["to"]) <= int(fields["from"]):
+                raise ValueError("No net expansion")
+        elif reason == "defence":
+            if int(fields["enemy"]) <= int(fields["friendly"]):
+                raise ValueError("Town already covered")
+        else:
+            raise ValueError("Unknown exception")
+        if fields["accepted"] == "False":
+            refused += 1
+        elif fields["accepted"] != "True":
+            raise ValueError("Missing order receipt")
+        elif reason == "growth":
+            growth += 1
+        else:
+            cover += 1
+    return dict(growth=growth, defence=cover, refused=refused,
+                checks=len(states), active=len(active), deferrals=len(deferred), first=first,
                 releases=sum(a and not b for a, b in zip(states, states[1:])))
 
 
 def play(game, cell, folder, dest, stamp):
     nation, seed, arm = cell
-    candidate = arm == "pressure"
-    player = "strategist-pressure" if candidate else "strategist"
+    candidate = arm != "live"
+    player = "strategist-" + arm if candidate else "strategist"
 
     def run(name, replay):
         out = folder / (name + ".jsonl")
@@ -52,11 +77,11 @@ def play(game, cell, folder, dest, stamp):
     head, end = run("primary", False)
     expected = dict(nation=nation, seed=seed, scenario="classical-mediterranean", information="player",
                     battleInformation="player", guard=True, mapPeace="auto", computerBattles="map",
-                    repeatTurn=False, battles="focus-v3", strategist="3-pressure" if candidate else "3")
+                    repeatTurn=False, battles="focus-v3", strategist="3-" + arm if candidate else "3")
     if any(head[k] != value for k, value in expected.items()) or end["totalCities"] != 334:
         raise ValueError("Unexpected campaign profile")
     trace = (folder / "primary.trace").read_text()
-    metrics = observe(trace, candidate)
+    metrics = observe(trace, candidate, arm == "defence")
     steps = 0
     if end["winner"] == nation:
         if end["cities"] != 334 or run("verify", True) != (head, end):
@@ -82,13 +107,18 @@ def summary(out, rows, stamp, verdict, stats):
     lines = ["# Native pressure " + stamp["phase"], "", "Game " + stamp["engine"],
              "", "| Nation | Arm | Games | Wins | Near | Lost | Mean cities | Debt | Active | Deferred |",
              "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    arms = list(dict.fromkeys(r["arm"] for r in rows))
     for n in ["All", *sorted({r["nation"] for r in rows})]:
-        for arm in ("live", "pressure"):
+        for arm in arms:
             group = [r for r in rows if r["arm"] == arm and n in ("All", r["nation"])]
             wins, near, lost, mean = stats(group)[:4]
             debt = sum(r["metrics"].get("fall") == "debt" for r in group)
             active, deferred = [sum(r["metrics"][k] for r in group) for k in ("active", "deferrals")]
             lines.append(f"| {n} | {arm} | {len(group)} | {wins} | {near} | {lost} | {mean:.2f} | {debt} | {active} | {deferred} |")
+    if "defence" in arms:
+        actions = [r["metrics"] for r in rows if r["arm"] == "defence"]
+        lines += ["", "D exceptions: " + ", ".join(
+            f"{key} {sum(m[key] for m in actions)}" for key in ("growth", "defence", "refused"))]
     lines += ["", f"Paired gate passed = {verdict['passed']}. Review behaviour and national effects separately.",
               "Near covers 300–333 cities at expiry. Active and deferred count recruitment batches.",
               "Native traces omit defence telemetry. See [records](results.jsonl) and [decision](decision.json)."]

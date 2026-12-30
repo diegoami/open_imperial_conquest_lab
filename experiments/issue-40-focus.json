@@ -1,0 +1,44 @@
+{
+  "engine": "4ec0622cb104294240380061cdbc66605e51c6bc",
+  "dataTree": "f62722c4694f34f1ebc7cfec7dfc9790c4286e0a",
+  "nativePressure": true,
+  "scenario": "classical-mediterranean",
+  "information": "player",
+  "general": "focus-v3",
+  "computer": "map",
+  "repeat": "off",
+  "arms": [
+    "live",
+    "pressure",
+    "defence"
+  ],
+  "control": "live",
+  "candidate": "defence",
+  "profiles": {
+    "live": {},
+    "pressure": {},
+    "defence": {}
+  },
+  "prediction": "D protects expanding or locally outmatched towns without losing more seats, wins or mean cities than live. C is a secondary diagnostic.",
+  "evidence": "Count growth and local defence exceptions, accepted and refused orders, deferrals and falls by nation. Replay every win. Compare Macedonia and Armenia separately.",
+  "counterexample": "Keep the reserve during contraction when local defence is sufficient. Check risk of debt deposition after exceptions.",
+  "fixed": true,
+  "seeds": {
+    "armenia": [
+      73110101,
+      73110102,
+      73110103,
+      73110104,
+      73110105,
+      73110106
+    ],
+    "macedonia": [
+      73110107,
+      73110108,
+      73110109,
+      73110110,
+      73110111,
+      73110112
+    ]
+  }
+}

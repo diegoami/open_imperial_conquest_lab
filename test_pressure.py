@@ -56,3 +56,27 @@ class NativePressureTests(unittest.TestCase):
                 lab.run(cell, spec, root, stamp)
             self.assertEqual(4, calls.call_count)
             self.assertTrue(report(root, cells, stamp)["passed"])
+
+    def test_defence_split(self):
+        plan = lab.load(Path("experiments/issue-40.json"))
+        fixed = lab.load(Path("experiments/issue-40-focus.json"))
+        pilot = list(lab.plan(plan, "pilot"))
+        confirm = list(lab.plan(plan, "confirm"))
+        focus = list(lab.plan(fixed, "fixed"))
+        self.assertEqual((48, 128, 36), (len(pilot), len(confirm), len(focus)))
+        self.assertEqual(set(range(73110001, 73110017)), {s for _,s,_ in pilot})
+        self.assertEqual(set(range(73110017, 73110081)), {s for _,s,_ in confirm})
+        self.assertEqual(set(range(73110101, 73110113)), {s for _,s,_ in focus})
+        self.assertEqual({"live", "defence"}, {arm for _,_,arm in confirm})
+        self.assertEqual(plan["engine"], fixed["engine"])
+
+    def test_exceptions_need_active_pressure_and_evidence(self):
+        start = "  pressure: turn 25, active=True, treasury=-800, limit=900, peak=1000, losses=1, net=-10, cities=4, largestEnemy=10\n"
+        order = "  reserve exception: turn 25 defence town=abdera enemy=8700 friendly=0 origin=pella price=600 remaining=95 reserve=491 accepted=True"
+        trace = start + order
+        self.assertEqual(1, pressure.observe(trace, True, True)["defence"])
+        self.assertEqual(1, pressure.observe(trace.replace("accepted=True", "accepted=False"), True, True)["refused"])
+        for bad in (order, trace.replace("friendly=0", "friendly=8700"),
+                    trace.replace("defence town=abdera", "growth from=4 to=4"), trace.replace("remaining=95", "remaining=-1")):
+            with self.assertRaises(ValueError):
+                pressure.observe(bad, True, True)
