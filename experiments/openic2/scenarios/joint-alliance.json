@@ -1,0 +1,45 @@
+{
+  "question": "How do the same five two-seat campaigns change when the player seats keep their alliance and share new wars?",
+  "revision": "9e73514e7c96defd9549f18407fc60c97386dcec",
+  "cases": [
+    {
+      "scenario": "dacia-thracia",
+      "nations": [
+        "dacia",
+        "thracia"
+      ],
+      "seeds": [
+        165,
+        171
+      ],
+      "planning": "conservative",
+      "solo": false
+    },
+    {
+      "scenario": "galatia-bithynia",
+      "nations": [
+        "galatia",
+        "bithynia"
+      ],
+      "seeds": [
+        165,
+        171
+      ],
+      "planning": "conservative",
+      "solo": false
+    },
+    {
+      "scenario": "illyria-greece",
+      "nations": [
+        "illyria",
+        "greece"
+      ],
+      "seeds": [
+        157
+      ],
+      "planning": "standard",
+      "solo": false
+    }
+  ],
+  "jointAlliance": true
+}

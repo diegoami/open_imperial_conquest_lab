@@ -1,0 +1,11 @@
+scenario	seed	mode	nation	result	turn	cities	peak	replayedTurns	lostBy
+dacia-thracia	165	joint	dacia	lost	44	0	8	258	conquered
+dacia-thracia	165	joint	thracia	lost	215	0	15	258	conquered
+dacia-thracia	171	joint	dacia	lost	95	0	8	274	conquered
+dacia-thracia	171	joint	thracia	lost	180	0	13	274	conquered
+galatia-bithynia	165	joint	galatia	lost	49	0	9	432	conquered
+galatia-bithynia	165	joint	bithynia	lost	384	53	85	432	unpopular
+galatia-bithynia	171	joint	galatia	time	480	38	46	960	none
+galatia-bithynia	171	joint	bithynia	time	480	168	169	960	none
+illyria-greece	157	joint	illyria	time	480	72	74	960	none
+illyria-greece	157	joint	greece	time	480	146	153	960	none
