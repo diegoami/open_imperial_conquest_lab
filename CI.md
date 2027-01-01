@@ -39,3 +39,19 @@ A fixed plan plays every listed arm on every seed. The control and candidate det
 [Regional campaigns](https://github.com/diegoami/open_imperial_conquest_lab/actions/workflows/regional.yml) runs a committed plan from `experiments/regional/` on main. These trials use the released Strategist and its native Guard. The separate adapter adds receipts to the experiment executable. The regular Paired campaigns workflow still uses the original lab adapter.
 
 The plan pins the game commit and its data tree. Each campaign records scenario, rules, seat, seed, policy and the digests of the scenario, rules and world inputs. All wins get a second run with order replay. The tables record failures and timeouts explicitly. Permanent records appear under `runs/regional/PLAN/RUN_ID-ATTEMPT` on the results branch.
+
+## Classical campaign trials
+
+Native `campaignTrials` plans use the Paired campaigns workflow and pin the remake's source revision and data tree. They use the remake's tune format and record the fully resolved strategist settings. All campaigns, including non-wins and two-seat games, replay their recorded campaign orders through a second process. Their journals stay in ignored local work directories and are excluded from public CI uploads.
+
+- [Classical survival openings](experiments/classical-survival.json) pairs standard, guarded and survival profiles on development starts. The 16 fresh seeds are reserved for confirmation under the normal pilot gate.
+- [Classical two-seat starts](experiments/classical-pairs.json) runs normal diplomacy, joint alliance and an AI-led ally on two fresh seeds per pair. Its two-seat profiles match. The paired gate uses the first seat. Read both seats' results and the alliance-break rounds before drawing conclusions.
+
+After both plans are reviewed and on main, use the normal dispatch path:
+
+```sh
+gh workflow run compare.yml --ref main -f experiment=experiments/classical-survival.json -f shards=16 -f confirm=true
+gh workflow run compare.yml --ref main -f experiment=experiments/classical-pairs.json -f shards=16
+```
+
+For a local diagnostic, build the selected plan with `python3 build.py ../imperial_conquest_2 --experiment PLAN` and use the standard run and report commands, with a new output directory. Use the exact Actions result and permanent published table for a score.

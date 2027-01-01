@@ -1,0 +1,304 @@
+[
+  {
+    "config": {
+      "nation": "armenia",
+      "seed": 308837099,
+      "profile": {
+        "name": "standard",
+        "preservation": "standard"
+      },
+      "rules": {
+        "computerBattles": "map",
+        "information": "player",
+        "repeatTurn": false,
+        "computerPeace": "legacy"
+      }
+    },
+    "playbackEngine": "cc7f725a08ce5b406eb6f3e7921d62280b824def",
+    "finalStateHash": "e383ce19691ff8f7479f573243dd7d54551f709c437bc17259cf135902192549",
+    "verifiedSeatSteps": 3693,
+    "seats": [
+      {
+        "nation": "armenia",
+        "outcome": "Won",
+        "round": 402,
+        "finalTowns": 334,
+        "peakTowns": 334,
+        "conqueror": null,
+        "treasury": null,
+        "debtLimit": null,
+        "unity": null,
+        "turns": 402
+      }
+    ]
+  },
+  {
+    "config": {
+      "nation": "carthage",
+      "seed": 58172,
+      "profile": {
+        "name": "standard",
+        "preservation": "standard"
+      },
+      "rules": {
+        "computerBattles": "map",
+        "information": "player",
+        "repeatTurn": false,
+        "computerPeace": "legacy"
+      }
+    },
+    "playbackEngine": "cc7f725a08ce5b406eb6f3e7921d62280b824def",
+    "finalStateHash": "848404786ff4bc5590ffbd9f46f037fed377983e24a3d3aee7e03fd733a17e08",
+    "verifiedSeatSteps": 3193,
+    "seats": [
+      {
+        "nation": "carthage",
+        "outcome": "Won",
+        "round": 355,
+        "finalTowns": 334,
+        "peakTowns": 334,
+        "conqueror": null,
+        "treasury": null,
+        "debtLimit": null,
+        "unity": null,
+        "turns": 355
+      }
+    ]
+  },
+  {
+    "config": {
+      "nation": "celtiberia",
+      "seed": 60407,
+      "profile": {
+        "name": "conservative",
+        "preservation": "conservative"
+      },
+      "rules": {
+        "computerBattles": "map",
+        "information": "full",
+        "repeatTurn": false,
+        "computerPeace": "legacy"
+      }
+    },
+    "playbackEngine": "cc7f725a08ce5b406eb6f3e7921d62280b824def",
+    "finalStateHash": "44210ec7dc8d5d5156e2bee34c1ac774c0683962f4946a1ed9170c46447cde46",
+    "verifiedSeatSteps": 4921,
+    "seats": [
+      {
+        "nation": "celtiberia",
+        "outcome": "Deadline",
+        "round": 480,
+        "finalTowns": 270,
+        "peakTowns": 272,
+        "conqueror": null,
+        "treasury": null,
+        "debtLimit": null,
+        "unity": null,
+        "turns": 480
+      }
+    ]
+  },
+  {
+    "config": {
+      "nation": "thracia",
+      "seed": 60406,
+      "profile": {
+        "name": "conservative",
+        "preservation": "conservative"
+      },
+      "rules": {
+        "computerBattles": "map",
+        "information": "full",
+        "repeatTurn": false,
+        "computerPeace": "legacy"
+      }
+    },
+    "playbackEngine": "cc7f725a08ce5b406eb6f3e7921d62280b824def",
+    "finalStateHash": "163aede8356050107edd799c0c1f0ded6ae0ef7a2067daf55f79d5e726ec1efd",
+    "verifiedSeatSteps": 3874,
+    "seats": [
+      {
+        "nation": "thracia",
+        "outcome": "Deadline",
+        "round": 480,
+        "finalTowns": 323,
+        "peakTowns": 323,
+        "conqueror": null,
+        "treasury": null,
+        "debtLimit": null,
+        "unity": null,
+        "turns": 480
+      }
+    ]
+  },
+  {
+    "config": {
+      "nation": "dacia",
+      "seed": 60182,
+      "profile": {
+        "name": "standard",
+        "preservation": "standard",
+        "tune": null
+      },
+      "rules": {
+        "computerBattles": "map",
+        "information": "full",
+        "repeatTurn": false,
+        "computerPeace": "legacy"
+      }
+    },
+    "playbackEngine": "4bc4fb9863ddff8cb8eade993ef1f98da0fbd4ee",
+    "finalStateHash": "29df43c48950c0c34c7de72cfbca66c75a21d65089861a1c224e759082a10c1f",
+    "verifiedSeatSteps": 6486,
+    "seats": [
+      {
+        "nation": "dacia",
+        "outcome": "Conquered",
+        "round": 419,
+        "finalTowns": 0,
+        "peakTowns": 8,
+        "conqueror": "illyria",
+        "treasury": -343,
+        "debtLimit": 324,
+        "unity": 0,
+        "turns": 419
+      }
+    ]
+  },
+  {
+    "config": {
+      "nation": "galatia",
+      "seed": 60182,
+      "profile": {
+        "name": "conservative",
+        "preservation": "conservative",
+        "tune": null
+      },
+      "rules": {
+        "computerBattles": "map",
+        "information": "full",
+        "repeatTurn": false,
+        "computerPeace": "legacy"
+      }
+    },
+    "playbackEngine": "4bc4fb9863ddff8cb8eade993ef1f98da0fbd4ee",
+    "finalStateHash": "56484a026b9c2dd2f25e4dafcbd87fcfd377ae22979e701fbb436c47409fa4e7",
+    "verifiedSeatSteps": 5303,
+    "seats": [
+      {
+        "nation": "galatia",
+        "outcome": "Deadline",
+        "round": 480,
+        "finalTowns": 244,
+        "peakTowns": 244,
+        "conqueror": null,
+        "treasury": null,
+        "debtLimit": null,
+        "unity": null,
+        "turns": 480
+      }
+    ]
+  },
+  {
+    "config": {
+      "nation": "gaul",
+      "seed": 60410,
+      "profile": {
+        "name": "budget",
+        "preservation": "guarded",
+        "tune": "Credit=0.3,PayrollDebtFraction=0.75,RecruitmentReserveLimit=5500,RetreatWhileStaging=false"
+      },
+      "rules": {
+        "computerBattles": "map",
+        "information": "full",
+        "repeatTurn": false,
+        "computerPeace": "legacy"
+      }
+    },
+    "playbackEngine": "f9d980321a21ae86cb0a544c1a0c0bde515145fe",
+    "finalStateHash": "fbb5d86545501571580d649fece494fdde929415750d6d643ea0d8a88f8bf338",
+    "verifiedSeatSteps": 5818,
+    "seats": [
+      {
+        "nation": "gaul",
+        "outcome": "Deadline",
+        "round": 480,
+        "finalTowns": 222,
+        "peakTowns": 222,
+        "conqueror": null,
+        "treasury": null,
+        "debtLimit": null,
+        "unity": null,
+        "turns": 480
+      }
+    ]
+  },
+  {
+    "config": {
+      "nation": "numidia",
+      "seed": 60604,
+      "profile": {
+        "name": "archers-then-saving",
+        "preservation": "standard",
+        "tune": "Credit=0.3,PayrollDebtFraction=0.75,RecruitmentReserveLimit=5500,OpeningArcherOrders=8,OpeningCreditOrders=5,RetreatWhileStaging=false"
+      },
+      "rules": {
+        "computerBattles": "map",
+        "information": "full",
+        "repeatTurn": false,
+        "computerPeace": "legacy"
+      }
+    },
+    "playbackEngine": "f9d980321a21ae86cb0a544c1a0c0bde515145fe",
+    "finalStateHash": "191e1cc954e10e89efe5004c3770ffd1f68c5202072a4bc87eeb657dcc3e3d72",
+    "verifiedSeatSteps": 5631,
+    "seats": [
+      {
+        "nation": "numidia",
+        "outcome": "Deadline",
+        "round": 480,
+        "finalTowns": 320,
+        "peakTowns": 320,
+        "conqueror": null,
+        "treasury": null,
+        "debtLimit": null,
+        "unity": null,
+        "turns": 480
+      }
+    ]
+  },
+  {
+    "config": {
+      "nation": "illyria",
+      "seed": 60605,
+      "profile": {
+        "name": "saving",
+        "preservation": "standard",
+        "tune": "Credit=0.3,PayrollDebtFraction=0.75,RecruitmentReserveLimit=5500,RetreatWhileStaging=false"
+      },
+      "rules": {
+        "computerBattles": "map",
+        "information": "full",
+        "repeatTurn": false,
+        "computerPeace": "legacy"
+      }
+    },
+    "playbackEngine": "f9d980321a21ae86cb0a544c1a0c0bde515145fe",
+    "finalStateHash": "e17e14f7ae8185ccadbb5dc5ee4b812ea02e891d7da4bc6f551d5ccb0fcfa1ae",
+    "verifiedSeatSteps": 2846,
+    "seats": [
+      {
+        "nation": "illyria",
+        "outcome": "Conquered",
+        "round": 177,
+        "finalTowns": 0,
+        "peakTowns": 12,
+        "conqueror": "greece",
+        "treasury": 143,
+        "debtLimit": 1008,
+        "unity": 0,
+        "turns": 177
+      }
+    ]
+  }
+]

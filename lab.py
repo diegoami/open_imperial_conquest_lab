@@ -22,7 +22,7 @@ def unique_keys(pairs):
 def load(file):
     spec = json.loads(file.read_text(), object_pairs_hook=unique_keys)
     fields = set(
-        "engine scenario information general computer repeat control arms prediction gate seeds candidate profiles openic2 evidence counterexample fixed nativePressure dataTree".split()
+        "engine scenario information general computer repeat control arms prediction gate seeds candidate profiles openic2 evidence counterexample fixed nativePressure dataTree campaignTrials".split()
     )
     if set(spec) - fields:
         raise ValueError(f"Unknown settings: {sorted(set(spec)-fields)}")
@@ -42,7 +42,10 @@ def load(file):
         raise ValueError("Need balanced, unique positive seeds")
     if spec["scenario"] != "classical-mediterranean":
         raise ValueError("Unsupported scenario")
-    if "nativePressure" in spec or "dataTree" in spec:
+    if "campaignTrials" in spec:
+        from campaign_trials import validate
+        validate(spec)
+    elif "nativePressure" in spec or "dataTree" in spec:
         if (spec.get("nativePressure") is not True or not re.fullmatch("[a-f0-9]{40}", spec.get("dataTree", ""))
                 or spec["computer"] != "map" or spec["repeat"] != "off"
                 or spec["arms"] not in (["live", "pressure"], ["live", "pressure", "defence"])
@@ -188,6 +191,9 @@ def run(cell, spec, root, stamp):
     with tempfile.TemporaryDirectory(dir=root) as tmp:
         p = Path(tmp).resolve()
 
+        if spec.get("campaignTrials"):
+            from campaign_trials import play
+            return play(game, cell, spec, p, dest, stamp)
         if spec.get("nativePressure"):
             from pressure import play
             return play(game, cell, p, dest, stamp)
@@ -383,6 +389,9 @@ def main():
     if spec.get("nativePressure"):
         from build import receipt
         stamp.update(receipt(spec), nativePressure=True, dataTree=spec["dataTree"])
+    if spec.get("campaignTrials"):
+        from build import receipt
+        stamp.update(receipt(spec), campaignTrials=True, dataTree=spec["dataTree"])
     if args.action == "plan":
         print(json.dumps(stamp))
         print(json.dumps(profiles(spec), indent=2))

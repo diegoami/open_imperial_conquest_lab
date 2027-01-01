@@ -6,6 +6,8 @@ from lab import game, load, digest
 
 
 def receipt(spec):
+    if spec.get("campaignTrials"):
+        return dict(engine=spec["engine"], adapter=digest(Path("campaign_trials.py")), hooks=digest(Path("lab.py")))
     if spec.get("nativePressure"):
         return dict(engine=spec["engine"], adapter=digest(Path("pressure.py")), hooks=digest(Path("lab.py")))
     return dict(
@@ -60,7 +62,7 @@ def build(checkout, spec, openic2=False):
             (source / "revision").write_text(revision)
             source.rename(destination)
             return
-        if spec.get("nativePressure"):
+        if spec.get("nativePressure") or spec.get("campaignTrials"):
             tree = subprocess.check_output(["git", "-C", str(checkout), "rev-parse", revision + ":data"], text=True).strip()
             if tree != spec["dataTree"]:
                 raise ValueError("Unexpected game data")

@@ -1,0 +1,362 @@
+[
+  {
+    "config": {
+      "nation": "dacia",
+      "seed": 73611001,
+      "profile": {
+        "name": "pair-survival",
+        "preservation": "guarded",
+        "tune": "Credit=0.5,HoldUnity=790,PayQuarters=12,RaidTurns=18,AllianceOpeningTurns=18,PeaceOpeningTurns=26"
+      },
+      "rules": {
+        "computerBattles": "formula",
+        "information": "player",
+        "repeatTurn": true,
+        "computerPeace": "auto"
+      },
+      "pair": "dacia-thracia",
+      "solo": false,
+      "jointAlliance": true
+    },
+    "playbackEngine": "cc7f725a08ce5b406eb6f3e7921d62280b824def",
+    "finalStateHash": "90df2fcfcecdd6251440bf0353aaeee30175623904e4dfd5d39b84a4bdee6ab6",
+    "verifiedSeatSteps": 4729,
+    "seats": [
+      {
+        "nation": "dacia",
+        "outcome": "Conquered",
+        "round": 112,
+        "finalTowns": 0,
+        "peakTowns": 11,
+        "conqueror": "greece",
+        "treasury": -445,
+        "debtLimit": 618,
+        "unity": 0,
+        "turns": 112
+      },
+      {
+        "nation": "thracia",
+        "outcome": "Conquered",
+        "round": 374,
+        "finalTowns": 0,
+        "peakTowns": 30,
+        "conqueror": "illyria",
+        "treasury": -777,
+        "debtLimit": 1212,
+        "unity": 0,
+        "turns": 374
+      }
+    ],
+    "allianceBreaks": [
+      112
+    ]
+  },
+  {
+    "config": {
+      "nation": "dacia",
+      "seed": 73611001,
+      "profile": {
+        "name": "pair-survival",
+        "preservation": "guarded",
+        "tune": "Credit=0.5,HoldUnity=790,PayQuarters=12,RaidTurns=18,AllianceOpeningTurns=18,PeaceOpeningTurns=26"
+      },
+      "rules": {
+        "computerBattles": "formula",
+        "information": "player",
+        "repeatTurn": true,
+        "computerPeace": "auto"
+      },
+      "pair": "dacia-thracia",
+      "solo": false,
+      "jointAlliance": false
+    },
+    "playbackEngine": "cc7f725a08ce5b406eb6f3e7921d62280b824def",
+    "finalStateHash": "202e3888974f16ab0f88248ff654e5053f8df2037754795aad83fe092b78793f",
+    "verifiedSeatSteps": 5515,
+    "seats": [
+      {
+        "nation": "dacia",
+        "outcome": "Conquered",
+        "round": 210,
+        "finalTowns": 0,
+        "peakTowns": 11,
+        "conqueror": "thracia",
+        "treasury": 82,
+        "debtLimit": 594,
+        "unity": 0,
+        "turns": 210
+      },
+      {
+        "nation": "thracia",
+        "outcome": "Deadline",
+        "round": 480,
+        "finalTowns": 93,
+        "peakTowns": 93,
+        "conqueror": null,
+        "treasury": null,
+        "debtLimit": null,
+        "unity": null,
+        "turns": 480
+      }
+    ],
+    "allianceBreaks": [
+      193
+    ]
+  },
+  {
+    "config": {
+      "nation": "galatia",
+      "seed": 73611003,
+      "profile": {
+        "name": "pair-survival",
+        "preservation": "guarded",
+        "tune": "Credit=0.5,HoldUnity=790,PayQuarters=12,RaidTurns=18,AllianceOpeningTurns=18,PeaceOpeningTurns=26"
+      },
+      "rules": {
+        "computerBattles": "formula",
+        "information": "player",
+        "repeatTurn": true,
+        "computerPeace": "auto"
+      },
+      "pair": "galatia-bithynia",
+      "solo": false,
+      "jointAlliance": true
+    },
+    "playbackEngine": "cc7f725a08ce5b406eb6f3e7921d62280b824def",
+    "finalStateHash": "a41d1dd5a5ce0ceab4006c6bf31ab84e71e3812513c3b17a2ce821387cdc42ca",
+    "verifiedSeatSteps": 1848,
+    "seats": [
+      {
+        "nation": "galatia",
+        "outcome": "Conquered",
+        "round": 40,
+        "finalTowns": 0,
+        "peakTowns": 9,
+        "conqueror": "seleucid",
+        "treasury": -488,
+        "debtLimit": 738,
+        "unity": 0,
+        "turns": 40
+      },
+      {
+        "nation": "bithynia",
+        "outcome": "Conquered",
+        "round": 123,
+        "finalTowns": 0,
+        "peakTowns": 13,
+        "conqueror": "seleucid",
+        "treasury": -782,
+        "debtLimit": 1560,
+        "unity": 0,
+        "turns": 123
+      }
+    ],
+    "allianceBreaks": [
+      40
+    ]
+  },
+  {
+    "config": {
+      "nation": "illyria",
+      "seed": 73611005,
+      "profile": {
+        "name": "pair-survival",
+        "preservation": "guarded",
+        "tune": "Credit=0.5,HoldUnity=790,PayQuarters=12,RaidTurns=18,AllianceOpeningTurns=18,PeaceOpeningTurns=26"
+      },
+      "rules": {
+        "computerBattles": "formula",
+        "information": "player",
+        "repeatTurn": true,
+        "computerPeace": "auto"
+      },
+      "pair": "illyria-greece",
+      "solo": false,
+      "jointAlliance": true
+    },
+    "playbackEngine": "cc7f725a08ce5b406eb6f3e7921d62280b824def",
+    "finalStateHash": "0867f7bb668aab53cb1a2f93f37c2c6364385a7474db9834ad17944500134368",
+    "verifiedSeatSteps": 4574,
+    "seats": [
+      {
+        "nation": "illyria",
+        "outcome": "Deadline",
+        "round": 480,
+        "finalTowns": 39,
+        "peakTowns": 39,
+        "conqueror": null,
+        "treasury": null,
+        "debtLimit": null,
+        "unity": null,
+        "turns": 480
+      },
+      {
+        "nation": "greece",
+        "outcome": "Deadline",
+        "round": 480,
+        "finalTowns": 100,
+        "peakTowns": 100,
+        "conqueror": null,
+        "treasury": null,
+        "debtLimit": null,
+        "unity": null,
+        "turns": 480
+      }
+    ],
+    "allianceBreaks": []
+  },
+  {
+    "config": {
+      "nation": "dacia",
+      "seed": 73611002,
+      "profile": {
+        "name": "pair-survival",
+        "preservation": "guarded",
+        "tune": "Credit=0.5,HoldUnity=790,PayQuarters=12,RaidTurns=18,AllianceOpeningTurns=18,PeaceOpeningTurns=26"
+      },
+      "rules": {
+        "computerBattles": "formula",
+        "information": "player",
+        "repeatTurn": true,
+        "computerPeace": "auto"
+      },
+      "pair": "dacia-thracia",
+      "solo": false,
+      "jointAlliance": true
+    },
+    "playbackEngine": "cc7f725a08ce5b406eb6f3e7921d62280b824def",
+    "finalStateHash": "08d0f9f672bd59945d7e495d3e66929c7738da8ec84dea5e9a2a965c79ac6341",
+    "verifiedSeatSteps": 2054,
+    "seats": [
+      {
+        "nation": "dacia",
+        "outcome": "Conquered",
+        "round": 86,
+        "finalTowns": 0,
+        "peakTowns": 9,
+        "conqueror": "greece",
+        "treasury": -163,
+        "debtLimit": 588,
+        "unity": 0,
+        "turns": 86
+      },
+      {
+        "nation": "thracia",
+        "outcome": "Unpaid",
+        "round": 141,
+        "finalTowns": 6,
+        "peakTowns": 30,
+        "conqueror": null,
+        "treasury": -1457,
+        "debtLimit": 1416,
+        "unity": 547,
+        "turns": 142
+      }
+    ],
+    "allianceBreaks": [
+      86
+    ]
+  },
+  {
+    "config": {
+      "nation": "galatia",
+      "seed": 73611004,
+      "profile": {
+        "name": "pair-survival",
+        "preservation": "guarded",
+        "tune": "Credit=0.5,HoldUnity=790,PayQuarters=12,RaidTurns=18,AllianceOpeningTurns=18,PeaceOpeningTurns=26"
+      },
+      "rules": {
+        "computerBattles": "formula",
+        "information": "player",
+        "repeatTurn": true,
+        "computerPeace": "auto"
+      },
+      "pair": "galatia-bithynia",
+      "solo": false,
+      "jointAlliance": true
+    },
+    "playbackEngine": "cc7f725a08ce5b406eb6f3e7921d62280b824def",
+    "finalStateHash": "833511c30609899a31bb4edc75e0ac87e3baf0fd750795249ddeaa66af2081b3",
+    "verifiedSeatSteps": 5670,
+    "seats": [
+      {
+        "nation": "galatia",
+        "outcome": "Conquered",
+        "round": 69,
+        "finalTowns": 0,
+        "peakTowns": 9,
+        "conqueror": "seleucid",
+        "treasury": -691,
+        "debtLimit": 1128,
+        "unity": 0,
+        "turns": 69
+      },
+      {
+        "nation": "bithynia",
+        "outcome": "Deadline",
+        "round": 480,
+        "finalTowns": 178,
+        "peakTowns": 178,
+        "conqueror": null,
+        "treasury": null,
+        "debtLimit": null,
+        "unity": null,
+        "turns": 480
+      }
+    ],
+    "allianceBreaks": [
+      69
+    ]
+  },
+  {
+    "config": {
+      "nation": "illyria",
+      "seed": 73611006,
+      "profile": {
+        "name": "pair-survival",
+        "preservation": "guarded",
+        "tune": "Credit=0.5,HoldUnity=790,PayQuarters=12,RaidTurns=18,AllianceOpeningTurns=18,PeaceOpeningTurns=26"
+      },
+      "rules": {
+        "computerBattles": "formula",
+        "information": "player",
+        "repeatTurn": true,
+        "computerPeace": "auto"
+      },
+      "pair": "illyria-greece",
+      "solo": false,
+      "jointAlliance": true
+    },
+    "playbackEngine": "cc7f725a08ce5b406eb6f3e7921d62280b824def",
+    "finalStateHash": "9b640c8014bb60e6ec8445882e92f9fef1e9194cb3b76ee0839a67b2d96398ba",
+    "verifiedSeatSteps": 4900,
+    "seats": [
+      {
+        "nation": "illyria",
+        "outcome": "Deadline",
+        "round": 480,
+        "finalTowns": 26,
+        "peakTowns": 27,
+        "conqueror": null,
+        "treasury": null,
+        "debtLimit": null,
+        "unity": null,
+        "turns": 480
+      },
+      {
+        "nation": "greece",
+        "outcome": "Deadline",
+        "round": 480,
+        "finalTowns": 119,
+        "peakTowns": 119,
+        "conqueror": null,
+        "treasury": null,
+        "debtLimit": null,
+        "unity": null,
+        "turns": 480
+      }
+    ],
+    "allianceBreaks": []
+  }
+]
