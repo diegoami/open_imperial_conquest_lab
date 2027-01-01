@@ -1,4 +1,5 @@
 """Run native Strategists against the remake with its original computer battle rules."""
+from collections import Counter
 import json
 from pathlib import Path
 import re
@@ -70,9 +71,17 @@ def play(game, cell, spec, folder, dest, stamp):
     if result["steps"] < 1 or invoke(("--replay", "yes")) != result:
         raise ValueError(f"Campaign failed order replay: {cell}")
 
+    opening_orders = {seat: Counter() for seat in expected_seats}
+    with (folder / "campaign.orders.jsonl").open() as journal:
+        next(journal)
+        for _ in range(result["steps"]):
+            step = json.loads(next(journal))
+            if step["round"] < 26 and step["seat"] in opening_orders:
+                opening_orders[step["seat"]].update(order.split()[0] for order in step["orders"])
     first = result["seats"][0]
     record = dict(nation=nation, seed=seed, arm=arm, stamp=stamp, source=spec["engine"],
-                  verifiedSteps=result["steps"], metrics={}, trial=result, cities=first["finalTowns"],
+                  verifiedSteps=result["steps"], metrics={}, openingOrderAttempts=opening_orders,
+                  trial=result, cities=first["finalTowns"],
                   winner=result["winner"] if first["outcome"] == "Won" else None,
                   victoryStatus=result["verdict"], ending=first["outcome"])
     (folder / "result.json").write_text(json.dumps(record) + "\n")
@@ -96,7 +105,16 @@ def summary(out, rows, verdict):
     for arm, decision in verdict.get("comparisons", {}).items():
         lines.append(f"\n{arm}: first-seat mean town difference {decision['cityDelta']:+.2f}; "
                      f"campaign gate {'passed' if decision['passed'] else 'requires review'}.")
-    lines += ["", "Towns are measured at seat loss or campaign end. Peak counts include the opening and every completed seat step.",
+    lines += ["", "## Opening order attempts", "",
+              "| Start | Seed | Arm | Seat | Propose alliance | Besiege | Recruit | Disband |",
+              "|---|---:|---|---|---:|---:|---:|---:|"]
+    for row in rows:
+        for seat, orders in row["openingOrderAttempts"].items():
+            counts = " | ".join(str(orders.get(verb, 0)) for verb in
+                                ("propose-alliance", "besiege-city", "recruit-standing", "disband-unit"))
+            lines.append(f"| {row['nation']} | {row['seed']} | {row['arm']} | {seat} | {counts} |")
+    lines += ["", "These are submitted orders before turn 26. The journal includes refused orders.",
+              "", "Towns are measured at seat loss or campaign end. Peak counts include the opening and every completed seat step.",
               "The general paired gate uses the first seat. Evaluate both seats for joint-alliance comparisons.",
               "", "[Campaign receipts](results.jsonl) · [Paired decision](decision.json)"]
     (Path(out) / "README.md").write_text("\n".join(lines) + "\n")
