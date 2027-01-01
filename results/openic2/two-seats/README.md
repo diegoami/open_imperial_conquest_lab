@@ -14,6 +14,8 @@ Nine campaigns reached an ending and replayed from recorded orders. Each strateg
 
 Dacia and Galatia each held out longer on one seed when the ally was also controlled. The other seed was worse for each. The allied seats continued after Galatia and Illyria fell in the two longest games. No seat reached the 334-town victory condition. Changing who leads the ally also changes how its turns and battles run, so these runs compare campaign setups and leave the effect of coordinated play open.
 
+On solo Illyria's first turn in seed 157, all 15 other nations accepted an alliance when each was approached in a separate fresh start. Greece, Macedonia, Dacia, and Thracia were nearby options at peace. An alliance with a nation already at war can bring Illyria into that war. The scenario prepares the alliance with Greece before the first turn.
+
 To reproduce privately with your own data:
 
 ```sh
