@@ -1,0 +1,9 @@
+{
+  "question": "Can Dacia and Galatia hold out longer when a second strategist controls their starting ally?",
+  "revision": "93ba45079a32b849575a86b07efc2bd52c27b6ff",
+  "cases": [
+    {"scenario": "dacia-thracia", "nations": ["dacia", "thracia"], "seeds": [165, 171], "planning": "conservative", "solo": true},
+    {"scenario": "galatia-bithynia", "nations": ["galatia", "bithynia"], "seeds": [165, 171], "planning": "conservative", "solo": true},
+    {"scenario": "illyria-greece", "nations": ["illyria", "greece"], "seeds": [157], "planning": "standard", "solo": false}
+  ]
+}
