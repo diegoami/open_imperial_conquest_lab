@@ -1,0 +1,43 @@
+{
+  "policy": "non-regression",
+  "review": [],
+  "behaviourReviewRequired": true,
+  "pairs": 8,
+  "wonBoth": 0,
+  "gained": 0,
+  "lost": 0,
+  "neither": 8,
+  "cityDelta": 22.375,
+  "lower": null,
+  "passed": true,
+  "control": "standard",
+  "candidate": "survival",
+  "comparisons": {
+    "guarded": {
+      "policy": "non-regression",
+      "review": [],
+      "behaviourReviewRequired": true,
+      "pairs": 8,
+      "wonBoth": 0,
+      "gained": 0,
+      "lost": 0,
+      "neither": 8,
+      "cityDelta": 0.25,
+      "lower": null,
+      "passed": true
+    },
+    "survival": {
+      "policy": "non-regression",
+      "review": [],
+      "behaviourReviewRequired": true,
+      "pairs": 8,
+      "wonBoth": 0,
+      "gained": 0,
+      "lost": 0,
+      "neither": 8,
+      "cityDelta": 22.375,
+      "lower": null,
+      "passed": true
+    }
+  }
+}
