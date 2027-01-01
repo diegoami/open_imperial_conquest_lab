@@ -7,6 +7,7 @@
 | Trial | Games | Outcome |
 |---|---:|---|
 | [rescue](results/openic2/rescue/README.md): armies in danger join another or fight | 1,980 | Joining and fighting is in OpenIC2 |
+| [Small-nation survival](results/openic2/small-nation-survival/findings.md) | 96 | An alliance-first opening let Illyria finish five campaigns across two profiles |
 | [Version 5: caution, specialised armies, purses](https://github.com/diegoami/OpenIC2/blob/f7dd73a/docs/strategist-v5.md) ([games](https://github.com/diegoami/OpenIC2/blob/f7dd73a/docs/strategist-v5.tsv)) | 3,906 | Only filled purses, for Carthage, Seleucid and Ptolemaic |
 | [Search for games to watch](https://github.com/diegoami/OpenIC2/blob/f7dd73a/docs/strategist-search-fixed.tsv) | 1,440 | No comparison: it picks the best game of 90 for each nation |
 
@@ -36,3 +37,5 @@ python openic2_trial.py report experiments/openic2/NAME.json --results results/o
 Run the same command again to resume. A plan that changed since its first game is refused, and so is a win that does not replay. Only the tables are published; logs stay in `work/`.
 
 A plan names its arms, each with a commit and its options for `OpenIC2.Trial`, the control and the candidate, the nations, and the first and last seed. `nationOptions` apply to a nation in every arm. An army counts as gone when it has no men left, whether it was destroyed or deserted.
+
+An optional `sourcePatch` applies a reviewed Lab patch to the disposable source export for all arms. The plan pins its path and SHA-256 digest. The runner checks that digest and keeps patched builds in their own cache directories.
