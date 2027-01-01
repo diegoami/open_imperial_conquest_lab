@@ -1,0 +1,51 @@
+{
+  "question": "Does defending home towns for the first 36 turns help Dacia and Galatia survive?",
+  "behaviour": "Defer distant missions, intercept enemies near home towns, and keep a supplied position close to threatened towns. Test the same approach with the alliance-first diplomacy and early acceptance of peace offers.",
+  "prediction": "A protected capital and a surviving field army leave more time to recover and expand after the opening.",
+  "counterexample": "Armies that stay home may miss a weak neighbour, and an overwhelmingly strong enemy can still take the capital.",
+  "note": "Exploratory paired trials on fresh seeds. All arms retain the standard credit budget. The experimental opening lasts 36 turns.",
+  "sourcePatch": {
+    "file": "experiments/openic2/defence/opening.patch",
+    "sha256": "54c6d776ac7f6af3c7c22b7aa1376ca6f10a832ed95f22e30c09541f4b6bfdcf"
+  },
+  "control": "standard",
+  "candidate": "guard-and-allies",
+  "nations": [
+    "dacia",
+    "galatia"
+  ],
+  "seeds": [
+    163,
+    170
+  ],
+  "replay": true,
+  "arms": {
+    "standard": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--arm",
+        "baseline"
+      ]
+    },
+    "guard-opening": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--arm",
+        "guard-opening"
+      ]
+    },
+    "guard-and-allies": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--arm",
+        "guard-and-allies"
+      ]
+    }
+  }
+}
