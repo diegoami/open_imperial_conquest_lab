@@ -103,7 +103,7 @@ def summary(out, rows, verdict):
             lines.append(f"| {row['nation']} | {row['seed']} | {row['arm']} | {seat['nation']} | {seat['outcome']} | "
                          f"{seat['round']} | {seat['finalTowns']} | {seat['peakTowns']} | {seat['conqueror'] or '—'} | {breaks} |")
     for arm, decision in verdict.get("comparisons", {}).items():
-        lines.append(f"\n{arm}: first-seat mean town difference {decision['cityDelta']:+.2f}; "
+        lines.append(f"\n{arm}: first-seat mean town difference {decision['cityDelta']:+.2f}. "
                      f"campaign gate {'passed' if decision['passed'] else 'requires review'}.")
     lines += ["", "## Opening order attempts", "",
               "| Start | Seed | Arm | Seat | Propose alliance | Besiege | Recruit | Disband |",
