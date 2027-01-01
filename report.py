@@ -11,7 +11,7 @@ def stats(rows):
         sum(
             r["victoryStatus"] == "Expired" and 300 <= r["cities"] <= 333 for r in rows
         ),
-        sum(r["ending"].startswith("The Strategist lost control") for r in rows),
+        sum(r["ending"].startswith("The Strategist lost control") or r["ending"] in ("Conquered", "Unpaid", "Unpopularity") for r in rows),
         st.mean(r["cities"] for r in rows),
         *(
             sum(r["metrics"].get(k, 0) for r in rows)
@@ -87,7 +87,7 @@ def report(root, cells, stamp):
         r = json.loads((p / "result.json").read_text())
         if (r["nation"], r["seed"], r["arm"], r["stamp"]) != (n, s, a, stamp):
             raise ValueError(p)
-        if (r["winner"] == n) != (r["verifiedSteps"] > 0):
+        if (bool(stamp.get("campaignTrials")) or r["winner"] == n) != (r["verifiedSteps"] > 0):
             raise ValueError("Unverified winner")
         rows.append(r)
         battles.extend(
@@ -119,6 +119,9 @@ def report(root, cells, stamp):
         )
         w.writerows(battles)
     arms = list(dict.fromkeys(r["arm"] for r in rows))
+    if stamp.get("campaignTrials"):
+        from campaign_trials import summary
+        return summary(out, rows, verdict)
     if stamp.get("nativePressure"):
         from pressure import summary
         return summary(out, rows, stamp, verdict, stats)

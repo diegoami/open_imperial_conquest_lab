@@ -1,0 +1,76 @@
+{
+  "engine": "cc7f725a08ce5b406eb6f3e7921d62280b824def",
+  "dataTree": "f62722c4694f34f1ebc7cfec7dfc9790c4286e0a",
+  "scenario": "classical-mediterranean",
+  "information": "player",
+  "general": "focus-v3",
+  "computer": "formula",
+  "repeat": "on",
+  "control": "standard",
+  "candidate": "survival",
+  "arms": [
+    "standard",
+    "survival",
+    "guarded"
+  ],
+  "profiles": {
+    "standard": {},
+    "survival": {},
+    "guarded": {}
+  },
+  "campaignTrials": {
+    "standard": {},
+    "survival": {
+      "preservation": "guarded",
+      "tune": "Credit=0.5,HoldUnity=790,PayQuarters=12,RaidTurns=18,AllianceOpeningTurns=18,PeaceOpeningTurns=26"
+    },
+    "guarded": {
+      "preservation": "guarded"
+    }
+  },
+  "seeds": {
+    "armenia": [
+      73110103,
+      73612001,
+      73612002
+    ],
+    "dacia": [
+      60181,
+      73612003,
+      73612004
+    ],
+    "galatia": [
+      60182,
+      73612005,
+      73612006
+    ],
+    "illyria": [
+      60601,
+      73612007,
+      73612008
+    ],
+    "gaul": [
+      60410,
+      73612009,
+      73612010
+    ],
+    "celtiberia": [
+      60407,
+      73612011,
+      73612012
+    ],
+    "numidia": [
+      60604,
+      73612013,
+      73612014
+    ],
+    "thracia": [
+      60406,
+      73612015,
+      73612016
+    ]
+  },
+  "evidence": "Compare first-seat survival, recorded failure causes and town counts. Prior best seeds are development starts. Replay every campaign. Reserve 73612001\u201373612016 for confirmation.",
+  "prediction": "Guarded field armies and lower borrowing, with an early nearby alliance and no offensive siege against nations at peace, can preserve more seats and match the standard player's mean final towns.",
+  "counterexample": "A nearby ally can bring a new war and a lower credit ceiling may leave too few recruits to resist an invasion."
+}
