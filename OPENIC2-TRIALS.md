@@ -8,6 +8,7 @@
 |---|---:|---|
 | [rescue](results/openic2/rescue/README.md): armies in danger join another or fight | 1,980 | Joining and fighting is in OpenIC2 |
 | [Small-nation survival](results/openic2/small-nation-survival/findings.md) | 96 | An alliance-first opening let Illyria finish five campaigns across two profiles |
+| [Defensive opening](results/openic2/defensive-opening/findings.md) | 48 | Dacia lasted longer and Galatia fell sooner |
 | [Version 5: caution, specialised armies, purses](https://github.com/diegoami/OpenIC2/blob/f7dd73a/docs/strategist-v5.md) ([games](https://github.com/diegoami/OpenIC2/blob/f7dd73a/docs/strategist-v5.tsv)) | 3,906 | Only filled purses, for Carthage, Seleucid and Ptolemaic |
 | [Search for games to watch](https://github.com/diegoami/OpenIC2/blob/f7dd73a/docs/strategist-search-fixed.tsv) | 1,440 | No comparison: it picks the best game of 90 for each nation |
 
