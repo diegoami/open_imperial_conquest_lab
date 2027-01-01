@@ -1,6 +1,6 @@
 # OpenIC2 two-seat pilot
 
-[Plan](../../../experiments/openic2/two-seats.json) · [Results by seat](results.tsv) · [Playable scenarios](https://github.com/opengameslab/OpenIC2/pull/37)
+[Plan](../../../experiments/openic2/scenarios/two-seats.json) · [Results by seat](results.tsv) · [Playable scenarios](https://github.com/opengameslab/OpenIC2/pull/37)
 
 Nine campaigns reached an ending and replayed from recorded orders. Each strategist ran independently. The Dacia and Galatia trials used Survival with conservative planning. The Illyria trial used Survival with standard planning. Every trial used player reports, Focus 3, battle maps for player battles, strength for computer-only battles, and all fixes.
 
@@ -17,7 +17,7 @@ Dacia and Galatia each held out longer on one seed when the ally was also contro
 To reproduce privately with your own data:
 
 ```sh
-python3 openic2_pairs.py ../OpenIC2 experiments/openic2/two-seats.json /tmp/two-seats.tsv
+python3 openic2_pairs.py ../OpenIC2 experiments/openic2/scenarios/two-seats.json /tmp/two-seats.tsv
 ```
 
 Set `OPENIC2_DATA` to your own data file before running. The runner builds the pinned revision in the plan, requires each campaign to replay, and writes the numerical summaries after the runs finish. Replay counts in two-seat games count both seats' turns in the same game.
