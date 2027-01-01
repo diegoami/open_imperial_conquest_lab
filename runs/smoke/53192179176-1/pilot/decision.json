@@ -1,0 +1,30 @@
+{
+  "policy": "non-regression",
+  "review": [],
+  "behaviourReviewRequired": true,
+  "pairs": 1,
+  "wonBoth": 0,
+  "gained": 0,
+  "lost": 0,
+  "neither": 1,
+  "cityDelta": 231,
+  "lower": null,
+  "passed": true,
+  "control": "current",
+  "candidate": "town-only",
+  "comparisons": {
+    "town-only": {
+      "policy": "non-regression",
+      "review": [],
+      "behaviourReviewRequired": true,
+      "pairs": 1,
+      "wonBoth": 0,
+      "gained": 0,
+      "lost": 0,
+      "neither": 1,
+      "cityDelta": 231,
+      "lower": null,
+      "passed": true
+    }
+  }
+}
