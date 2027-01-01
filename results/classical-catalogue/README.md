@@ -1,5 +1,7 @@
 # Classical Watch catalogue replays
 
+[Scored survival and two-seat results](scored.md)
+
 These are checks of previously published remake campaigns.
 The replay starts a fresh game under the historical map rules with the recorded profile. A second process checks orders and hashes after every seat step.
 The standard-rule survival and two-seat comparison plans run separately on Paired campaigns.
