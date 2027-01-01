@@ -36,7 +36,7 @@ def play(executable, data, case, seed, solo):
     print(f"{label} finished and replayed", file=sys.stderr)
     return [
         (*label, nation, result, turn, cities, peak, replay[1],
-         next((cause for words, cause in LOST.items() if words in reason), "other") if result == "lost" else "")
+         next((cause for words, cause in LOST.items() if words in reason), "other") if result == "lost" else "none")
         for nation, result, turn, cities, peak, reason in outcomes
     ]
 
