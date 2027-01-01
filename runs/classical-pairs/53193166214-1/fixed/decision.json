@@ -1,0 +1,50 @@
+{
+  "policy": "non-regression",
+  "review": [
+    "lower mean cities"
+  ],
+  "behaviourReviewRequired": true,
+  "pairs": 6,
+  "wonBoth": 0,
+  "gained": 0,
+  "lost": 0,
+  "neither": 6,
+  "cityDelta": -14.666666666666666,
+  "lower": -47.960419300523434,
+  "passed": false,
+  "control": "normal",
+  "candidate": "joint",
+  "comparisons": {
+    "joint": {
+      "policy": "non-regression",
+      "review": [
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 6,
+      "wonBoth": 0,
+      "gained": 0,
+      "lost": 0,
+      "neither": 6,
+      "cityDelta": -14.666666666666666,
+      "lower": null,
+      "passed": false
+    },
+    "solo": {
+      "policy": "non-regression",
+      "review": [
+        "more lost seats",
+        "lower mean cities"
+      ],
+      "behaviourReviewRequired": true,
+      "pairs": 6,
+      "wonBoth": 0,
+      "gained": 0,
+      "lost": 0,
+      "neither": 6,
+      "cityDelta": -22,
+      "lower": null,
+      "passed": false
+    }
+  }
+}

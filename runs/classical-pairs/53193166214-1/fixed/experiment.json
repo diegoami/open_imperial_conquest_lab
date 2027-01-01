@@ -1,0 +1,56 @@
+{
+  "engine": "cc7f725a08ce5b406eb6f3e7921d62280b824def",
+  "dataTree": "f62722c4694f34f1ebc7cfec7dfc9790c4286e0a",
+  "scenario": "classical-mediterranean",
+  "information": "player",
+  "general": "focus-v3",
+  "computer": "formula",
+  "repeat": "on",
+  "control": "normal",
+  "candidate": "joint",
+  "arms": [
+    "normal",
+    "joint",
+    "solo"
+  ],
+  "profiles": {
+    "normal": {},
+    "joint": {},
+    "solo": {}
+  },
+  "campaignTrials": {
+    "normal": {
+      "preservation": "guarded",
+      "tune": "Credit=0.5,HoldUnity=790,PayQuarters=12,RaidTurns=18,AllianceOpeningTurns=18,PeaceOpeningTurns=26",
+      "pair": "normal"
+    },
+    "joint": {
+      "preservation": "guarded",
+      "tune": "Credit=0.5,HoldUnity=790,PayQuarters=12,RaidTurns=18,AllianceOpeningTurns=18,PeaceOpeningTurns=26",
+      "pair": "joint"
+    },
+    "solo": {
+      "preservation": "guarded",
+      "tune": "Credit=0.5,HoldUnity=790,PayQuarters=12,RaidTurns=18,AllianceOpeningTurns=18,PeaceOpeningTurns=26",
+      "pair": "solo"
+    }
+  },
+  "seeds": {
+    "dacia": [
+      73611001,
+      73611002
+    ],
+    "galatia": [
+      73611003,
+      73611004
+    ],
+    "illyria": [
+      73611005,
+      73611006
+    ]
+  },
+  "evidence": "Replay both order streams. Report each seat's survival turn, final and peak towns, loss cause and alliance break rounds. Compare solo as a diagnostic.",
+  "prediction": "The pact should prevent bilateral alliance breaks while both seats are still controlled. Sharing wars may benefit the weaker seat, at a possible cost to its ally.",
+  "counterexample": "A pact can also expose a quiet border to war and shorten the weaker seat's survival. Separate peace leaves the pact active.",
+  "fixed": true
+}
