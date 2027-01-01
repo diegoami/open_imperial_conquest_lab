@@ -1,0 +1,57 @@
+{
+  "question": "Which of these OpenIC2 starts produces a replayable Watch victory for thracia, gaul, celtiberia, numidia, illyria, dacia, galatia?",
+  "behaviour": "Explore new seeds with the Standard planner, alternate conquest or economic thresholds, and a Standard arm with optional fixes off.",
+  "prediction": "The alternatives take different courses, and an individual victory may reproduce even where the Standard arm times out or loses its seat.",
+  "counterexample": "A profile that wins on one seed can lose on others. A profile that reaches the turn limit with 300 or more towns has yet to win.",
+  "note": "Exploratory search for reproducible showcases. The paired campaign check does not select a new live default.",
+  "control": "standard",
+  "candidate": "capital-strikes",
+  "nations": [
+    "thracia",
+    "gaul",
+    "celtiberia",
+    "numidia",
+    "illyria",
+    "dacia",
+    "galatia"
+  ],
+  "seeds": [
+    131,
+    146
+  ],
+  "replay": true,
+  "arms": {
+    "standard": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all"
+      ]
+    },
+    "capital-strikes": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--config",
+        "experiments/openic2/watch-seed-search/capital-strikes.yaml"
+      ]
+    },
+    "expansion": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--config",
+        "experiments/openic2/watch-seed-search/expansion.yaml"
+      ]
+    },
+    "fixes-off": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "none"
+      ]
+    }
+  }
+}
