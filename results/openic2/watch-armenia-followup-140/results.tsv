@@ -1,0 +1,4 @@
+nation	seed	arm	outcome	lostBy	turn	cities	destroyed	destroyedMen	battles	battlesWon	replayedTurns
+armenia	140	capital-strikes	time		480	298	3	80845	80	77	0
+armenia	140	strike-recruiters	time		480	149	7	163231	109	100	0
+armenia	140	ferry-recruiters	time		480	149	7	163231	109	100	0
