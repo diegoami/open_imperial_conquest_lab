@@ -18,15 +18,17 @@ PAIR_REPLAY = re.compile(r"^    replay matched (\d+) seat turns and the opening$
 SOLO_REPLAY = re.compile(r"played again from the record: the same in all (\d+) turns")
 
 
-def play(executable, data, case, seed, solo):
+def play(executable, data, case, seed, solo, joint_alliance):
     nations = case["nations"][:1] if solo else case["nations"]
     seats = ["--nations", nations[0], "--verify-all"] if solo else ["--scenario", case["scenario"]]
+    rule = ["--joint-alliance"] if joint_alliance else []
     result = subprocess.run(
         ["dotnet", str(executable), str(data), *seats, "--seeds", str(seed), *FIXED,
-         "--fixes", "all", "--arm", "survival", "--planning", case["planning"], "--verify"],
+         "--fixes", "all", "--arm", "survival", "--planning", case["planning"], "--verify", *rule],
         text=True, capture_output=True, timeout=900,
     )
-    label = case["scenario"], seed, "solo" if solo else "pair"
+    mode = "solo" if solo else "joint" if joint_alliance else "pair"
+    label = case["scenario"], seed, mode
     if result.returncode:
         raise RuntimeError(f"{label} exited with code {result.returncode}: {result.stderr.splitlines()[:1]}")
     outcomes = (SOLO_SEAT if solo else PAIR_SEAT).findall(result.stdout)
@@ -53,11 +55,14 @@ def main():
     revision = spec["revision"]
     if not re.fullmatch(r"[a-f0-9]{40}", revision):
         parser.error("Pin a full OpenIC2 revision.")
+    joint_alliance = spec.get("jointAlliance", False)
+    if joint_alliance and any(case["solo"] for case in spec["cases"]):
+        parser.error("Use a two-seat plan to enable joint alliances.")
     build(args.checkout, revision)
     executable = Path("work/openic2") / revision / "OpenIC2.Trial.dll"
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:
         trials = [
-            pool.submit(play, executable, data, case, seed, solo)
+            pool.submit(play, executable, data, case, seed, solo, joint_alliance)
             for case in spec["cases"] for seed in case["seeds"] for solo in (False, True) if not solo or case["solo"]
         ]
         rows = [row for trial in trials for row in trial.result()]
