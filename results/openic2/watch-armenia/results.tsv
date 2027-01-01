@@ -1,0 +1,121 @@
+nation	seed	arm	outcome	lostBy	turn	cities	destroyed	destroyedMen	battles	battlesWon	replayedTurns
+armenia	131	standard	time		480	179	5	105972	69	61	0
+armenia	131	small-shores	time		480	179	5	105972	69	61	0
+armenia	131	capital-strikes	time		480	179	11	287128	73	59	0
+armenia	131	mercenary-recruiters	time		480	300	3	51343	64	57	0
+armenia	131	fixes-off	time		480	116	16	414665	72	56	0
+armenia	132	standard	lost	unpaid	32	10	0	0	0	0	0
+armenia	132	small-shores	lost	unpaid	32	10	0	0	0	0	0
+armenia	132	capital-strikes	lost	unpaid	32	10	0	0	0	0	0
+armenia	132	mercenary-recruiters	lost	unpaid	32	10	0	0	0	0	0
+armenia	132	fixes-off	lost	unpaid	81	22	3	62723	4	0	0
+armenia	133	standard	lost	unpaid	45	11	2	47671	4	2	0
+armenia	133	small-shores	lost	unpaid	45	11	2	47671	4	2	0
+armenia	133	capital-strikes	lost	unpaid	45	11	2	47671	4	2	0
+armenia	133	mercenary-recruiters	lost	unpaid	45	11	2	47671	4	2	0
+armenia	133	fixes-off	time		480	223	4	175010	84	79	0
+armenia	134	standard	time		480	66	7	145173	101	85	0
+armenia	134	small-shores	time		480	66	7	145173	101	85	0
+armenia	134	capital-strikes	time		480	114	8	154535	79	66	0
+armenia	134	mercenary-recruiters	time		480	158	10	220351	74	61	0
+armenia	134	fixes-off	lost	unpaid	90	10	3	108138	3	0	0
+armenia	135	standard	lost	unpaid	256	24	8	196613	22	12	0
+armenia	135	small-shores	lost	unpaid	256	24	8	196613	22	12	0
+armenia	135	capital-strikes	lost	unpaid	256	24	8	196613	22	12	0
+armenia	135	mercenary-recruiters	lost	unpaid	256	24	8	196613	22	12	0
+armenia	135	fixes-off	lost	unpaid	95	8	4	70693	10	5	0
+armenia	136	standard	time		480	173	7	187487	78	69	0
+armenia	136	small-shores	time		480	173	7	187487	78	69	0
+armenia	136	capital-strikes	time		480	173	7	187487	78	69	0
+armenia	136	mercenary-recruiters	time		480	172	6	154466	82	74	0
+armenia	136	fixes-off	time		480	179	6	190392	75	67	0
+armenia	137	standard	time		480	165	7	151569	93	83	0
+armenia	137	small-shores	time		480	165	7	151569	93	83	0
+armenia	137	capital-strikes	time		480	166	6	114343	92	83	0
+armenia	137	mercenary-recruiters	time		480	155	6	138664	85	75	0
+armenia	137	fixes-off	lost	unpaid	141	20	3	58579	17	14	0
+armenia	138	standard	lost	unpaid	108	9	3	101914	7	4	0
+armenia	138	small-shores	lost	unpaid	108	9	3	101914	7	4	0
+armenia	138	capital-strikes	lost	unpaid	108	9	3	101914	7	4	0
+armenia	138	mercenary-recruiters	lost	unpaid	108	9	3	101914	7	4	0
+armenia	138	fixes-off	time		480	180	7	282967	74	66	0
+armenia	139	standard	lost	unpaid	52	11	0	0	0	0	0
+armenia	139	small-shores	lost	unpaid	52	11	0	0	0	0	0
+armenia	139	capital-strikes	lost	unpaid	52	11	0	0	0	0	0
+armenia	139	mercenary-recruiters	lost	unpaid	52	11	0	0	0	0	0
+armenia	139	fixes-off	lost	unpaid	80	6	1	13618	3	2	0
+armenia	140	standard	time		480	206	4	87809	93	88	0
+armenia	140	small-shores	time		480	206	4	87809	93	88	0
+armenia	140	capital-strikes	time		480	298	3	80845	80	77	0
+armenia	140	mercenary-recruiters	time		480	149	7	163231	109	100	0
+armenia	140	fixes-off	lost	unpaid	182	15	3	114490	13	10	0
+armenia	141	standard	time		480	128	10	201126	87	72	0
+armenia	141	small-shores	time		480	128	10	201126	87	72	0
+armenia	141	capital-strikes	time		480	128	10	201126	87	72	0
+armenia	141	mercenary-recruiters	time		480	89	8	193044	80	67	0
+armenia	141	fixes-off	lost	unpaid	67	11	2	36984	3	1	0
+armenia	142	standard	lost	unpaid	318	47	8	151915	47	38	0
+armenia	142	small-shores	lost	unpaid	318	47	8	151915	47	38	0
+armenia	142	capital-strikes	lost	unpaid	330	50	8	151915	48	39	0
+armenia	142	mercenary-recruiters	lost	unpaid	430	31	11	202273	73	61	0
+armenia	142	fixes-off	lost	unpaid	157	26	4	69204	13	6	0
+armenia	143	standard	lost	unpaid	180	23	3	67226	7	3	0
+armenia	143	small-shores	lost	unpaid	180	23	3	67226	7	3	0
+armenia	143	capital-strikes	lost	unpaid	180	23	3	67226	7	3	0
+armenia	143	mercenary-recruiters	lost	unpaid	180	23	3	67226	7	3	0
+armenia	143	fixes-off	lost	unpopular	396	78	5	99079	68	58	0
+armenia	144	standard	lost	unpaid	318	14	6	178064	59	51	0
+armenia	144	small-shores	lost	unpaid	318	14	6	178064	59	51	0
+armenia	144	capital-strikes	lost	unpaid	318	14	6	178064	59	51	0
+armenia	144	mercenary-recruiters	lost	unpaid	318	14	6	178064	59	51	0
+armenia	144	fixes-off	lost	unpaid	42	8	0	0	1	1	0
+armenia	145	standard	lost	unpaid	53	10	0	0	5	5	0
+armenia	145	small-shores	lost	unpaid	53	10	0	0	5	5	0
+armenia	145	capital-strikes	lost	unpaid	53	10	0	0	5	5	0
+armenia	145	mercenary-recruiters	lost	unpaid	53	10	0	0	5	5	0
+armenia	145	fixes-off	lost	unpopular	162	37	6	165295	10	3	0
+armenia	146	standard	lost	unpaid	274	15	5	90745	31	26	0
+armenia	146	small-shores	lost	unpaid	274	15	5	90745	31	26	0
+armenia	146	capital-strikes	lost	unpaid	274	15	5	90745	31	26	0
+armenia	146	mercenary-recruiters	lost	unpaid	274	15	5	90745	31	26	0
+armenia	146	fixes-off	lost	unpaid	40	12	2	46171	3	1	0
+armenia	147	standard	time		480	159	13	306170	94	76	0
+armenia	147	small-shores	time		480	159	13	306170	94	76	0
+armenia	147	capital-strikes	time		480	218	12	255440	79	64	0
+armenia	147	mercenary-recruiters	time		480	186	9	213452	79	66	0
+armenia	147	fixes-off	time		480	173	6	140070	100	91	0
+armenia	148	standard	lost	unpaid	351	12	3	157239	31	26	0
+armenia	148	small-shores	lost	unpaid	351	12	3	157239	31	26	0
+armenia	148	capital-strikes	lost	unpaid	351	12	3	157239	31	26	0
+armenia	148	mercenary-recruiters	lost	unpaid	351	12	3	157239	31	26	0
+armenia	148	fixes-off	lost	conquered	69	0	1	6003	6	5	0
+armenia	149	standard	lost	unpaid	63	6	2	39116	2	0	0
+armenia	149	small-shores	lost	unpaid	63	6	2	39116	2	0	0
+armenia	149	capital-strikes	lost	unpaid	63	6	2	39116	2	0	0
+armenia	149	mercenary-recruiters	lost	unpaid	63	6	2	39116	2	0	0
+armenia	149	fixes-off	time		480	149	12	337898	69	55	0
+armenia	150	standard	lost	unpaid	123	7	2	35499	4	1	0
+armenia	150	small-shores	lost	unpaid	123	7	2	35499	4	1	0
+armenia	150	capital-strikes	lost	unpaid	123	7	2	35499	4	1	0
+armenia	150	mercenary-recruiters	lost	unpaid	123	7	2	35499	4	1	0
+armenia	150	fixes-off	lost	conquered	180	0	3	40720	4	1	0
+armenia	151	standard	lost	unpaid	246	23	6	242213	23	15	0
+armenia	151	small-shores	lost	unpaid	246	23	6	242213	23	15	0
+armenia	151	capital-strikes	lost	unpaid	246	23	6	242213	23	15	0
+armenia	151	mercenary-recruiters	time		480	153	10	286540	72	60	0
+armenia	151	fixes-off	time		480	167	8	225330	83	73	0
+armenia	152	standard	time		480	267	6	141895	90	81	0
+armenia	152	small-shores	time		480	267	6	141895	90	81	0
+armenia	152	capital-strikes	time		480	262	7	149911	82	75	0
+armenia	152	mercenary-recruiters	time		480	220	6	153677	103	97	0
+armenia	152	fixes-off	lost	unpaid	36	8	1	27732	1	0	0
+armenia	153	standard	time		480	125	7	97912	67	59	0
+armenia	153	small-shores	time		480	125	7	97912	67	59	0
+armenia	153	capital-strikes	time		480	124	8	117885	69	60	0
+armenia	153	mercenary-recruiters	time		480	43	3	51547	50	45	0
+armenia	153	fixes-off	time		480	159	5	225252	69	62	0
+armenia	154	standard	lost	unpaid	42	7	0	0	0	0	0
+armenia	154	small-shores	lost	unpaid	42	7	0	0	0	0	0
+armenia	154	capital-strikes	lost	unpaid	42	7	0	0	0	0	0
+armenia	154	mercenary-recruiters	lost	unpaid	42	7	0	0	0	0	0
+armenia	154	fixes-off	time		480	214	5	200178	96	89	0
