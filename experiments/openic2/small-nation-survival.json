@@ -1,0 +1,61 @@
+{
+  "question": "Can a survival-first opening keep Illyria, Dacia and Galatia in the game?",
+  "behaviour": "First seek a strong nearby ally without a current war and leave neutral towns alone for one year. Independently test zero recruiting credit and paying for army purse transfers from cash in hand.",
+  "prediction": "The changes can limit early exposure and borrowing, extending survival and keeping towns that would otherwise be lost.",
+  "counterexample": "An ally can drag the player into war later, and saved cash can leave the army too weak to defend a town.",
+  "note": "Development games on fresh seeds. Pre-existing debt and recurring bills still apply. The fiscal arm caps the spending budget and covers voluntary purse transfers from cash.",
+  "sourcePatch": {
+    "file": "experiments/openic2/survival/opening.patch",
+    "sha256": "1ebbe73ca4fa4bc03aba0d1aaec9674b38b093aecd098ef9e926e4aab8358ca2"
+  },
+  "control": "standard",
+  "candidate": "survival",
+  "nations": [
+    "illyria",
+    "dacia",
+    "galatia"
+  ],
+  "seeds": [
+    155,
+    162
+  ],
+  "replay": true,
+  "arms": {
+    "standard": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--arm",
+        "baseline"
+      ]
+    },
+    "cash-first": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--arm",
+        "cash-first"
+      ]
+    },
+    "alliance-first": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--arm",
+        "alliance-first"
+      ]
+    },
+    "survival": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--arm",
+        "survival"
+      ]
+    }
+  }
+}

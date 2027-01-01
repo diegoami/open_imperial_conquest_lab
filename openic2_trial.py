@@ -27,6 +27,12 @@ def load(path):
     for arm in arms.values():
         if not re.fullmatch("[a-f0-9]{40}", arm["engine"]):
             raise ValueError("Pin a full OpenIC2 SHA for each arm")
+    if "sourcePatch" in spec:
+        patch = spec["sourcePatch"]
+        if not re.fullmatch(r"experiments/openic2/[a-z0-9/-]+\.patch", patch["file"]):
+            raise ValueError("Keep the reviewed source patch under experiments/openic2")
+        if digest(Path(patch["file"])) != patch["sha256"]:
+            raise ValueError("The OpenIC2 source patch differs from the frozen plan")
     for options in [arm.get("options", []) for arm in arms.values()] + list(spec.get("nationOptions", {}).values()):
         if OWN & set(options) or not all(type(o) is str for o in options):
             raise ValueError("The runner sets " + " ".join(sorted(OWN)))
@@ -54,9 +60,13 @@ def parse(cell, text, trace, replay=True):
     return dict(zip(COLUMNS, values))
 
 
-def build(checkout, revision):
+def build_folder(revision, patch):
+    return Path("work/openic2") / (f"{revision}-{patch['sha256']}" if patch else revision)
+
+
+def build(checkout, revision, patch=None):
     """From the named commit, never from the working tree."""
-    out = Path("work/openic2") / revision
+    out = build_folder(revision, patch)
     if (out / "OpenIC2.Trial.dll").exists():
         return
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -65,6 +75,9 @@ def build(checkout, revision):
         subprocess.run(["git", "-C", str(checkout), "archive", revision, "-o", str(tar)], check=True)
         with tarfile.open(tar) as f:
             f.extractall(Path(tmp) / "source", filter="data")
+        if patch:
+            subprocess.run(["git", "apply", "--no-index", str(Path(patch["file"]).resolve())],
+                           cwd=Path(tmp) / "source", check=True)
         env = dict(os.environ, DOTNET_CLI_TELEMETRY_OPTOUT="1", AVALONIA_TELEMETRY_OPTOUT="1")
         subprocess.run(["dotnet", "build", "src/OpenIC2.Trial", "-c", "Release", "-v", "q", "--nologo", "-o", str(Path(tmp).resolve() / "bin")],
                        cwd=Path(tmp) / "source", env=env, check=True)
@@ -80,7 +93,8 @@ def play(cell, spec, root, data):
         return
     part, trace = done.with_suffix(".part"), done.with_suffix(".trace")
     chosen = spec["arms"][arm]
-    command = ["dotnet", f"work/openic2/{chosen['engine']}/OpenIC2.Trial.dll", str(data), "--nations", nation, "--seeds", str(seed), *FIXED,
+    executable = build_folder(chosen["engine"], spec.get("sourcePatch")) / "OpenIC2.Trial.dll"
+    command = ["dotnet", str(executable), str(data), "--nations", nation, "--seeds", str(seed), *FIXED,
                *spec.get("options", []), *spec.get("nationOptions", {}).get(nation, []), *chosen.get("options", []), "--trace", str(trace), "--verify"]
     env = dict(os.environ, DOTNET_gcConcurrent="0", DOTNET_GCgen0size="0x4000000", DOTNET_TieredPGO="0")
     result = subprocess.run(command, capture_output=True, text=True, timeout=900, env=env)
@@ -168,6 +182,8 @@ def report(spec, name, plan, rows, dest):
              "Computed by `openic2_trial.py report`; do not edit.", ""]
     if spec.get("note"):
         lines += [spec["note"], ""]
+    if patch := spec.get("sourcePatch"):
+        lines += [f"[Trial patch](../../../{patch['file']}) `{patch['sha256'][:12]}`.", ""]
     lines += ["| Arm | OpenIC2 | Wins | Near | Lost seats | Unpaid | Unpopular | Conquered | Mean cities | Armies gone in 100 turns |", "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for a, arm in spec["arms"].items():
         rr = by(a)
@@ -203,7 +219,7 @@ def main():
         print(f"{name} {plan}: {len(cells(spec))} games")
     elif args.action == "build":
         for revision in {arm["engine"] for arm in spec["arms"].values()}:
-            build(args.checkout, revision)
+            build(args.checkout, revision, spec.get("sourcePatch"))
     else:
         root.mkdir(parents=True, exist_ok=True)
         stamp = root / "plan"

@@ -1,0 +1,123 @@
+--- a/src/OpenIC2.Trial/TrialProfile.cs
++++ b/src/OpenIC2.Trial/TrialProfile.cs
+@@ -40,7 +40,7 @@
+             _ => throw new ArgumentException("general must be focus3, focus2, or computer."),
+         };
+         bool exact = Choice(Sight, "sight", "exact", "player");
+-        if (Arm is not ("baseline" or "caution" or "roles" or "both" or "specialists" or "combined" or "zero" or "one"))
++        if (Arm is not ("baseline" or "caution" or "roles" or "both" or "specialists" or "combined" or "zero" or "one" or "alliance-first" or "cash-first" or "survival"))
+             throw new ArgumentException("arm must be baseline, caution, roles, both, specialists, combined, zero, or one.");
+         ArgumentOutOfRangeException.ThrowIfNegativeOrZero(Turns, "turns");
+         var settings = StrategistSettings.ForPlanning(careful).With(Settings ?? []);
+--- a/src/OpenIC2.Strategist/Views.cs
++++ b/src/OpenIC2.Strategist/Views.cs
+@@ -10,7 +10,10 @@
+ public sealed record DecisionView(string Kind, string Id, string Text);
+ public sealed record CampaignStatusView(CalendarView Calendar, SeatSummaryView You, IReadOnlyList<DecisionView> Decisions);
+ public sealed record MapView(int X, int Y, int Width, int Height, int WorldWidth, int WorldHeight, IReadOnlyList<string> Rows, IReadOnlyList<string> Legend);
+-public sealed record NationRow(string Id, bool Eliminated, int Cities, int Treasury, int Unity, string? RelationToYou);
++public sealed record NationRow(string Id, bool Eliminated, int Cities, int Treasury, int Unity, string? RelationToYou)
++{
++    public bool AtWar { get; init; }
++}
+ public sealed record UnitView(string UnitTypeId, int Troops, int Quality, bool Mercenary);
+ public sealed record ArmyRow(string Id, string Nation, int X, int Y, int Moves, int Morale, int Troops, int Units, int SupplyTons, int Money, bool Aboard, int FieldStrength, int? SiegeStrength);
+ public sealed record FleetRow(string Id, string Nation, int X, int Y, int Moves, int Ships, int ConditionPercent, int SupplyTons, int Money, bool UnderConstruction, string? CarriedArmyId);
+--- a/src/OpenIC2.Strategist/PlayerSeat.cs
++++ b/src/OpenIC2.Strategist/PlayerSeat.cs
+@@ -156,7 +156,12 @@
+     }
+
+     private NationRow Row(int n) => new(nations[n], m.I16(Nation.At(n) + Nation.Unity) <= 0, Holds(n), n == Me || Exact ? m.I32(Nation.At(n) + Nation.Treasury) : 0, UnityOf(n),
+-        n == Me ? null : m.I16(Nation.At(Me) + Nation.Relations + n * 2) switch { Relation.Peace => "peace", Relation.Trade => "trade", Relation.Alliance => "alliance", Relation.War => "war", _ => "cooling" });
++        n == Me ? null : m.I16(Nation.At(Me) + Nation.Relations + n * 2) switch { Relation.Peace => "peace", Relation.Trade => "trade", Relation.Alliance => "alliance", Relation.War => "war", _ => "cooling" })
++    {
++        // The nation information window lists all of a nation’s wars.
++        AtWar = Enumerable.Range(0, Addresses.NationCount).Any(other =>
++            m.I16(Nation.At(n) + Nation.Relations + other * 2) == Relation.War),
++    };
+
+     public IReadOnlyList<NationRow> Nations(string token) => [.. Enumerable.Range(0, Addresses.NationCount).Select(Row)];
+
+@@ -580,6 +585,7 @@
+                 d.Accept();
+                 return true;
+             }
++            case "propose-alliance": return Propose(Array.IndexOf(nations, Word("nation_id")), Relation.Alliance);
+             case "propose-trade": return Propose(Array.IndexOf(nations, Word("nation_id")), Relation.Trade);
+             case "accept-offer":
+                 answered = true;
+--- a/src/OpenIC2.Strategist/Adaptive.cs
++++ b/src/OpenIC2.Strategist/Adaptive.cs
+@@ -8,7 +8,9 @@
+     internal Func<int>? Mobilized { get; set; }
+     private bool Roles => Specialists || Trial is "roles" or "both";
+     private double _budget, _expansion, _battle;
+-    private double Credit => settings.Credit - 0.25 * _budget;
++    private bool CashFirst => Trial is "cash-first" or "survival";
++    private bool AlliesFirst => Trial is "alliance-first" or "survival";
++    private double Credit => CashFirst ? 0 : settings.Credit - 0.25 * _budget;
+     private int HoldUnity => settings.HoldUnity + (int)Math.Round(50 * _expansion);
+     private static double Unit(double x) => Math.Clamp(x, 0, 1);
+
+--- a/src/OpenIC2.Strategist/Strategist.cs
++++ b/src/OpenIC2.Strategist/Strategist.cs
+@@ -340,6 +340,12 @@
+
+     private bool Order(string verb, params (string Name, JsonNode? Value)[] arguments)
+     {
++        // The dialog moves whole tens of talents. Keep existing scenario debt separate from new purse transfers.
++        if (CashFirst && verb == "transfer-money")
++        {
++            int amount = arguments.Single(item => item.Name == "amount").Value!.GetValue<int>();
++            if (Status().You.Treasury < (amount + 9) / 10 * 10) return false;
++        }
+         var json = new JsonObject();
+         foreach (var (name, value) in arguments)
+         {
+@@ -398,8 +404,32 @@
+             }
+             else
+             {
+-                var good = decision.Text.Contains("trade", StringComparison.Ordinal) || decision.Text.Contains("peace", StringComparison.Ordinal);
++                bool acceptsAlliance = AlliesFirst && decision.Text.Contains("alliance", StringComparison.Ordinal)
++                    && _nations.TryGetValue(decision.Id, out var partner) && !partner.AtWar;
++                var good = acceptsAlliance || decision.Text.Contains("trade", StringComparison.Ordinal) || decision.Text.Contains("peace", StringComparison.Ordinal);
++                if (acceptsAlliance && !refused)
++                {
++                    if (Order("accept-offer")) Say($"  survival: accepted alliance with {decision.Id}");
++                    ReadNations();
++                    continue;
++                }
+                 Order(good && !refused ? "accept-offer" : "decline-offer");
++            }
++        }
++
++        if (AlliesFirst && _turn < 24 && !_nations[Me].AtWar
++            && !_nations.Values.Any(nation => nation.RelationToYou == "alliance"))
++        {
++            var homes = Homes.ToArray();
++            var partner = _nations.Values.Where(nation => nation.RelationToYou is "peace" or "trade"
++                    && !nation.AtWar && !nation.Eliminated
++                    && _cities.Values.Any(town => town.Owner == nation.Id
++                        && homes.Any(home => Geography.Distance(home.X, home.Y, town.X, town.Y) <= 12)))
++                .OrderByDescending(nation => nation.Cities).ThenBy(nation => nation.Id, StringComparer.Ordinal).FirstOrDefault();
++            if (partner is not null && Order("propose-alliance", ("nation_id", partner.Id)))
++            {
++                Say($"  survival: allied with {partner.Id}");
++                ReadNations();
+             }
+         }
+
+--- a/src/OpenIC2.Strategist/March.cs
++++ b/src/OpenIC2.Strategist/March.cs
+@@ -429,7 +429,8 @@
+             && (Hostile(aim) || aim == _aims[0]));
+         void Consider(CityFact town, Func<string, double> weigh)
+         {
+-            if (town.Owner == Me || !_nations.ContainsKey(town.Owner))
++            if (town.Owner == Me || !_nations.ContainsKey(town.Owner)
++                || (AlliesFirst && (_nations[town.Owner].RelationToYou == "alliance" || (_turn < 24 && !Hostile(town.Owner)))))
+             {
+                 return;
+             }
