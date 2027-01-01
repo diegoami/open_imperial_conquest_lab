@@ -1,0 +1,60 @@
+{
+  "question": "Which of these OpenIC2 starts produces a replayable Watch victory for armenia?",
+  "behaviour": "Explore new seeds with the Standard planner, alternate conquest or economic thresholds, and a Standard arm with optional fixes off.",
+  "prediction": "The alternatives take different courses, and an individual victory may reproduce even where the Standard arm times out or loses its seat.",
+  "counterexample": "A profile that wins on one seed can lose on others. A profile that reaches the turn limit with 300 or more towns has yet to win.",
+  "note": "Exploratory search for reproducible showcases. The paired campaign check does not select a new live default.",
+  "control": "standard",
+  "candidate": "capital-strikes",
+  "nations": [
+    "armenia"
+  ],
+  "seeds": [
+    131,
+    154
+  ],
+  "replay": true,
+  "arms": {
+    "standard": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all"
+      ]
+    },
+    "small-shores": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--config",
+        "experiments/openic2/watch-seed-search/small-shores.yaml"
+      ]
+    },
+    "capital-strikes": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--config",
+        "experiments/openic2/watch-seed-search/capital-strikes.yaml"
+      ]
+    },
+    "mercenary-recruiters": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--config",
+        "experiments/openic2/watch-seed-search/mercenary-recruiters.yaml"
+      ]
+    },
+    "fixes-off": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "none"
+      ]
+    }
+  }
+}

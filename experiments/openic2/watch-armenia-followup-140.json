@@ -1,0 +1,46 @@
+{
+  "question": "Can Armenia finish a previously promising start on seed 140 using a combination of existing OpenIC2 settings?",
+  "behaviour": "Retain two travelling recruiters while allowing more capital strikes or permitting smaller groups to make sea crossings.",
+  "prediction": "Starting the final conquests sooner may give the strategist enough turns to reach 334 towns.",
+  "counterexample": "Smaller crossings may get stranded, and extra recruiters or strikes can delay home defence. Ending with fewer than 334 towns is insufficient.",
+  "note": "Targeted exploratory search on seeds selected from earlier results. These are development seeds. A reproduced win is evidence for its own Watch entry.",
+  "control": "capital-strikes",
+  "candidate": "strike-recruiters",
+  "nations": [
+    "armenia"
+  ],
+  "seeds": [
+    140,
+    140
+  ],
+  "replay": true,
+  "arms": {
+    "capital-strikes": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--config",
+        "experiments/openic2/watch-seed-search/capital-strikes.yaml"
+      ]
+    },
+    "strike-recruiters": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--config",
+        "experiments/openic2/watch-seed-search/strike-recruiters.yaml"
+      ]
+    },
+    "ferry-recruiters": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--config",
+        "experiments/openic2/watch-seed-search/ferry-recruiters.yaml"
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "question": "Can Thracia finish the near-victory on seed 135 with smaller landing groups?",
+  "behaviour": "Consider coasts with as little as one rival town and muster two armies for an initial hostile landing rather than four.",
+  "prediction": "Smaller landings may move enough armies to the last towns before the deadline.",
+  "counterexample": "A smaller contingent can struggle to establish a beachhead, and the altered crossing choices may cost towns on the same seed.",
+  "note": "Targeted exploratory comparison on a seed selected from the seven-nation search. A verified victory qualifies for Watch on its own settings.",
+  "control": "capital-strikes",
+  "candidate": "capital-ferries",
+  "nations": [
+    "thracia"
+  ],
+  "seeds": [
+    135,
+    135
+  ],
+  "replay": true,
+  "arms": {
+    "capital-strikes": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--config",
+        "experiments/openic2/watch-seed-search/capital-strikes.yaml"
+      ]
+    },
+    "capital-ferries": {
+      "engine": "c590722c3dbcb70887d3fdeae45529e93b8d4229",
+      "options": [
+        "--fixes",
+        "all",
+        "--config",
+        "experiments/openic2/watch-seed-search/capital-ferries.yaml"
+      ]
+    }
+  }
+}

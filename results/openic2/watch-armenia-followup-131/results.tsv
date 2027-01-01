@@ -1,0 +1,4 @@
+nation	seed	arm	outcome	lostBy	turn	cities	destroyed	destroyedMen	battles	battlesWon	replayedTurns
+armenia	131	mercenary-recruiters	time		480	300	3	51343	64	57	0
+armenia	131	strike-recruiters	time		480	244	4	81653	70	59	0
+armenia	131	ferry-recruiters	time		480	295	6	172647	68	58	0

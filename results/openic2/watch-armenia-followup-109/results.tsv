@@ -1,0 +1,4 @@
+nation	seed	arm	outcome	lostBy	turn	cities	destroyed	destroyedMen	battles	battlesWon	replayedTurns
+armenia	109	small-shores	time		480	321	10	294101	87	74	0
+armenia	109	strike-recruiters	time		480	281	6	112246	95	86	0
+armenia	109	ferry-recruiters	time		480	256	10	279194	83	67	0
